@@ -2140,6 +2140,19 @@
         buildFilterOptions();
         executeFilterAndSearch();
 
+        // --- Links to one culture (the Cultures menu uses cultures.html#culture-persian, etc.) ---
+        // Show the card even if filters or the table view would hide it, and open it.
+        // script.js then scrolls to it and gives it a short glow.
+        function showCultureFromLink() {
+            const card = allCards.find(c => '#' + c.id === decodeURIComponent(location.hash));
+            if (!card) return;
+            if (card.classList.contains('hidden-card')) document.getElementById('clear-filters').click();
+            if (currentView !== 'cards') setView('cards');
+            if (!card.classList.contains('expanded')) toggleReadMore(card.querySelector('.read-more-btn'));
+        }
+        window.addEventListener('hashchange', showCultureFromLink);
+        showCultureFromLink();
+
         // --- Read More Accordion Toggle ---
         function toggleReadMore(btn) {
             const card = btn.closest('.culture-card');

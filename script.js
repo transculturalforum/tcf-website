@@ -85,6 +85,35 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // --- Dropdowns on touch screens (phones and iPads) ---
+    // A touch screen has no mouse to hover with, so the first tap on Religions or Cultures
+    // opens its list, and a second tap goes to the page itself. Mouse users are unaffected.
+    // (On a laptop with a touch screen, a list the mouse already opened counts as open.)
+    let lastPointer = 'mouse', wasOpen = false;
+    const canHover = window.matchMedia('(hover: hover)').matches;
+    document.addEventListener('pointerdown', (e) => {
+        lastPointer = e.pointerType;
+        const tab = e.target.closest && e.target.closest('.dropdown-tab');
+        wasOpen = !!tab && (tab.classList.contains('open') || (canHover && tab.matches(':hover')));
+    }, true);
+    document.querySelectorAll('.dropdown-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', (e) => {
+            const tab = trigger.closest('.dropdown-tab');
+            if (lastPointer === 'mouse' || wasOpen || tab.classList.contains('open')) return;
+            e.preventDefault();
+            document.querySelectorAll('.dropdown-tab.open').forEach((t) => t.classList.remove('open'));
+            tab.classList.add('open');
+            const below = window.innerHeight - trigger.getBoundingClientRect().bottom - 16;
+            tab.style.setProperty('--menu-room', Math.max(160, below) + 'px');
+        });
+    });
+    // Tapping anywhere else closes an open list
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.dropdown-tab.open')) {
+            document.querySelectorAll('.dropdown-tab.open').forEach((t) => t.classList.remove('open'));
+        }
+    });
+
     // --- Open the right tab when a link points inside a page ---
     // Search results and the Insight of the Day link to a section such as islam.html#sec-myths.
     // Religion pages show one tab at a time, so open that tab (and the small tab inside it) first.
@@ -105,6 +134,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     window.addEventListener('hashchange', showTarget);
     if (location.hash.length > 1) showTarget();
+
+    // Menu links that jump within the page you are on (Home, Contact Us, each culture in
+    // the Cultures menu): close the phone menu, and jump again even if the link was just used.
+    if (navLinks) {
+        navLinks.addEventListener('click', (e) => {
+            const link = e.target.closest('a');
+            if (!link || link.getAttribute('href') === '#') return;
+            const url = new URL(link.href, location.href);
+            if (url.pathname !== location.pathname || !url.hash) return;
+            navLinks.classList.remove('active');
+            document.querySelectorAll('.dropdown-tab.open').forEach((t) => t.classList.remove('open'));
+            if (hamburger) {
+                hamburger.innerHTML = '&#9776;';
+                hamburger.setAttribute('aria-expanded', 'false');
+                hamburger.setAttribute('aria-label', 'Open menu');
+            }
+            link.blur();
+            if (url.hash === location.hash) window.dispatchEvent(new HashChangeEvent('hashchange'));
+        });
+    }
 
     // --- Site search ---
     // The search button in the menu opens a box. The first time, it downloads
