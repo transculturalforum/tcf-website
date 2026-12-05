@@ -5006,19 +5006,25 @@ body.search-open { overflow: hidden; }
     }
 }
 
-/* Religions page: full-width peaceful dawn banner */
-:where(.page-religions) .religions-header.dawn-banner {
-    background: #1d1421;
-    padding: 0 0 2.5rem;
+/* Religions page: peaceful dawn banner, same size as the other page banners */
+header.photo-banner.dawn-banner {
+    background-image: var(--banner);
+    background-color: #1d1421;
 }
-.dawn-banner picture,
-.dawn-banner .religions-hero-img {
+.dawn-banner .dawn-symbols {
+    position: absolute;
+    inset: 1.25rem 1.5rem;
+    display: block;
+    z-index: 2;
+}
+.dawn-banner .dawn-symbols img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
 }
-.dawn-banner p {
-    padding: 0 1.5rem;
+@media (max-width: 768px) {
+    .dawn-banner .dawn-symbols { inset: 0.5rem; }
 }
 .visually-hidden {
     position: absolute !important;
