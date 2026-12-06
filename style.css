@@ -593,6 +593,12 @@ footer {
         opacity: 0;
         visibility: hidden;
         display: block;
+
+        /* Never runs off the bottom of the screen: script.js measures the room left
+           below the heading when a list opens, and a longer list scrolls inside. */
+        max-height: var(--menu-room, calc(100vh - 8rem));
+        overflow-y: auto;
+        overscroll-behavior: contain;
     }
 
     /* Make links readable inside the new dropdown box */
@@ -741,10 +747,20 @@ button.hamburger {
 }
 
 /* Open the dropdowns for people using the keyboard, not just the mouse. */
+.dropdown-tab.open .dropdown-menu,
 .dropdown-tab:has(:focus-visible) .dropdown-menu {
     opacity: 1;
     visibility: visible;
     transition-delay: 0s;
+}
+
+/* On touch-only screens a tap opens a list (script.js adds "open"), so a leftover
+   "hover" from an earlier tap doesn't keep a list showing over the menu. */
+@media (hover: none) {
+    .dropdown-tab:not(.open):not(:has(:focus-visible)):hover .dropdown-menu {
+        opacity: 0;
+        visibility: hidden;
+    }
 }
 
 /* A clear outline around whatever the keyboard is on. Mouse and touch users don't see it. */
@@ -912,6 +928,29 @@ body.search-open { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
     .just-found { animation: none; }
+}
+
+/* ===== Cultures dropdown (added Dec 2026) =====
+   The Cultures menu lists 20 cultures, so it shows them in two columns
+   to stay short enough to fit on laptop, iPad and phone screens. */
+.dropdown-menu--columns {
+    /* Two columns, filled top to bottom: 10 rows for 20 cultures.
+       If cultures are added, raise the 10 to half the new number (rounded up). */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(10, auto);
+    grid-auto-flow: column;
+    min-width: 330px;
+}
+@media (max-width: 1240px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
+    .dropdown-menu.dropdown-menu--columns {
+        display: grid;
+        min-width: 0;
+        width: min(340px, calc(100vw - 2rem));
+    }
+    .nav-links .dropdown-menu--columns li {
+        margin: 0;
+    }
 }
 
 /* =====================================================================
