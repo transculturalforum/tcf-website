@@ -71,7 +71,6 @@ pexels-724669-w800.jpg	https://images.pexels.com/photos/724669/pexels-photo-7246
 pexels-7970105-w800.jpg	https://images.pexels.com/photos/7970105/pexels-photo-7970105.jpeg?auto=compress&cs=tinysrgb&w=800
 pexels-8474137-w800.jpg	https://images.pexels.com/photos/8474137/pexels-photo-8474137.jpeg?auto=compress&cs=tinysrgb&w=800
 pexels-8518732-w1600.jpg	https://images.pexels.com/photos/8518732/pexels-photo-8518732.jpeg?auto=compress&cs=tinysrgb&w=1600
-pexels-7951740-w1260.jpg	https://images.pexels.com/photos/7951740/pexels-photo-7951740.jpeg?auto=compress&cs=tinysrgb&w=1600
 pexels-8798704-w800.jpg	https://images.pexels.com/photos/8798704/pexels-photo-8798704.jpeg?auto=compress&cs=tinysrgb&w=800
 pexels-8820571-w800.jpg	https://images.pexels.com/photos/8820571/pexels-photo-8820571.jpeg?auto=compress&cs=tinysrgb&w=800
 pexels-8838806-w800.jpg	https://images.pexels.com/photos/8838806/pexels-photo-8838806.jpeg?auto=compress&cs=tinysrgb&w=800
