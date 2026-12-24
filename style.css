@@ -15,7 +15,7 @@ html {
 
 body {
     color: #2F3E2B;
-    line-height: 1.6;
+    line-height: 1.7;
     background-color: #FFFDF9;
 }
 
@@ -25,7 +25,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: #2F3E2B;
-    padding: 0.7rem 1.4rem;
+    padding: 0.7rem 2rem;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -38,8 +38,8 @@ body {
 }
 
 .nav-logo-img {
-    height: 42px;
-    width: 42px;
+    height: 50px;
+    width: 50px;
     object-fit: contain;
     margin-right: 14px;
     border-radius: 50%;
@@ -47,7 +47,7 @@ body {
 
 .navbar .logo-text {
     color: #FEFAE0;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     font-weight: bold;
     letter-spacing: 0.5px;
 }
@@ -56,7 +56,7 @@ body {
     display: flex;
     align-items: center;
     list-style: none;
-    gap: 1.1rem;
+    gap: 1.5rem;
 }
 
 .nav-links li a {
@@ -140,13 +140,13 @@ body {
 /* Hero Section */
 .hero {
     /* Existing layout rules */
-    height: clamp(320px, 48vh, 460px);
+    height: 85vh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     color: #fff;
-    padding: 0 1.1rem;
+    padding: 0 1.5rem;
     
     /* New Liquid Wave Setup */
     position: relative;
@@ -167,7 +167,7 @@ body {
 
 /* Copper Wave layer */
 .hero::before {
-    bottom: 6vh;
+    bottom: 12vh;
     border-radius: 45%;
     background: linear-gradient(90deg, #C29262 0%, #9C5A33 100%);
     opacity: 0.5;
@@ -177,7 +177,7 @@ body {
 
 /* Green Wave layer */
 .hero::after {
-    bottom: 4vh;
+    bottom: 8vh;
     border-radius: 47%;
     background: linear-gradient(90deg, #3C6B5F 0%, #2F3E2B 100%);
     opacity: 0.7;
@@ -193,13 +193,13 @@ body {
 
 .hero-content h1 {
     font-family: 'Georgia', serif;
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
+    font-size: 3.5rem;
+    margin-bottom: 1.2rem;
 }
 
 .hero-content p {
-    font-size: 1.2rem;
-    margin-bottom: 1.6rem;
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
     font-weight: 300;
 }
 
@@ -211,7 +211,7 @@ body {
 }
 
 .btn {
-    padding: 0.8rem 1.25rem;
+    padding: 0.85rem 1.8rem;
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
@@ -244,8 +244,8 @@ body {
 .btn-gold {
     background-color: #D4A373;
     color: #111;
-    font-size: 1.05rem;
-    padding: 0.9rem 1.6rem;
+    font-size: 1.1rem;
+    padding: 1rem 2.5rem;
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
@@ -256,7 +256,7 @@ body {
 
 /* Sections */
 .section {
-    padding: 2.5rem 1.4rem;
+    padding: 6rem 2rem;
     text-align: center;
     max-width: 1000px;
     margin: 0 auto;
@@ -274,13 +274,13 @@ body {
 
 .section h2 {
     font-family: 'Georgia', serif;
-    font-size: 1.75rem;
-    margin-bottom: 1.1rem;
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
     color: #2F3E2B;
 }
 
 .lead-text {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     color: #555;
     max-width: 800px;
     margin: 0 auto;
@@ -289,7 +289,7 @@ body {
 .lead-green {
     color: #2F3E2B;
     background-color: #F4F1EA;
-    padding: 0.9rem;
+    padding: 1rem;
     border-radius: 4px;
 }
 
@@ -310,8 +310,8 @@ body {
 
 .bg-earth p {
     max-width: 700px;
-    margin: 0 auto 1.6rem auto;
-    font-size: 1.1rem;
+    margin: 0 auto 2.5rem auto;
+    font-size: 1.15rem;
     color: #FEFAE0;
 }
 
@@ -319,14 +319,14 @@ body {
 .principles-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1.1rem;
-    margin-top: 1.9rem;
-    padding: 0 0.9rem;
+    gap: 1.5rem;
+    margin-top: 3rem;
+    padding: 0 1rem;
 }
 
 .p-card {
     background-color: #F4F1EA;
-    padding: 1.1rem;
+    padding: 1.5rem;
     border-radius: 4px;
     text-align: left;
 }
@@ -337,7 +337,7 @@ body {
 
 .p-card h4 {
     font-family: 'Georgia', serif;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     color: #2F3E2B;
     margin-bottom: 0.5rem;
 }
@@ -351,14 +351,14 @@ body {
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.6rem;
+    gap: 2.5rem;
     max-width: 1100px;
-    margin: 1.9rem auto 0 auto;
+    margin: 3rem auto 0 auto;
 }
 
 .card {
     background: #fff;
-    padding: 1.6rem 1.4rem;
+    padding: 2.5rem 2rem;
     border-radius: 6px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.04);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -376,13 +376,13 @@ body {
 }
 
 .card-icon {
-    font-size: 1.9rem;
-    margin-bottom: 0.9rem;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
 }
 
 .card h3 {
     font-family: 'Georgia', serif;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     color: #2F3E2B;
 }
 
@@ -391,9 +391,9 @@ body {
     font-size: 0.95rem;
     color: #555;
     max-width: 750px;
-    margin: 0.9rem auto 1.6rem auto;
+    margin: 1rem auto 2.5rem auto;
     background: #F4F1EA;
-    padding: 1rem;
+    padding: 1.2rem;
     border-radius: 4px;
     line-height: 1.6;
     text-align: left;
@@ -406,7 +406,7 @@ body {
 .article-card {
     text-align: left;
     background: #FFFDF9;
-    padding: 1.4rem;
+    padding: 2rem;
     border-radius: 4px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.03);
 }
@@ -417,19 +417,19 @@ body {
 
 .article-card h3 {
     font-family: 'Georgia', serif;
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     margin-bottom: 0.5rem;
 }
 
 .article-card .date {
     font-size: 0.85rem;
     color: #888;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 
 .read-more {
     display: inline-block;
-    margin-top: 0.9rem;
+    margin-top: 1rem;
     color: #3C6B5F;
     text-decoration: none;
     font-weight: bold;
@@ -438,20 +438,20 @@ body {
 
 /* Contact Elements */
 .contact-email {
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     color: #3C6B5F;
-    margin: 0.9rem 0 1.9rem 0;
+    margin: 1rem 0 3rem 0;
 }
 
 .social-links {
     border-top: 1px solid #E4E1DA;
-    padding-top: 1.4rem;
+    padding-top: 2rem;
     max-width: 600px;
     margin: 0 auto;
 }
 
 .social-icons {
-    margin-top: 0.9rem;
+    margin-top: 1rem;
 }
 
 .social-tag {
@@ -471,7 +471,7 @@ footer {
     background-color: #2F3E2B;
     color: #A9B2A6;
     text-align: center;
-    padding: 1.9rem 1.6rem;
+    padding: 3rem 2.5rem;
     font-size: 0.85rem;
 }
 
@@ -479,7 +479,7 @@ footer {
     height: 50px;
     width: 50px;
     object-fit: contain;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     display: block;
     margin-left: auto;
     margin-right: auto;
@@ -502,7 +502,7 @@ footer {
 /* --- Hamburger Menu Base Styling --- */
 .hamburger {
     display: none;
-    font-size: 1.6rem;
+    font-size: 2rem;
     color: #FEFAE0;
     cursor: pointer;
     user-select: none;
@@ -519,7 +519,7 @@ footer {
     /* 2. Fix the cut-off Contact section layout */
     .contact-email {
         word-wrap: break-word; 
-        font-size: 1.1rem;
+        font-size: 1.2rem;
     }
     
     .form-row {
@@ -527,7 +527,7 @@ footer {
     }
 
     .hero-content h1 {
-        font-size: 1.7rem;
+        font-size: 2.2rem;
     }
 }
 
@@ -539,7 +539,7 @@ footer {
     .navbar { 
         flex-direction: row; 
         justify-content: space-between;
-        padding: 0.9rem 1.1rem; 
+        padding: 1rem 1.5rem; 
     }
     
     .hamburger {
@@ -557,7 +557,7 @@ footer {
         text-align: center;
         transition: 0.3s ease-in-out;
         box-shadow: 0 10px 10px rgba(0,0,0,0.1);
-        padding: 1.1rem 0;
+        padding: 1.5rem 0;
         gap: 0;
         z-index: 999;
     }
@@ -623,7 +623,7 @@ header.photo-banner {
     background-size: cover;
     background-position: var(--banner-pos, center);
     background-repeat: no-repeat;
-    min-height: clamp(210px, 30vh, 300px);
+    min-height: 62vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -631,8 +631,7 @@ header.photo-banner {
     box-sizing: border-box;
 }
 @media (max-width: 768px) {
-    header.photo-banner { min-height: 200px; }
-    header.hero.photo-banner { height: auto; min-height: 320px; padding-top: 2rem; padding-bottom: 2rem; }
+    header.photo-banner { min-height: 45vh; }
 }
 header.photo-banner h1,
 header.photo-banner p {
@@ -649,7 +648,7 @@ header.photo-banner p {
 .culture-gallery .gallery-img[src]:not([src=""]) ~ .gallery-overlay {
     background: linear-gradient(to top, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0) 60%);
     align-items: flex-end;
-    padding-bottom: 1.4rem;
+    padding-bottom: 2rem;
 }
 .culture-gallery .gallery-img[src]:not([src=""]) ~ .gallery-overlay i {
     display: none;
@@ -677,18 +676,18 @@ footer .footer-links a:hover { color: #FFFDF9; text-decoration: underline; }
     background-color: #3C6B5F;
     color: #FFFDF9;
     text-align: center;
-    padding: 2.4rem 1.1rem;
+    padding: 4rem 1.5rem;
 }
-.legal-header h1 { font-family: 'Georgia', serif; font-size: 1.9rem; margin: 0 0 0.9rem 0; }
-.legal-header p { max-width: 700px; margin: 0 auto; font-size: 1.05rem; opacity: 0.9; line-height: 1.6; }
+.legal-header h1 { font-family: 'Georgia', serif; font-size: 2.5rem; margin: 0 0 1rem 0; }
+.legal-header p { max-width: 700px; margin: 0 auto; font-size: 1.1rem; opacity: 0.9; line-height: 1.6; }
 .legal-page {
     max-width: 900px;
-    margin: 1.9rem auto 2.9rem auto;
-    padding: 0 1.1rem;
+    margin: 3rem auto 5rem auto;
+    padding: 0 1.5rem;
     color: #444;
-    line-height: 1.6;
+    line-height: 1.7;
 }
-.legal-page h2 { font-family: 'Georgia', serif; color: #2F3E2B; font-size: 1.3rem; margin: 1.6rem 0 0.75rem 0; }
+.legal-page h2 { font-family: 'Georgia', serif; color: #2F3E2B; font-size: 1.5rem; margin: 2.5rem 0 0.75rem 0; }
 .legal-page a { color: #3C6B5F; }
 .legal-page ul { padding-left: 1.4rem; }
 .legal-page li { margin-bottom: 0.4rem; }
@@ -698,15 +697,15 @@ footer .footer-links a:hover { color: #FFFDF9; text-decoration: underline; }
 .credits-table th, .credits-table td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid #E5DED3; vertical-align: top; }
 .credits-table th { background: #F4EFE6; color: #2F3E2B; }
 @media (max-width: 599px) {
-    .legal-header h1 { font-size: 1.6rem; }
+    .legal-header h1 { font-size: 2rem; }
     .credits-table { font-size: 0.85rem; }
 }
-.legal-page p { margin: 0 0 0.9rem 0; }
+.legal-page p { margin: 0 0 1rem 0; }
 
 /* Photos at the top of the home page "Engaging with Culture" cards */
 .card-photo-link {
     display: block;
-    margin: -1.6rem -1.4rem 1.1rem -1.4rem;
+    margin: -2.5rem -2rem 1.5rem -2rem;
     overflow: hidden;
     border-radius: 2px 2px 0 0;
     background: #E9E4DA;
@@ -714,7 +713,7 @@ footer .footer-links a:hover { color: #FFFDF9; text-decoration: underline; }
 .card-photo {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
 }
 
@@ -727,7 +726,7 @@ footer .footer-links a:hover { color: #FFFDF9; text-decoration: underline; }
     z-index: 2000;
     background: #FFFDF9;
     color: #2F3E2B;
-    padding: 0.75rem 1rem;
+    padding: 0.75rem 1.25rem;
     border-radius: 4px;
     font-weight: 600;
     text-decoration: none;
@@ -742,7 +741,7 @@ button.hamburger {
     border: 0;
     padding: 0;
     line-height: inherit;
-    font-size: 1.6rem;
+    font-size: 2rem;
     color: #FEFAE0;
     font-family: inherit;
 }
@@ -779,7 +778,7 @@ button:focus-visible {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    margin-left: 0.9rem;
+    margin-left: 1rem;
 }
 .search-toggle {
     display: inline-flex;
@@ -801,16 +800,16 @@ button:focus-visible {
    On narrower laptop screens the spacing tightens; below that the ☰ menu takes over. */
 .nav-links li a { white-space: nowrap; }
 @media (min-width: 1241px) {
-    .navbar { gap: 0.9rem; }
+    .navbar { gap: 1rem; }
     .logo-container { flex-shrink: 0; }
     .nav-links { gap: 0.2rem; flex-wrap: nowrap; }
     .nav-tools { margin-left: 0; }
 }
 @media (min-width: 1241px) and (max-width: 1500px) {
-    .navbar { padding-left: 1.25rem; padding-right: 1rem; }
+    .navbar { padding-left: 1.25rem; padding-right: 1.25rem; }
     .navbar .logo-text { max-width: 9.5em; line-height: 1.25; }
     .navbar .nav-links a { padding: 0.45rem 0.55rem !important; font-size: 0.86rem !important; }
-    .navbar .logo-text { font-size: 1.05rem; }
+    .navbar .logo-text { font-size: 1.1rem; }
     .nav-logo-img { width: 44px; height: 44px; margin-right: 10px; }
 }
 .site-search {
@@ -821,7 +820,7 @@ button:focus-visible {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    padding: 9vh 0.9rem 0.9rem;
+    padding: 9vh 1rem 1rem;
 }
 .site-search[hidden] { display: none; }
 body.search-open { overflow: hidden; }
@@ -840,7 +839,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    padding: 0.8rem 0.9rem;
+    padding: 0.9rem 1rem;
     border-bottom: 1px solid #E4E1DA;
     color: #3C6B5F;
 }
@@ -849,7 +848,7 @@ body.search-open { overflow: hidden; }
     min-width: 0;
     border: 0;
     background: transparent;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     color: #2F3E2B;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     padding: 0.3rem 0;
@@ -869,7 +868,7 @@ body.search-open { overflow: hidden; }
 }
 .site-search-status {
     margin: 0;
-    padding: 0.6rem 0.9rem;
+    padding: 0.6rem 1.1rem;
     font-size: 0.85rem;
     color: #5b6658;
 }
@@ -970,11 +969,11 @@ body.search-open { overflow: hidden; }
 :where(.page-404) .not-found {
     max-width: 700px;
     margin: 0 auto;
-    padding: 2.4rem 1.1rem 2.9rem;
+    padding: 4rem 1.5rem 5rem;
     text-align: center;
 }
 :where(.page-404) .not-found p {
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-404) .not-found .hero-buttons {
     flex-wrap: wrap;
@@ -992,21 +991,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.page-articles-archive) .archive-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.3rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.2rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.page-articles-archive) .archive-header p {
     max-width: 720px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.92;
     line-height: 1.6;
     position: relative;
@@ -1024,8 +1023,8 @@ body.search-open { overflow: hidden; }
 /* Main Container */
 :where(.page-articles-archive) .archive-page-container {
     max-width: 1150px;
-    margin: 2.1rem auto 2.9rem auto;
-    padding: 0 1.4rem;
+    margin: 3.5rem auto 5rem auto;
+    padding: 0 2rem;
 }
 /* General Description Box */
 :where(.page-articles-archive) .research-overview-box {
@@ -1033,24 +1032,24 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-left: 5px solid #d4af37;
     border-radius: 8px;
-    padding: 1.6rem 1.9rem;
-    margin-bottom: 2.1rem;
+    padding: 2.5rem 3rem;
+    margin-bottom: 3.5rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
 }
 :where(.page-articles-archive) .research-overview-box h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
+    font-size: 2rem;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     border-bottom: 1px solid #e6e8e3;
     padding-bottom: 0.75rem;
 }
 :where(.page-articles-archive) .research-overview-box p {
     color: #555;
     font-size: 1.05rem;
-    line-height: 1.65;
-    margin-bottom: 0.9rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
 }
 :where(.page-articles-archive) .research-overview-box p:last-child {
     margin-bottom: 0;
@@ -1058,7 +1057,7 @@ body.search-open { overflow: hidden; }
 :where(.page-articles-archive) .section-heading {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.55rem;
+    font-size: 1.9rem;
     text-align: center;
     margin: 0 0 0.5rem 0;
 }
@@ -1066,14 +1065,14 @@ body.search-open { overflow: hidden; }
     color: #555;
     text-align: center;
     font-size: 1.05rem;
-    margin: 0 auto 1.6rem auto;
+    margin: 0 auto 2.5rem auto;
     max-width: 650px;
 }
 /* 4-Option Transitional Grid (2x2 Layout) */
 :where(.page-articles-archive) .pillars-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    gap: 2.2rem;
 }
 :where(.page-articles-archive) .pillar-card {
     display: flex;
@@ -1083,7 +1082,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #e6e8e3;
     border-top: 4px solid #3c6b5f;
     border-radius: 8px;
-    padding: 1.6rem;
+    padding: 2.5rem;
     text-decoration: none;
     color: inherit;
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.03);
@@ -1101,8 +1100,8 @@ body.search-open { overflow: hidden; }
 :where(.page-articles-archive) .pillar-top {
     display: flex;
     align-items: center;
-    gap: 1rem;
-    margin-bottom: 1rem;
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
 }
 :where(.page-articles-archive) .pillar-icon {
     width: 60px;
@@ -1113,7 +1112,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.35rem;
+    font-size: 1.6rem;
     flex-shrink: 0;
     border: 1px solid #e4e1da;
     transition:
@@ -1127,7 +1126,7 @@ body.search-open { overflow: hidden; }
 :where(.page-articles-archive) .pillar-title-group h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.45rem;
+    font-size: 1.75rem;
     margin: 0 0 0.3rem 0;
 }
 :where(.page-articles-archive) .pillar-tag {
@@ -1141,8 +1140,8 @@ body.search-open { overflow: hidden; }
 :where(.page-articles-archive) .pillar-description {
     color: #555;
     font-size: 1rem;
-    line-height: 1.6;
-    margin: 0 0 1.25rem 0;
+    line-height: 1.7;
+    margin: 0 0 1.75rem 0;
     flex-grow: 1;
 }
 :where(.page-articles-archive) .pillar-cta {
@@ -1152,7 +1151,7 @@ body.search-open { overflow: hidden; }
     color: #3c6b5f;
     font-weight: 700;
     font-size: 1rem;
-    padding-top: 0.9rem;
+    padding-top: 1.1rem;
     border-top: 1px dashed #e6e8e3;
     transition:
         color 0.2s ease,
@@ -1160,17 +1159,17 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-articles-archive) .pillar-card:hover .pillar-cta {
     color: #2f3e2b;
-    gap: 0.8rem;
+    gap: 0.9rem;
 }
 @media (max-width: 850px) {
     :where(.page-articles-archive) .pillars-grid {
         grid-template-columns: 1fr;
     }
     :where(.page-articles-archive) .archive-header h1 {
-        font-size: 1.85rem;
+        font-size: 2.4rem;
     }
     :where(.page-articles-archive) .research-overview-box {
-        padding: 1.25rem;
+        padding: 1.75rem;
     }
 }
 
@@ -1180,21 +1179,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.religion-page) .religion-detail-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.5rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.religion-page) .religion-detail-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.9;
     line-height: 1.6;
     position: relative;
@@ -1212,10 +1211,10 @@ body.search-open { overflow: hidden; }
 /* Schema Layout: Tab Interface */
 :where(.religion-page) .schematic-container {
     max-width: 1200px;
-    margin: 2.4rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
     display: flex;
-    gap: 1.9rem;
+    gap: 3rem;
     align-items: flex-start;
 }
 /* Left Side: Tab Navigation */
@@ -1224,7 +1223,7 @@ body.search-open { overflow: hidden; }
     position: sticky;
     top: 100px;
     background: #f4f1ea;
-    padding: 1.1rem;
+    padding: 1.5rem;
     border-radius: 8px;
     border: 1px solid #d6dbd2;
 }
@@ -1232,7 +1231,7 @@ body.search-open { overflow: hidden; }
     display: block;
     width: 100%;
     text-align: left;
-    padding: 0.9rem;
+    padding: 1rem;
     margin-bottom: 0.5rem;
     background: #fffdf9;
     border: 1px solid #e6e8e3;
@@ -1256,10 +1255,10 @@ body.search-open { overflow: hidden; }
 :where(.religion-page) .template-content-area {
     flex: 1;
     background: #fffdf9;
-    padding: 1.9rem;
+    padding: 3rem;
     border-radius: 8px;
     border: 1px solid #d6dbd2;
-    min-height: 420px;
+    min-height: 700px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
 }
 :where(.religion-page) .template-section {
@@ -1272,31 +1271,31 @@ body.search-open { overflow: hidden; }
 :where(.religion-page) .template-section h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     margin-top: 0;
 }
 :where(.religion-page) .template-section h3 {
     font-family: "Georgia", serif;
     color: #3c6b5f;
-    font-size: 1.3rem;
-    margin-top: 1.4rem;
-    margin-bottom: 0.9rem;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
 }
 :where(.religion-page) .template-section p,
 :where(.religion-page) .template-section li {
     color: #555;
-    line-height: 1.65;
+    line-height: 1.8;
     font-size: 1.05rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 /* Bulleted principles list */
 :where(.religion-page) .principles-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.9rem 1.4rem;
+    gap: 1rem 2rem;
     padding-left: 1.5rem;
     list-style-type: disc;
 }
@@ -1308,14 +1307,14 @@ body.search-open { overflow: hidden; }
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
     border-bottom: 2px solid #e6e8e3;
-    padding-bottom: 0.9rem;
+    padding-bottom: 1rem;
 }
 :where(.religion-page) .sub-tab-btn {
     background: #fffdf9;
     border: 1px solid #d6dbd2;
-    padding: 0.6rem 1rem;
+    padding: 0.6rem 1.2rem;
     cursor: pointer;
     font-size: 0.9rem;
     font-weight: bold;
@@ -1339,13 +1338,13 @@ body.search-open { overflow: hidden; }
     animation: fadeIn 0.3s ease-in-out;
 }
 :where(.religion-page) .template-section blockquote {
-    margin: 0 0 1.1rem 0;
-    padding: 0.75rem 1rem;
+    margin: 0 0 1.5rem 0;
+    padding: 0.75rem 1.25rem;
     border-left: 4px solid #d4af37;
     background: #f4f1ea;
     color: #2f3e2b;
     font-style: italic;
-    line-height: 1.65;
+    line-height: 1.8;
     font-size: 1.05rem;
 }
 :where(.religion-page) .template-section ol {
@@ -1381,21 +1380,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.religion-page-full) .religion-detail-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.5rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.religion-page-full) .religion-detail-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.9;
     line-height: 1.6;
     position: relative;
@@ -1413,10 +1412,10 @@ body.search-open { overflow: hidden; }
 /* Schema Layout: Tab Interface */
 :where(.religion-page-full) .schematic-container {
     max-width: 1200px;
-    margin: 2.4rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
     display: flex;
-    gap: 1.9rem;
+    gap: 3rem;
     align-items: flex-start;
 }
 /* Left Side: Tab Navigation */
@@ -1425,7 +1424,7 @@ body.search-open { overflow: hidden; }
     position: sticky;
     top: 100px;
     background: #f4f1ea;
-    padding: 1.1rem;
+    padding: 1.5rem;
     border-radius: 8px;
     border: 1px solid #d6dbd2;
 }
@@ -1433,7 +1432,7 @@ body.search-open { overflow: hidden; }
     display: block;
     width: 100%;
     text-align: left;
-    padding: 0.9rem;
+    padding: 1rem;
     margin-bottom: 0.5rem;
     background: #fffdf9;
     border: 1px solid #e6e8e3;
@@ -1457,10 +1456,10 @@ body.search-open { overflow: hidden; }
 :where(.religion-page-full) .template-content-area {
     flex: 1;
     background: #fffdf9;
-    padding: 1.9rem;
+    padding: 3rem;
     border-radius: 8px;
     border: 1px solid #d6dbd2;
-    min-height: 420px;
+    min-height: 700px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
 }
 :where(.religion-page-full) .template-section {
@@ -1473,31 +1472,31 @@ body.search-open { overflow: hidden; }
 :where(.religion-page-full) .template-section h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     margin-top: 0;
 }
 :where(.religion-page-full) .template-section h3 {
     font-family: "Georgia", serif;
     color: #3c6b5f;
-    font-size: 1.3rem;
-    margin-top: 1.4rem;
-    margin-bottom: 0.9rem;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
 }
 :where(.religion-page-full) .template-section p,
 :where(.religion-page-full) .template-section li {
     color: #555;
-    line-height: 1.65;
+    line-height: 1.8;
     font-size: 1.05rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 /* Bulleted principles list */
 :where(.religion-page-full) .principles-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.9rem 1.4rem;
+    gap: 1rem 2rem;
     padding-left: 1.5rem;
     list-style-type: disc;
 }
@@ -1509,14 +1508,14 @@ body.search-open { overflow: hidden; }
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
     border-bottom: 2px solid #e6e8e3;
-    padding-bottom: 0.9rem;
+    padding-bottom: 1rem;
 }
 :where(.religion-page-full) .sub-tab-btn {
     background: #fffdf9;
     border: 1px solid #d6dbd2;
-    padding: 0.6rem 1rem;
+    padding: 0.6rem 1.2rem;
     cursor: pointer;
     font-size: 0.9rem;
     font-weight: bold;
@@ -1569,21 +1568,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.page-comparisons) .comparison-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.5rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.page-comparisons) .comparison-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.9;
     line-height: 1.6;
     position: relative;
@@ -1601,33 +1600,33 @@ body.search-open { overflow: hidden; }
 /* Layout Container */
 :where(.page-comparisons) .page-container {
     max-width: 1200px;
-    margin: 2.4rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
 }
 :where(.page-comparisons) .section-title {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
 }
 /* Interactive Comparison Tool */
 :where(.page-comparisons) .compare-tool-box {
     background: #f4f1ea;
     border: 1px solid #d6dbd2;
     border-radius: 8px;
-    padding: 1.6rem;
-    margin-bottom: 2.4rem;
+    padding: 2.5rem;
+    margin-bottom: 4rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
 }
 :where(.page-comparisons) .selector-row {
     display: flex;
-    gap: 1.1rem;
+    gap: 1.5rem;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
 }
 :where(.page-comparisons) .selector-group {
     flex: 1;
@@ -1642,7 +1641,7 @@ body.search-open { overflow: hidden; }
     font-size: 0.95rem;
 }
 :where(.page-comparisons) .compare-select {
-    padding: 0.8rem;
+    padding: 0.85rem;
     border: 1px solid #d6dbd2;
     border-radius: 4px;
     font-size: 1rem;
@@ -1665,16 +1664,16 @@ body.search-open { overflow: hidden; }
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    font-size: 1.05rem;
-    margin-top: 1.1rem;
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
     flex-shrink: 0;
 }
 :where(.page-comparisons) .run-compare-btn {
     background-color: #3c6b5f;
     color: #fff;
-    padding: 0.9rem 1.6rem;
+    padding: 1rem 2.5rem;
     font-weight: bold;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     border: none;
     border-radius: 4px;
     cursor: pointer;
@@ -1688,25 +1687,25 @@ body.search-open { overflow: hidden; }
 /* Comparison Results Area */
 :where(.page-comparisons) .results-wrapper {
     display: none;
-    margin-top: 1.9rem;
+    margin-top: 3rem;
     animation: fadeIn2 0.5s ease;
 }
 :where(.page-comparisons) .results-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.4rem;
+    gap: 2rem;
 }
 :where(.page-comparisons) .result-column {
     background: #fffdf9;
     border: 1px solid #e6e8e3;
     border-top: 4px solid #3c6b5f;
     border-radius: 6px;
-    padding: 1.4rem;
+    padding: 2rem;
 }
 :where(.page-comparisons) .result-column h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     margin-top: 0;
     margin-bottom: 0.5rem;
 }
@@ -1719,27 +1718,27 @@ body.search-open { overflow: hidden; }
     font-size: 0.8rem;
     text-transform: uppercase;
     display: inline-block;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-comparisons) .result-section h4 {
     color: #d4af37;
     border-bottom: 1px dashed #d6dbd2;
     padding-bottom: 0.3rem;
     margin-bottom: 0.5rem;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-family: "Georgia", serif;
 }
 :where(.page-comparisons) .result-section p {
     color: #555;
-    line-height: 1.6;
+    line-height: 1.7;
     font-size: 0.98rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 /* Narrow a comparison down to one section, e.g. Children or Family */
 :where(.page-comparisons) .section-filter {
     max-width: 460px;
     max-width: 620px;
-    margin: -0.5rem auto 1.4rem auto;
+    margin: -0.5rem auto 2rem auto;
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -1750,7 +1749,7 @@ body.search-open { overflow: hidden; }
     background: #f4f1ea;
     border: 1px solid #e6e8e3;
     border-radius: 6px;
-    padding: 0.75rem 0.9rem;
+    padding: 0.75rem 1rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 :where(.page-comparisons) .section-filter label {
@@ -1800,13 +1799,13 @@ body.search-open { overflow: hidden; }
            Each column is drawn as one card made of stacked cells. */
 :where(.page-comparisons) .results-container.aligned {
     row-gap: 0;
-    column-gap: 1.4rem;
+    column-gap: 2rem;
 }
 :where(.page-comparisons) .result-cell {
     background: #fffdf9;
     border-left: 1px solid #e6e8e3;
     border-right: 1px solid #e6e8e3;
-    padding: 1.25rem 1.4rem 0 1.4rem;
+    padding: 1.75rem 2rem 0 2rem;
     min-width: 0;
 }
 :where(.page-comparisons) .result-cell > .cell-inner > :first-child {
@@ -1835,7 +1834,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #b87333;
     color: #8a4b22;
     border-radius: 4px;
-    padding: 0.4rem 0.9rem;
+    padding: 0.4rem 1rem;
     font-family: inherit;
     font-size: 0.9rem;
     font-weight: 600;
@@ -1849,20 +1848,20 @@ body.search-open { overflow: hidden; }
     text-align: center;
     color: #555;
     font-style: italic;
-    padding: 1.4rem 0;
+    padding: 2rem 0;
 }
 :where(.page-comparisons) .result-cell.cell-head {
     border-top: 4px solid #3c6b5f;
     border-radius: 6px 6px 0 0;
-    padding-top: 1.4rem;
+    padding-top: 2rem;
 }
 :where(.page-comparisons) .result-cell.cell-head > .cell-inner > h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin: 0 0 0.9rem 0;
+    margin: 0 0 1rem 0;
 }
 :where(.page-comparisons) .result-cell.cell-head > .cell-inner > .column-subject {
     margin-bottom: 0;
@@ -1870,28 +1869,28 @@ body.search-open { overflow: hidden; }
 :where(.page-comparisons) .result-cell.cell-last {
     border-bottom: 1px solid #e6e8e3;
     border-radius: 0 0 6px 6px;
-    padding-bottom: 1.4rem;
+    padding-bottom: 2rem;
 }
 /* Visit Religion Page Footer Banner inside Results */
 :where(.page-comparisons) .more-details-notice {
-    margin-top: 1.4rem;
+    margin-top: 2rem;
     background-color: #fffdf9;
     border: 1px solid #d6dbd2;
     border-left: 5px solid #d4af37;
     border-radius: 6px;
-    padding: 1.1rem 1.4rem;
+    padding: 1.5rem 2rem;
     text-align: center;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
 }
 :where(.page-comparisons) .more-details-notice p {
-    margin: 0 0 0.9rem 0;
+    margin: 0 0 1rem 0;
     color: #2f3e2b;
     font-size: 1.05rem;
     font-weight: 600;
 }
 :where(.page-comparisons) .more-details-links {
     display: flex;
-    gap: 0.9rem;
+    gap: 1rem;
     justify-content: center;
     flex-wrap: wrap;
 }
@@ -1902,7 +1901,7 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-decoration: none;
-    padding: 0.65rem 1rem;
+    padding: 0.65rem 1.25rem;
     border-radius: 4px;
     font-size: 0.9rem;
     font-weight: 600;
@@ -1915,27 +1914,27 @@ body.search-open { overflow: hidden; }
 :where(.page-comparisons) .stay-tuned-container {
     border: 2px dashed #d6dbd2;
     border-radius: 12px;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     text-align: center;
     background-color: #fffdf9;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
-    margin-top: 0.9rem;
+    margin-top: 1rem;
 }
 :where(.page-comparisons) .stay-tuned-icon {
-    font-size: 2.2rem;
+    font-size: 3rem;
     color: #d4af37;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-comparisons) .stay-tuned-title {
     font-family: "Georgia", serif;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     color: #2f3e2b;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-comparisons) .stay-tuned-text {
     color: #555555;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto;
     line-height: 1.6;
@@ -1959,7 +1958,7 @@ body.search-open { overflow: hidden; }
         order: var(--stack-order);
     }
     :where(.page-comparisons) .results-container.aligned .result-cell.col-b.cell-head {
-        margin-top: 1.4rem;
+        margin-top: 2rem;
     }
     :where(.page-comparisons) .results-container.aligned .result-cell.cell-blank {
         display: none;
@@ -1967,7 +1966,7 @@ body.search-open { overflow: hidden; }
     :where(.page-comparisons) .results-container.aligned .result-cell.cell-last-filled {
         border-bottom: 1px solid #e6e8e3;
         border-radius: 0 0 6px 6px;
-        padding-bottom: 1.4rem;
+        padding-bottom: 2rem;
     }
     :where(.page-comparisons) .vs-badge {
         display: none;
@@ -1978,17 +1977,17 @@ body.search-open { overflow: hidden; }
     color: #555;
     font-size: 1.05rem;
     line-height: 1.6;
-    margin: -0.9rem 0 1.1rem 0;
+    margin: -1rem 0 1.5rem 0;
 }
 /* Banner naming the two choices and the subject being compared */
 :where(.page-comparisons) .compare-summary {
     text-align: center;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
 }
 :where(.page-comparisons) .compare-summary h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     margin: 0 0 0.75rem 0;
 }
 :where(.page-comparisons) .compare-summary .result-tag {
@@ -1998,7 +1997,7 @@ body.search-open { overflow: hidden; }
 :where(.page-comparisons) .result-column > h3 {
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-comparisons) .result-column .column-subject,
 :where(.page-comparisons) .result-cell .column-subject {
@@ -2007,7 +2006,7 @@ body.search-open { overflow: hidden; }
     font-size: 0.95rem;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    margin: 0 0 1.1rem 0;
+    margin: 0 0 1.5rem 0;
 }
 /* Full section content copied from the religion and culture pages */
 /* Section names stand out in copper so readers can scan both columns */
@@ -2018,15 +2017,15 @@ body.search-open { overflow: hidden; }
     border-left: 4px solid #b87333;
     border-radius: 4px;
     padding: 0.45rem 0.8rem;
-    font-size: 1.15rem;
-    margin-top: 1.25rem;
+    font-size: 1.25rem;
+    margin-top: 1.75rem;
     margin-bottom: 0.75rem;
 }
 :where(.page-comparisons) .result-body h4.page-subheading {
     font-family: "Georgia", serif;
     color: #8a4b22;
-    font-size: 1.05rem;
-    margin: 1rem 0 0.5rem 0;
+    font-size: 1.1rem;
+    margin: 1.25rem 0 0.5rem 0;
 }
 :where(.page-comparisons) .result-body .page-heading-note {
     color: #8a6a50;
@@ -2040,7 +2039,7 @@ body.search-open { overflow: hidden; }
     border-left: none;
     border-radius: 0;
     padding: 0 0 0.3rem 0;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     border-bottom: 1px dashed #d6dbd2;
     padding-bottom: 0.3rem;
 }
@@ -2051,9 +2050,9 @@ body.search-open { overflow: hidden; }
 :where(.page-comparisons) .result-body p,
 :where(.page-comparisons) .result-body li {
     color: #555;
-    line-height: 1.65;
+    line-height: 1.75;
     font-size: 0.98rem;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-comparisons) .result-body li {
     margin-bottom: 0.5rem;
@@ -2061,7 +2060,7 @@ body.search-open { overflow: hidden; }
 :where(.page-comparisons) .result-body ul,
 :where(.page-comparisons) .result-body ol {
     padding-left: 1.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.25rem;
 }
 :where(.page-comparisons) .result-body .principles-list {
     list-style-type: disc;
@@ -2073,27 +2072,27 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
 }
 :where(.page-cultures) .cultures-header h1 {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 2.5rem;
+    margin: 0 0 1rem 0;
 }
 :where(.page-cultures) .cultures-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     opacity: 0.9;
     line-height: 1.6;
 }
 /* Layout Architecture */
 :where(.page-cultures) .cultures-layout-container {
     max-width: 1400px;
-    margin: 1.9rem auto;
-    padding: 0 1.4rem;
+    margin: 3rem auto;
+    padding: 0 2rem;
     display: flex;
-    gap: 2.1rem;
+    gap: 3.5rem;
 }
 :where(.page-cultures) .main-cultures-content {
     flex: 2.5;
@@ -2106,7 +2105,7 @@ body.search-open { overflow: hidden; }
     top: 100px;
     display: flex;
     flex-direction: column;
-    gap: 1.4rem;
+    gap: 2rem;
     max-height: calc(100vh - 120px);
     overflow-y: auto;
     padding-right: 8px;
@@ -2122,13 +2121,13 @@ body.search-open { overflow: hidden; }
 /* Search, Filters & Compare Instructions */
 :where(.page-cultures) .controls-wrapper {
     background-color: #f4f1ea;
-    padding: 1.1rem;
+    padding: 1.5rem;
     border-radius: 8px;
     border: 1px solid #e4e1da;
-    margin-bottom: 1.6rem;
+    margin-bottom: 2.5rem;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.25rem;
 }
 :where(.page-cultures) .compare-instruction {
     font-size: 0.9rem;
@@ -2176,7 +2175,7 @@ body.search-open { overflow: hidden; }
     background-color: #ffffff;
     border: 1px solid #d6dbd2;
     color: #2f3e2b;
-    padding: 0.5rem 0.9rem;
+    padding: 0.5rem 1rem;
     border-radius: 20px;
     font-size: 0.85rem;
     font-weight: 600;
@@ -2197,13 +2196,13 @@ body.search-open { overflow: hidden; }
     background: #fffdf9;
     border: 2px dashed #d6dbd2;
     border-radius: 8px;
-    padding: 1.9rem 1.4rem;
-    margin-bottom: 1.9rem;
+    padding: 3rem 2rem;
+    margin-bottom: 3rem;
 }
 :where(.page-cultures) .empty-state-message h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.35rem;
+    font-size: 1.6rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-cultures) .empty-state-message p {
@@ -2214,8 +2213,8 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .cultures-list {
     display: flex;
     flex-direction: column;
-    gap: 1.6rem;
-    padding-bottom: 2.9rem;
+    gap: 2.5rem;
+    padding-bottom: 5rem;
 }
 :where(.page-cultures) .culture-card {
     background: #ffffff;
@@ -2224,7 +2223,7 @@ body.search-open { overflow: hidden; }
     border-right: 1px solid #e6e8e3;
     border-bottom: 1px solid #e6e8e3;
     border-radius: 0 8px 8px 0;
-    padding: 1.6rem;
+    padding: 2.5rem;
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.03);
     transition: transform 0.3s ease;
     position: relative;
@@ -2241,13 +2240,13 @@ body.search-open { overflow: hidden; }
     justify-content: space-between;
     align-items: flex-start;
     border-bottom: 2px solid #e6e8e3;
-    padding-bottom: 0.9rem;
-    margin-bottom: 1.1rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-cultures) .culture-title-row h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     margin: 0 0 0.5rem 0;
 }
 :where(.page-cultures) .region-tag {
@@ -2264,7 +2263,7 @@ body.search-open { overflow: hidden; }
 /* Accordion Structure */
 :where(.page-cultures) .culture-body-wrapper {
     position: relative;
-    max-height: 120px;
+    max-height: 220px;
     overflow: hidden;
     transition: max-height 0.6s ease;
 }
@@ -2276,7 +2275,7 @@ body.search-open { overflow: hidden; }
     bottom: 0;
     left: 0;
     right: 0;
-    height: 70px;
+    height: 120px;
     background: linear-gradient(transparent, #ffffff);
     pointer-events: none;
     transition: opacity 0.4s;
@@ -2287,8 +2286,8 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .culture-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.6rem;
-    padding-bottom: 0.9rem;
+    gap: 2.5rem;
+    padding-bottom: 1rem;
 }
 :where(.page-cultures) .read-more-btn {
     background: none;
@@ -2300,7 +2299,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    margin-top: 0.9rem;
+    margin-top: 1rem;
     padding: 0.5rem 0;
 }
 :where(.page-cultures) .read-more-btn:hover {
@@ -2310,7 +2309,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .culture-section h4 {
     font-family: "Georgia", serif;
     color: #3c6b5f;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     margin-bottom: 0.75rem;
     border-bottom: 1px dashed #d6dbd2;
     padding-bottom: 0.4rem;
@@ -2319,7 +2318,7 @@ body.search-open { overflow: hidden; }
     font-size: 1rem;
     color: #555;
     margin-bottom: 0.6rem;
-    line-height: 1.65;
+    line-height: 1.8;
     text-align: justify;
 }
 /* Visual Gallery Feature */
@@ -2327,9 +2326,9 @@ body.search-open { overflow: hidden; }
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1rem;
-    margin-top: 1.1rem;
-    padding-top: 1.1rem;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
     border-top: 1px dashed #d6dbd2;
 }
 :where(.page-cultures) .gallery-item {
@@ -2362,7 +2361,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0.9rem;
+    padding: 1rem;
     background: rgba(244, 241, 234, 0.85);
 }
 :where(.page-cultures) .gallery-item-placeholder {
@@ -2374,7 +2373,7 @@ body.search-open { overflow: hidden; }
     text-align: center;
 }
 :where(.page-cultures) .gallery-item-placeholder i {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     color: #d4af37;
 }
 :where(.page-cultures) .gallery-item-placeholder span {
@@ -2401,7 +2400,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-left: 4px solid #d4af37;
     border-radius: 6px;
-    padding: 1.25rem;
+    padding: 1.75rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
     position: relative;
 }
@@ -2438,23 +2437,23 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-top: 4px solid #3c6b5f;
     border-radius: 6px;
-    padding: 1.4rem;
+    padding: 2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 :where(.page-cultures) .story-sidebar-box h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-cultures) .story-sidebar-box p {
     color: #555;
     font-size: 0.9rem;
     line-height: 1.5;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-cultures) .form-group {
-    margin-bottom: 1rem;
+    margin-bottom: 1.25rem;
     display: flex;
     flex-direction: column;
 }
@@ -2486,7 +2485,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .submit-btn {
     background-color: #3c6b5f;
     color: #fff;
-    padding: 0.8rem;
+    padding: 0.85rem;
     font-weight: 600;
     border: none;
     border-radius: 4px;
@@ -2530,11 +2529,11 @@ body.search-open { overflow: hidden; }
     transform: translateX(-50%);
     background: #2f3e2b;
     color: #fffdf9;
-    padding: 0.9rem 1.4rem;
+    padding: 1rem 2rem;
     border-radius: 8px 8px 0 0;
     display: flex;
     align-items: center;
-    gap: 1.1rem;
+    gap: 1.5rem;
     transition: bottom 0.3s ease-in-out;
     z-index: 1000;
     box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
@@ -2549,7 +2548,7 @@ body.search-open { overflow: hidden; }
     background-color: #d4af37;
     color: #2f3e2b;
     border: none;
-    padding: 0.6rem 1rem;
+    padding: 0.6rem 1.2rem;
     font-weight: bold;
     border-radius: 4px;
     cursor: pointer;
@@ -2570,7 +2569,7 @@ body.search-open { overflow: hidden; }
     z-index: 2000;
     justify-content: center;
     align-items: center;
-    padding: 0.9rem;
+    padding: 1rem;
 }
 :where(.page-cultures) .compare-modal.active {
     display: flex;
@@ -2581,7 +2580,7 @@ body.search-open { overflow: hidden; }
     max-width: 1200px;
     max-height: 90vh;
     border-radius: 8px;
-    padding: 1.6rem;
+    padding: 2.5rem;
     overflow-y: auto;
     position: relative;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -2592,7 +2591,7 @@ body.search-open { overflow: hidden; }
     right: 1.5rem;
     background: #f4f1ea;
     border: 1px solid #d6dbd2;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     cursor: pointer;
     color: #2f3e2b;
     width: 35px;
@@ -2608,16 +2607,16 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-cultures) .comparison-grid {
     display: flex;
-    gap: 1.1rem;
-    margin-top: 1.1rem;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
     overflow-x: auto;
-    padding-bottom: 0.9rem;
+    padding-bottom: 1rem;
 }
 :where(.page-cultures) .compare-column {
     flex: 1;
     min-width: 320px;
     background: #ffffff;
-    padding: 1.1rem;
+    padding: 1.5rem;
     border-radius: 6px;
     border: 1px solid #e6e8e3;
     border-top: 4px solid #3c6b5f;
@@ -2639,7 +2638,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .filter-selects {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.8rem;
+    gap: 0.9rem;
 }
 :where(.page-cultures) .filter-select-group label {
     display: block;
@@ -2673,9 +2672,9 @@ body.search-open { overflow: hidden; }
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 0.9rem;
+    gap: 1rem;
     border-top: 1px solid #e4e1da;
-    padding-top: 0.9rem;
+    padding-top: 1rem;
 }
 :where(.page-cultures) #results-count {
     font-size: 0.9rem;
@@ -2685,7 +2684,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .results-actions {
     display: flex;
     align-items: center;
-    gap: 0.9rem;
+    gap: 1rem;
     flex-wrap: wrap;
 }
 :where(.page-cultures) .text-btn {
@@ -2709,7 +2708,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .view-btn {
     background: #ffffff;
     border: none;
-    padding: 0.45rem 0.8rem;
+    padding: 0.45rem 0.9rem;
     font-size: 0.85rem;
     font-weight: 600;
     color: #2f3e2b;
@@ -2723,12 +2722,12 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .culture-facts {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.8rem 1rem;
+    gap: 0.9rem 1.25rem;
     background: #f9f7f2;
     border: 1px solid #eeeae1;
     border-radius: 6px;
-    padding: 0.9rem 1rem;
-    margin-bottom: 1.1rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-cultures) .fact {
     display: flex;
@@ -2765,7 +2764,7 @@ body.search-open { overflow: hidden; }
     background: #ffffff;
     border: 1px solid #e6e8e3;
     border-radius: 8px;
-    margin-bottom: 1.9rem;
+    margin-bottom: 3rem;
 }
 :where(.page-cultures) .glance-wrapper.visible {
     display: block;
@@ -2837,7 +2836,7 @@ body.search-open { overflow: hidden; }
     background: transparent;
     color: #fffdf9;
     border: 1px solid rgba(255, 253, 249, 0.5);
-    padding: 0.6rem 0.9rem;
+    padding: 0.6rem 1rem;
     border-radius: 4px;
     cursor: pointer;
     font-weight: 600;
@@ -2865,13 +2864,13 @@ body.search-open { overflow: hidden; }
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-top: 0.9rem;
+    margin-top: 1rem;
 }
 :where(.page-cultures) .topic-tab {
     background: #ffffff;
     border: 1px solid #d6dbd2;
     color: #2f3e2b;
-    padding: 0.45rem 0.8rem;
+    padding: 0.45rem 0.9rem;
     border-radius: 20px;
     font-size: 0.85rem;
     font-weight: 600;
@@ -2884,19 +2883,19 @@ body.search-open { overflow: hidden; }
     border-color: #3c6b5f;
 }
 :where(.page-cultures) .shared-threads {
-    margin-top: 1rem;
+    margin-top: 1.25rem;
     font-size: 0.9rem;
     color: #2f3e2b;
     background: #f4f1ea;
     border-left: 4px solid #c29262;
-    padding: 0.75rem 0.9rem;
+    padding: 0.75rem 1rem;
     border-radius: 0 6px 6px 0;
 }
 :where(.page-cultures) .shared-threads:empty {
     display: none;
 }
 :where(.page-cultures) .compare-column .fact {
-    margin-bottom: 0.8rem;
+    margin-bottom: 0.9rem;
 }
 :where(.page-cultures) .compare-topic-heading {
     font-family: "Georgia", serif;
@@ -2907,7 +2906,7 @@ body.search-open { overflow: hidden; }
 :where(.page-cultures) .engine-link {
     font-size: 0.9rem;
     color: #555;
-    margin-top: 0.9rem;
+    margin-top: 1rem;
 }
 :where(.page-cultures) .engine-link a {
     color: #3c6b5f;
@@ -2938,7 +2937,7 @@ body.search-open { overflow: hidden; }
     }
     :where(.page-cultures) .culture-title-row {
         flex-direction: column;
-        gap: 0.9rem;
+        gap: 1rem;
     }
     :where(.page-cultures) .culture-facts {
         grid-template-columns: 1fr;
@@ -2953,19 +2952,11 @@ body.search-open { overflow: hidden; }
     :where(.page-cultures) .compare-bar {
         flex-wrap: wrap;
         gap: 0.75rem;
-        padding: 0.9rem;
+        padding: 1rem;
     }
     :where(.page-cultures) .compare-content {
-        padding: 1.1rem 0.9rem;
+        padding: 1.5rem 1rem;
     }
-}
-
-/* Two culture cards side by side on computers; an opened card takes the full width */
-@media (min-width: 1200px) {
-    .page-cultures .cultures-list { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .page-cultures .culture-card.expanded { grid-column: 1 / -1; }
-    .page-cultures .culture-card:not(.expanded) .culture-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .page-cultures .culture-card:not(.expanded) .culture-grid { grid-template-columns: 1fr; }
 }
 
 /* --- Free Dialogue --- */
@@ -2974,21 +2965,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.page-dialogue) .dialogue-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.5rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.page-dialogue) .dialogue-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.9;
     line-height: 1.6;
     position: relative;
@@ -3006,17 +2997,17 @@ body.search-open { overflow: hidden; }
 /* Layout Architecture */
 :where(.page-dialogue) .dialogue-layout {
     max-width: 1200px;
-    margin: 2.4rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
     display: flex;
-    gap: 1.9rem;
+    gap: 3rem;
     align-items: flex-start;
 }
 :where(.page-dialogue) .main-feed {
     flex: 2;
     display: flex;
     flex-direction: column;
-    gap: 1.9rem;
+    gap: 3rem;
 }
 :where(.page-dialogue) .dialogue-sidebar {
     flex: 1.1;
@@ -3024,17 +3015,17 @@ body.search-open { overflow: hidden; }
     top: 100px;
     display: flex;
     flex-direction: column;
-    gap: 1.4rem;
+    gap: 2rem;
 }
 /* Section Titles */
 :where(.page-dialogue) .section-title {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
+    font-size: 2rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
     margin-top: 0;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -3045,7 +3036,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-left: 4px solid #3c6b5f;
     border-radius: 8px;
-    padding: 1.4rem;
+    padding: 2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 :where(.page-dialogue) .thread-meta {
@@ -3067,20 +3058,20 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-dialogue) .thread-card h3 {
     font-family: "Georgia", serif;
-    font-size: 1.35rem;
+    font-size: 1.6rem;
     color: #2f3e2b;
-    margin: 0 0 0.9rem 0;
+    margin: 0 0 1rem 0;
 }
 :where(.page-dialogue) .thread-card p {
     color: #555;
     line-height: 1.6;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-dialogue) .thread-actions {
     border-top: 1px solid #e6e8e3;
-    padding-top: 0.9rem;
+    padding-top: 1rem;
     display: flex;
-    gap: 0.9rem;
+    gap: 1rem;
 }
 :where(.page-dialogue) .action-btn {
     background: none;
@@ -3101,10 +3092,10 @@ body.search-open { overflow: hidden; }
 /* Comments Section */
 :where(.page-dialogue) .comments-section {
     display: none;
-    margin-top: 1.1rem;
+    margin-top: 1.5rem;
     background: #f4f1ea;
     border-radius: 6px;
-    padding: 1.1rem;
+    padding: 1.5rem;
 }
 :where(.page-dialogue) .comments-section.active {
     display: block;
@@ -3112,10 +3103,10 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-dialogue) .comment {
     background: #fffdf9;
-    padding: 0.9rem;
+    padding: 1rem;
     border-radius: 4px;
     border: 1px solid #d6dbd2;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-dialogue) .comment-author {
     font-weight: bold;
@@ -3138,9 +3129,9 @@ body.search-open { overflow: hidden; }
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
-    margin-top: 1rem;
+    margin-top: 1.25rem;
     border-top: 1px dashed #d6dbd2;
-    padding-top: 0.9rem;
+    padding-top: 1rem;
 }
 :where(.page-dialogue) .reply-box textarea,
 :where(.page-dialogue) .reply-box input {
@@ -3166,7 +3157,7 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fff;
     border: none;
-    padding: 0.65rem 1rem;
+    padding: 0.65rem 1.25rem;
     border-radius: 4px;
     font-weight: bold;
     cursor: pointer;
@@ -3179,7 +3170,7 @@ body.search-open { overflow: hidden; }
 :where(.page-dialogue) .qa-board {
     display: flex;
     flex-direction: column;
-    gap: 1.1rem;
+    gap: 1.5rem;
 }
 :where(.page-dialogue) .qa-card {
     background: #fffdf9;
@@ -3188,11 +3179,11 @@ body.search-open { overflow: hidden; }
     overflow: hidden;
 }
 :where(.page-dialogue) .question-box {
-    padding: 1.1rem;
+    padding: 1.5rem;
     background: #f9f8f6;
     border-bottom: 1px solid #e6e8e3;
     display: flex;
-    gap: 0.9rem;
+    gap: 1rem;
     align-items: flex-start;
 }
 :where(.page-dialogue) .q-icon {
@@ -3211,7 +3202,7 @@ body.search-open { overflow: hidden; }
     margin: 0;
     font-weight: bold;
     color: #2f3e2b;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     line-height: 1.5;
 }
 :where(.page-dialogue) .question-author {
@@ -3222,9 +3213,9 @@ body.search-open { overflow: hidden; }
     font-weight: normal;
 }
 :where(.page-dialogue) .answer-box {
-    padding: 1.1rem;
+    padding: 1.5rem;
     display: flex;
-    gap: 0.9rem;
+    gap: 1rem;
     align-items: flex-start;
 }
 :where(.page-dialogue) .a-icon {
@@ -3250,15 +3241,15 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-top: 4px solid #3c6b5f;
     border-radius: 6px;
-    padding: 1.4rem;
+    padding: 2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 :where(.page-dialogue) .sidebar-box h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-dialogue) .guidelines-list {
     list-style: none;
@@ -3277,14 +3268,14 @@ body.search-open { overflow: hidden; }
     content: "•";
     color: #d4af37;
     font-weight: bold;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     position: absolute;
     left: 0;
     top: -5px;
 }
 /* Submission Form */
 :where(.page-dialogue) .form-group {
-    margin-bottom: 0.9rem;
+    margin-bottom: 1.1rem;
     display: flex;
     flex-direction: column;
 }
@@ -3324,7 +3315,7 @@ body.search-open { overflow: hidden; }
 :where(.page-dialogue) .submit-btn {
     background-color: #3c6b5f;
     color: #fff;
-    padding: 0.8rem;
+    padding: 0.85rem;
     font-weight: bold;
     border: none;
     border-radius: 4px;
@@ -3361,36 +3352,36 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
 }
 :where(.page-donate) .donate-header h1 {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 2.5rem;
+    margin: 0 0 1rem 0;
 }
 :where(.page-donate) .donate-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     opacity: 0.9;
     line-height: 1.6;
 }
 :where(.page-donate) .donate-container {
     max-width: 800px;
-    margin: 2.4rem auto 2.9rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto 5rem auto;
+    padding: 0 2rem;
     text-align: center;
 }
 :where(.page-donate) .donate-container h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
-    margin-bottom: 0.9rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 :where(.page-donate) .donate-container p.lead-text {
     color: #555;
     font-size: 1.05rem;
-    margin-bottom: 1.6rem;
+    margin-bottom: 2.5rem;
     line-height: 1.6;
 }
 /* Donate Card Styling */
@@ -3401,7 +3392,7 @@ body.search-open { overflow: hidden; }
     border-radius: 8px;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
     width: 100%;
-    padding: 1.9rem 1.4rem;
+    padding: 3rem 2rem;
     box-sizing: border-box;
 }
 :where(.page-donate) .donate-button {
@@ -3409,10 +3400,10 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     font-family: "Georgia", serif;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     font-weight: bold;
     text-decoration: none;
-    padding: 0.9rem 1.9rem;
+    padding: 1.1rem 3rem;
     border-radius: 8px;
     box-shadow: 0 4px 14px rgba(60, 107, 95, 0.25);
     transition:
@@ -3425,7 +3416,7 @@ body.search-open { overflow: hidden; }
     transform: translateY(-2px);
 }
 :where(.page-donate) .payment-methods {
-    margin: 1.25rem 0 0 0;
+    margin: 1.75rem 0 0 0;
     color: #555;
     font-size: 1rem;
     line-height: 1.6;
@@ -3440,13 +3431,13 @@ body.search-open { overflow: hidden; }
     background: #f7f5ef;
     border: 1px solid #e6e8e3;
     border-radius: 8px;
-    margin-top: 1.4rem;
-    padding: 1.4rem;
+    margin-top: 2rem;
+    padding: 2rem;
 }
 :where(.page-donate) .zelle-container h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     margin: 0 0 0.75rem 0;
 }
 :where(.page-donate) .zelle-container p {
@@ -3465,7 +3456,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-donate) .zelle-email strong {
     color: #3c6b5f;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     word-break: break-all;
 }
 :where(.page-donate) .copy-button {
@@ -3473,7 +3464,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #3c6b5f;
     color: #3c6b5f;
     border-radius: 6px;
-    padding: 0.35rem 0.8rem;
+    padding: 0.35rem 0.9rem;
     font-size: 0.9rem;
     cursor: pointer;
 }
@@ -3485,11 +3476,11 @@ body.search-open { overflow: hidden; }
 @media (max-width: 599px) {
     :where(.page-donate) .zeffy-container,
     :where(.page-donate) .zelle-container {
-        padding: 1.4rem 1rem;
+        padding: 2rem 1.25rem;
     }
     :where(.page-donate) .donate-button {
         display: block;
-        padding: 0.9rem 1.1rem;
+        padding: 1rem 1.5rem;
     }
 }
 
@@ -3500,26 +3491,26 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
 }
 :where(.page-events) .events-header h1 {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 2.5rem;
+    margin: 0 0 1rem 0;
 }
 :where(.page-events) .events-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     opacity: 0.9;
 }
 /* Two-Column Layout Container */
 :where(.page-events) .events-layout-container {
     max-width: 1100px;
-    margin: 1.9rem auto;
-    padding: 0 1.4rem;
+    margin: 3rem auto;
+    padding: 0 2rem;
     display: flex;
-    gap: 2.1rem; /* Gap between left content and right sidebar */
+    gap: 3.5rem; /* Gap between left content and right sidebar */
 }
 /* Left Column: Main Event Cards */
 :where(.page-events) .main-events-content {
@@ -3527,11 +3518,11 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-events) .section-subtitle {
     font-family: "Georgia", serif;
-    font-size: 1.45rem;
+    font-size: 1.75rem;
     color: #2f3e2b;
     border-bottom: 2px solid #e6e8e3;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
 }
 /* Tab Content Switching Logic Styles */
 :where(.page-events) .tab-content {
@@ -3545,9 +3536,9 @@ body.search-open { overflow: hidden; }
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
     background-color: #f4f1ea;
-    padding: 0.9rem;
+    padding: 1rem;
     border-radius: 8px;
     border: 1px solid #e4e1da;
 }
@@ -3555,7 +3546,7 @@ body.search-open { overflow: hidden; }
     background-color: #ffffff;
     border: 1px solid #d6dbd2;
     color: #2f3e2b;
-    padding: 0.5rem 0.9rem;
+    padding: 0.5rem 1rem;
     border-radius: 20px;
     font-size: 0.85rem;
     font-weight: 600;
@@ -3577,7 +3568,7 @@ body.search-open { overflow: hidden; }
 :where(.page-events) .cultures-list {
     display: flex;
     flex-direction: column;
-    gap: 1.4rem; /* Slightly more space for in-depth content */
+    gap: 2rem; /* Slightly more space for in-depth content */
 }
 :where(.page-events) .culture-card {
     background: #ffffff;
@@ -3586,7 +3577,7 @@ body.search-open { overflow: hidden; }
     border-right: 1px solid #e6e8e3;
     border-bottom: 1px solid #e6e8e3;
     border-radius: 0 8px 8px 0;
-    padding: 1.5rem;
+    padding: 2.2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
     text-align: left;
     transition: all 0.3s ease;
@@ -3599,7 +3590,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     border-bottom: 1px dashed #e6e8e3;
     padding-bottom: 0.75rem;
 }
@@ -3607,7 +3598,7 @@ body.search-open { overflow: hidden; }
     margin: 0;
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.25rem;
+    font-size: 1.4rem;
 }
 :where(.page-events) .culture-date {
     font-weight: bold;
@@ -3620,12 +3611,12 @@ body.search-open { overflow: hidden; }
 :where(.page-events) .culture-card p {
     color: #555555;
     font-size: 0.95rem;
-    line-height: 1.65;
-    margin: 0 0 1.1rem 0;
+    line-height: 1.8;
+    margin: 0 0 1.5rem 0;
 }
 :where(.page-events) .culture-card strong.sub-header {
     display: block;
-    margin-top: 0.9rem;
+    margin-top: 1rem;
     margin-bottom: 0.4rem;
     color: #2f3e2b;
     font-family: "Georgia", serif;
@@ -3654,7 +3645,7 @@ body.search-open { overflow: hidden; }
 :where(.page-events) .sidebar-nav-list {
     list-style: none;
     padding: 0;
-    margin: 0 0 1.4rem 0;
+    margin: 0 0 2rem 0;
     border-bottom: 1px solid #e6e8e3;
 }
 :where(.page-events) .sidebar-nav-list li {
@@ -3662,7 +3653,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-events) .sidebar-nav-list a {
     display: block;
-    padding: 0.8rem 0;
+    padding: 0.9rem 0;
     color: #3c6b5f;
     text-decoration: none;
     font-size: 1.05rem;
@@ -3687,7 +3678,7 @@ body.search-open { overflow: hidden; }
     background-color: #f4f1ea;
     border: 1px solid #e4e1da;
     border-radius: 6px;
-    padding: 1.1rem;
+    padding: 1.5rem;
     font-size: 0.9rem;
 }
 :where(.page-events) .sidebar-info-box h3 {
@@ -3705,20 +3696,20 @@ body.search-open { overflow: hidden; }
 :where(.page-events) .stay-tuned-container {
     border: 2px dashed #d6dbd2;
     border-radius: 12px;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
     text-align: center;
     background-color: #fffdf9;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
 }
 :where(.page-events) .stay-tuned-title {
     font-family: "Georgia", serif;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     color: #2f3e2b;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-events) .stay-tuned-text {
     color: #555555;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     max-width: 500px;
     margin: 0 auto;
     line-height: 1.6;
@@ -3727,7 +3718,7 @@ body.search-open { overflow: hidden; }
 @media (max-width: 900px) {
     :where(.page-events) .events-layout-container {
         flex-direction: column;
-        gap: 1.6rem;
+        gap: 2.5rem;
     }
     :where(.page-events) .events-sidebar {
         position: static;
@@ -3745,17 +3736,24 @@ body.search-open { overflow: hidden; }
     color: #3c6b5f;
     text-decoration: underline;
 }
-/* The Religions picture has words near its edges, so these photos are a little taller */
-.page-index #explore .card-photo { aspect-ratio: 16 / 10; }
+/* The two card sections (Explore Religions & Cultures, Engaging with Culture) use a more
+   compact size than the rest of the page. */
+.page-index :is(#explore, #programs) { padding: 2.5rem 1.4rem; line-height: 1.6; }
+.page-index :is(#explore, #programs) h2 { font-size: 1.75rem; margin-bottom: 1.1rem; }
+.page-index :is(#explore, #programs) .grid { gap: 1.6rem; margin-top: 1.9rem; }
+.page-index :is(#explore, #programs) .card { padding: 1.6rem 1.4rem; }
+.page-index :is(#explore, #programs) .card h3 { margin-bottom: 0.9rem; }
+.page-index :is(#explore, #programs) .card-photo-link { margin: -1.6rem -1.4rem 1.1rem; }
 /* Four initiatives side by side on computers, two by two on tablets, one per row on phones */
 .page-index #programs .grid { grid-template-columns: repeat(4, 1fr); gap: 1.25rem; max-width: 1200px; }
+.page-index #programs .card-photo { aspect-ratio: 16 / 9; }
 @media (max-width: 1000px) { .page-index #programs .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .page-index #programs .grid { grid-template-columns: 1fr; } }
 /* Custom contact layout styles to support the form layout cleanly */
 :where(.page-index) .contact-container {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
-    gap: 1.9rem;
+    gap: 3rem;
     text-align: left;
     max-width: 1000px;
     margin: 0 auto;
@@ -3767,7 +3765,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-index) .contact-form {
     background: #f4f1ea;
-    padding: 1.6rem;
+    padding: 2.5rem;
     border-radius: 6px;
     border-top: 4px solid #3c6b5f;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
@@ -3775,11 +3773,11 @@ body.search-open { overflow: hidden; }
 :where(.page-index) .form-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.9rem;
-    margin-bottom: 0.9rem;
+    gap: 1rem;
+    margin-bottom: 1rem;
 }
 :where(.page-index) .form-group {
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     display: flex;
     flex-direction: column;
 }
@@ -3808,7 +3806,7 @@ body.search-open { overflow: hidden; }
 :where(.page-index) .form-submit-btn {
     background-color: #3c6b5f;
     color: #fff;
-    padding: 0.8rem;
+    padding: 0.85rem;
     font-weight: 600;
     border: none;
     border-radius: 4px;
@@ -3823,7 +3821,7 @@ body.search-open { overflow: hidden; }
 @media (max-width: 768px) {
     :where(.page-index) .contact-container {
         grid-template-columns: 1fr;
-        gap: 1.4rem;
+        gap: 2rem;
     }
     :where(.page-index) .contact-info {
         text-align: center;
@@ -3840,7 +3838,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-index) .insight-card {
     max-width: 960px;
-    margin: 1.4rem auto 0;
+    margin: 2rem auto 0;
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
     text-align: left;
@@ -3858,7 +3856,7 @@ body.search-open { overflow: hidden; }
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    padding: 1.4rem 1rem;
+    padding: 2rem 1.25rem;
     text-align: center;
     position: relative;
 }
@@ -3878,7 +3876,7 @@ body.search-open { overflow: hidden; }
     justify-content: center;
     background: rgba(255, 253, 249, 0.12);
     border: 2px solid rgba(212, 175, 55, 0.6);
-    font-size: 1.8rem;
+    font-size: 2.3rem;
     color: #E9C98F;
     margin-bottom: 0.4rem;
 }
@@ -3896,7 +3894,7 @@ body.search-open { overflow: hidden; }
 :where(.page-index) .insight-card[data-faith="Secular Worldviews"] [data-icon="Secular Worldviews"] { display: inline-block; }
 :where(.page-index) .insight-faith {
     font-family: 'Georgia', serif;
-    font-size: 1.2rem;
+    font-size: 1.35rem;
     font-weight: 700;
     line-height: 1.25;
 }
@@ -3906,7 +3904,7 @@ body.search-open { overflow: hidden; }
     text-transform: uppercase;
     color: #D8C3A5;
 }
-:where(.page-index) .insight-main { padding: 1.4rem 1.55rem 1.4rem; }
+:where(.page-index) .insight-main { padding: 2.1rem 2.4rem 2rem; }
 :where(.page-index) .insight-tag {
     display: inline-flex;
     align-items: center;
@@ -3924,7 +3922,7 @@ body.search-open { overflow: hidden; }
 :where(.page-index) .insight-belief p {
     font-size: 1.05rem;
     color: #6b7468;
-    margin: 0.5rem 0 1rem;
+    margin: 0.5rem 0 1.3rem;
     text-decoration: line-through;
     text-decoration-color: rgba(156, 90, 51, 0.45);
     text-decoration-thickness: 1.5px;
@@ -3934,14 +3932,14 @@ body.search-open { overflow: hidden; }
     font-size: clamp(1.15rem, 2.1vw, 1.4rem);
     line-height: 1.55;
     color: #2F3E2B;
-    margin: 0.6rem 0 1.1rem;
+    margin: 0.6rem 0 1.5rem;
 }
 :where(.page-index) .insight-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.75rem 1rem;
-    padding-top: 1rem;
+    gap: 0.75rem 1.25rem;
+    padding-top: 1.2rem;
     border-top: 1px solid #EDE8DD;
 }
 :where(.page-index) .insight-link {
@@ -3952,7 +3950,7 @@ body.search-open { overflow: hidden; }
     color: #fff;
     text-decoration: none;
     font-weight: 600;
-    padding: 0.65rem 1rem;
+    padding: 0.65rem 1.2rem;
     border-radius: 6px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     transition: background-color 0.2s ease;
@@ -3982,10 +3980,10 @@ body.search-open { overflow: hidden; }
 }
 @media (max-width: 700px) {
     :where(.page-index) .insight-card { grid-template-columns: 1fr; }
-    :where(.page-index) .insight-side { flex-direction: row; justify-content: flex-start; padding: 0.9rem 1rem 1rem; gap: 0.8rem; flex-wrap: wrap; text-align: left; }
-    :where(.page-index) .insight-icon { width: 56px; height: 56px; font-size: 1.3rem; margin: 0; }
+    :where(.page-index) .insight-side { flex-direction: row; justify-content: flex-start; padding: 1.1rem 1.25rem 1.3rem; gap: 0.9rem; flex-wrap: wrap; text-align: left; }
+    :where(.page-index) .insight-icon { width: 56px; height: 56px; font-size: 1.5rem; margin: 0; }
     :where(.page-index) .insight-side .insight-date { flex-basis: 100%; margin-top: -0.4rem; padding-left: calc(56px + 0.9rem); }
-    :where(.page-index) .insight-main { padding: 1.1rem 1rem 1.1rem; }
+    :where(.page-index) .insight-main { padding: 1.5rem 1.3rem 1.5rem; }
 }
 
 /* --- Podcast --- */
@@ -3994,17 +3992,17 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
 }
 :where(.page-podcast) .podcast-hero h1 {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
+    font-size: 2.5rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-podcast) .podcast-hero p {
     max-width: 600px;
     margin: 0 auto;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     opacity: 0.9;
     line-height: 1.6;
 }
@@ -4012,15 +4010,15 @@ body.search-open { overflow: hidden; }
 :where(.page-podcast) .platform-badges {
     display: flex;
     justify-content: center;
-    gap: 1.1rem;
+    gap: 1.5rem;
     flex-wrap: wrap;
-    margin-top: 1.1rem;
+    margin-top: 1.5rem;
 }
 :where(.page-podcast) .badge {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.75rem 1.1rem;
+    padding: 0.75rem 1.5rem;
     border-radius: 30px;
     text-decoration: none;
     color: #fff;
@@ -4049,11 +4047,11 @@ body.search-open { overflow: hidden; }
 /* Featured Episode Section */
 :where(.page-podcast) .featured-episode {
     max-width: 900px;
-    margin: 1.9rem auto;
+    margin: 3rem auto;
     background: #fffdf9;
     border: 1px solid #d6dbd2;
     border-radius: 8px;
-    padding: 1.6rem;
+    padding: 2.5rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
 }
 :where(.page-podcast) .featured-tag {
@@ -4068,21 +4066,21 @@ body.search-open { overflow: hidden; }
 :where(.page-podcast) .featured-episode h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
-    margin-bottom: 0.9rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 :where(.page-podcast) .episode-meta {
     color: #777;
     font-size: 0.9rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 :where(.page-podcast) .episode-meta span {
-    margin-right: 1.1rem;
+    margin-right: 1.5rem;
 }
 :where(.page-podcast) .featured-episode p {
     color: #555;
     line-height: 1.6;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 /* App Redirect Buttons for Latest Episode */
 :where(.page-podcast) .listen-actions-label {
@@ -4093,14 +4091,14 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-podcast) .listen-actions {
     display: flex;
-    gap: 0.9rem;
+    gap: 1rem;
     flex-wrap: wrap;
 }
 :where(.page-podcast) .listen-btn {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.75rem 1rem;
+    padding: 0.75rem 1.25rem;
     border-radius: 4px;
     text-decoration: none;
     font-weight: 600;
@@ -4118,25 +4116,25 @@ body.search-open { overflow: hidden; }
     text-align: center;
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
-    margin-top: 2.4rem;
-    margin-bottom: 1.4rem;
+    font-size: 2rem;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
 }
 :where(.page-podcast) .episode-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1.4rem;
+    gap: 2rem;
     max-width: 900px;
-    margin: 0 auto 2.9rem auto;
-    padding: 0 1.1rem;
+    margin: 0 auto 5rem auto;
+    padding: 0 1.5rem;
 }
 :where(.page-podcast) .episode-card {
     background: #fffdf9;
     border: 1px solid #d6dbd2;
     border-radius: 8px;
-    padding: 1.1rem;
+    padding: 1.5rem;
     display: flex;
-    gap: 1.1rem;
+    gap: 1.5rem;
     align-items: center;
     transition: transform 0.2s;
 }
@@ -4146,7 +4144,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-podcast) .episode-number {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
+    font-size: 2.5rem;
     color: #d6dbd2;
     font-weight: bold;
     min-width: 60px;
@@ -4158,20 +4156,20 @@ body.search-open { overflow: hidden; }
 :where(.page-podcast) .episode-content h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.15rem;
+    font-size: 1.25rem;
     margin-bottom: 0.4rem;
 }
 :where(.page-podcast) .episode-card p {
     color: #666;
     font-size: 0.95rem;
     line-height: 1.5;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 /* Links for Individual Archive Cards */
 :where(.page-podcast) .episode-links {
     display: flex;
     align-items: center;
-    gap: 0.9rem;
+    gap: 1rem;
     flex-wrap: wrap;
 }
 :where(.page-podcast) .episode-links span {
@@ -4206,43 +4204,43 @@ body.search-open { overflow: hidden; }
     }
     :where(.page-podcast) .episode-number {
         text-align: left;
-        font-size: 1.6rem;
+        font-size: 2rem;
     }
 }
 /* Stay Tuned Graphic Container (same look as Topics, Events and Comparisons) */
 :where(.page-podcast) .stay-tuned-container {
     max-width: 900px;
-    margin: 1.9rem auto;
+    margin: 3rem auto;
     border: 2px dashed #d6dbd2;
     border-radius: 12px;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
     text-align: center;
     background-color: #fffdf9;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
 }
 :where(.page-podcast) .stay-tuned-icon {
-    font-size: 2.2rem;
+    font-size: 3rem;
     color: #d4af37;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-podcast) .stay-tuned-title {
     font-family: "Georgia", serif;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     color: #2f3e2b;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-podcast) .stay-tuned-text {
     color: #555555;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto;
     line-height: 1.6;
 }
 @media (max-width: 599px) {
     :where(.page-podcast) .stay-tuned-container {
-        margin: 1.4rem 0.9rem;
-        padding: 1.9rem 1rem;
+        margin: 2rem 1rem;
+        padding: 3rem 1.25rem;
     }
 }
 
@@ -4252,21 +4250,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.page-religions) .religions-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.3rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.2rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.page-religions) .religions-header p {
     max-width: 720px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.92;
     line-height: 1.6;
     position: relative;
@@ -4284,8 +4282,8 @@ body.search-open { overflow: hidden; }
 /* Main Container */
 :where(.page-religions) .religions-page-container {
     max-width: 1200px;
-    margin: 2.1rem auto 2.9rem auto;
-    padding: 0 1.4rem;
+    margin: 3.5rem auto 5rem auto;
+    padding: 0 2rem;
 }
 /* General Description Section */
 :where(.page-religions) .religion-overview-box {
@@ -4293,24 +4291,24 @@ body.search-open { overflow: hidden; }
     border: 1px solid #d6dbd2;
     border-left: 5px solid #d4af37;
     border-radius: 8px;
-    padding: 1.6rem 1.9rem;
-    margin-bottom: 1.9rem;
+    padding: 2.5rem 3rem;
+    margin-bottom: 3rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
 }
 :where(.page-religions) .religion-overview-box h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
+    font-size: 2rem;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     border-bottom: 1px solid #e6e8e3;
     padding-bottom: 0.75rem;
 }
 :where(.page-religions) .religion-overview-box p {
     color: #555;
     font-size: 1.05rem;
-    line-height: 1.65;
-    margin-bottom: 0.9rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
 }
 :where(.page-religions) .religion-overview-box p:last-child {
     margin-bottom: 0;
@@ -4318,17 +4316,17 @@ body.search-open { overflow: hidden; }
 /* Search Bar Area (Name Search Only) */
 :where(.page-religions) .search-section {
     background-color: #f4f1ea;
-    padding: 1.1rem 1.4rem;
+    padding: 1.5rem 2rem;
     border-radius: 8px;
     border: 1px solid #e4e1da;
-    margin-bottom: 1.9rem;
+    margin-bottom: 3rem;
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
 }
 :where(.page-religions) .search-label {
     font-family: "Georgia", serif;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     color: #2f3e2b;
     font-weight: bold;
     margin: 0;
@@ -4368,13 +4366,13 @@ body.search-open { overflow: hidden; }
     background: #fffdf9;
     border: 2px dashed #d6dbd2;
     border-radius: 8px;
-    padding: 1.9rem 1.4rem;
-    margin-bottom: 1.9rem;
+    padding: 3rem 2rem;
+    margin-bottom: 3rem;
 }
 :where(.page-religions) .empty-state-message h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     margin-top: 0;
     margin-bottom: 0.5rem;
 }
@@ -4386,7 +4384,7 @@ body.search-open { overflow: hidden; }
 :where(.page-religions) .religions-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-    gap: 1.4rem;
+    gap: 2rem;
 }
 :where(.page-religions) .religion-card {
     display: flex;
@@ -4396,7 +4394,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #e6e8e3;
     border-top: 4px solid #3c6b5f;
     border-radius: 8px;
-    padding: 1.4rem;
+    padding: 2rem;
     text-decoration: none;
     color: inherit;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
@@ -4417,8 +4415,8 @@ body.search-open { overflow: hidden; }
 :where(.page-religions) .card-top {
     display: flex;
     align-items: center;
-    gap: 0.9rem;
-    margin-bottom: 1rem;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
 }
 :where(.page-religions) .card-icon {
     width: 52px;
@@ -4429,7 +4427,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     flex-shrink: 0;
     border: 1px solid #e4e1da;
     transition:
@@ -4443,7 +4441,7 @@ body.search-open { overflow: hidden; }
 :where(.page-religions) .card-title-group h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.35rem;
+    font-size: 1.55rem;
     margin: 0 0 0.25rem 0;
 }
 :where(.page-religions) .card-subtitle {
@@ -4458,7 +4456,7 @@ body.search-open { overflow: hidden; }
     color: #555;
     font-size: 0.98rem;
     line-height: 1.65;
-    margin: 0 0 1.1rem 0;
+    margin: 0 0 1.5rem 0;
     flex-grow: 1;
 }
 :where(.page-religions) .card-cta {
@@ -4468,7 +4466,7 @@ body.search-open { overflow: hidden; }
     color: #3c6b5f;
     font-weight: 700;
     font-size: 0.95rem;
-    padding-top: 0.9rem;
+    padding-top: 1rem;
     border-top: 1px dashed #e6e8e3;
     transition:
         color 0.2s ease,
@@ -4480,10 +4478,10 @@ body.search-open { overflow: hidden; }
 }
 @media (max-width: 768px) {
     :where(.page-religions) .religions-header h1 {
-        font-size: 1.85rem;
+        font-size: 2.4rem;
     }
     :where(.page-religions) .religion-overview-box {
-        padding: 1.25rem;
+        padding: 1.75rem;
     }
     :where(.page-religions) .religions-grid {
         grid-template-columns: 1fr;
@@ -4496,33 +4494,33 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
 }
 :where(.page-social-media) .social-hero h1 {
     font-family: "Georgia", serif;
-    font-size: 1.9rem;
+    font-size: 2.5rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-social-media) .social-hero p {
     max-width: 600px;
     margin: 0 auto;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     opacity: 0.9;
 }
 /* Platform Grid and Cards */
 :where(.page-social-media) .platform-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.4rem;
+    gap: 2rem;
     max-width: 1100px;
-    margin: 1.9rem auto;
-    padding: 0 1.1rem;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
 }
 :where(.page-social-media) .platform-card {
     background: #fffdf9;
     border: 1px solid #d6dbd2;
     border-radius: 8px;
-    padding: 1.4rem;
+    padding: 2rem;
     text-align: center;
     transition:
         transform 0.3s ease,
@@ -4537,8 +4535,8 @@ body.search-open { overflow: hidden; }
 }
 /* Official Icon Styling with platform brand colors */
 :where(.page-social-media) .platform-icon {
-    font-size: 2.2rem;
-    margin-bottom: 0.9rem;
+    font-size: 3rem;
+    margin-bottom: 1rem;
     display: inline-block;
 }
 :where(.page-social-media) .icon-instagram {
@@ -4562,26 +4560,26 @@ body.search-open { overflow: hidden; }
 :where(.page-social-media) .platform-card h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-social-media) .platform-handle {
     font-family: monospace;
     color: #3c6b5f;
     font-weight: bold;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     font-size: 1rem;
 }
 :where(.page-social-media) .platform-card p {
     color: #555;
     font-size: 0.95rem;
     line-height: 1.5;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
 }
 /* Follow Buttons with Platform Brand Accents */
 :where(.page-social-media) .follow-btn {
     display: inline-block;
-    padding: 0.75rem 1.1rem;
+    padding: 0.75rem 1.5rem;
     font-weight: 600;
     text-decoration: none;
     border-radius: 4px;
@@ -4628,7 +4626,7 @@ body.search-open { overflow: hidden; }
 /* Join Conversation CTA */
 :where(.page-social-media) .cta-banner {
     background-color: #f4f1ea;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
     text-align: center;
     border-top: 1px solid #d6dbd2;
     border-bottom: 1px solid #d6dbd2;
@@ -4636,24 +4634,24 @@ body.search-open { overflow: hidden; }
 :where(.page-social-media) .cta-banner h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
-    margin-bottom: 0.9rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 :where(.page-social-media) .cta-banner p {
     max-width: 650px;
-    margin: 0 auto 1.1rem auto;
+    margin: 0 auto 1.5rem auto;
     color: #555;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     line-height: 1.6;
 }
 :where(.page-social-media) .hashtag {
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: bold;
     color: #3c6b5f;
     display: inline-block;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     background: #fffdf9;
-    padding: 0.5rem 1.1rem;
+    padding: 0.5rem 1.5rem;
     border-radius: 30px;
     border: 1px dashed #3c6b5f;
 }
@@ -4664,21 +4662,21 @@ body.search-open { overflow: hidden; }
     background-color: #3c6b5f;
     color: #fffdf9;
     text-align: center;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     position: relative;
     overflow: hidden;
 }
 :where(.page-topics) .topics-header h1 {
     font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 3.5rem;
+    margin: 0 0 1rem 0;
     position: relative;
     z-index: 2;
 }
 :where(.page-topics) .topics-header p {
     max-width: 700px;
     margin: 0 auto;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     opacity: 0.9;
     line-height: 1.6;
     position: relative;
@@ -4696,19 +4694,19 @@ body.search-open { overflow: hidden; }
 /* Layout Container */
 :where(.page-topics) .page-container {
     max-width: 1300px;
-    margin: 2.4rem auto;
-    padding: 0 1.4rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
 }
 /* Search and Filter Bar */
 :where(.page-topics) .topics-controls {
     background: #f4f1ea;
-    padding: 1.4rem;
+    padding: 2rem;
     border-radius: 8px;
     border: 1px solid #d6dbd2;
-    margin-bottom: 1.9rem;
+    margin-bottom: 3rem;
     display: flex;
     flex-direction: column;
-    gap: 1.1rem;
+    gap: 1.5rem;
 }
 :where(.page-topics) .search-bar-container {
     position: relative;
@@ -4722,7 +4720,7 @@ body.search-open { overflow: hidden; }
     top: 50%;
     transform: translateY(-50%);
     color: #3c6b5f;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
 }
 :where(.page-topics) .search-input {
     width: 100%;
@@ -4750,7 +4748,7 @@ body.search-open { overflow: hidden; }
     background-color: #ffffff;
     border: 1px solid #d6dbd2;
     color: #2f3e2b;
-    padding: 0.6rem 1rem;
+    padding: 0.6rem 1.2rem;
     border-radius: 25px;
     font-size: 0.9rem;
     font-weight: 600;
@@ -4771,7 +4769,7 @@ body.search-open { overflow: hidden; }
     border: 1px solid #e6e8e3;
     border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 2.4rem;
+    margin-bottom: 4rem;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
     transition: transform 0.3s;
 }
@@ -4789,13 +4787,13 @@ body.search-open { overflow: hidden; }
     justify-content: center;
 }
 :where(.page-topics) .featured-img-container i {
-    font-size: 3.4rem;
+    font-size: 5rem;
     color: #3c6b5f;
     opacity: 0.2;
 }
 :where(.page-topics) .featured-content {
     flex: 1;
-    padding: 1.9rem;
+    padding: 3rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -4811,31 +4809,31 @@ body.search-open { overflow: hidden; }
     letter-spacing: 1px;
     display: inline-block;
     align-self: flex-start;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-topics) .featured-content h2 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.7rem;
-    margin: 0 0 0.9rem 0;
+    font-size: 2.2rem;
+    margin: 0 0 1rem 0;
     line-height: 1.2;
 }
 :where(.page-topics) .article-meta {
     font-size: 0.9rem;
     color: #777;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     font-weight: 500;
 }
 :where(.page-topics) .featured-content p {
     color: #555;
-    font-size: 1.05rem;
-    line-height: 1.6;
-    margin-bottom: 1.4rem;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
 }
 :where(.page-topics) .read-btn {
     background-color: #d4af37;
     color: #2f3e2b;
-    padding: 0.8rem 1.1rem;
+    padding: 0.8rem 1.5rem;
     border-radius: 4px;
     font-weight: bold;
     text-decoration: none;
@@ -4849,15 +4847,15 @@ body.search-open { overflow: hidden; }
 :where(.page-topics) .section-title {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.6rem;
+    font-size: 2rem;
     border-bottom: 2px solid #d4af37;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 2rem;
 }
 :where(.page-topics) .article-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: 1.6rem;
+    gap: 2.5rem;
 }
 :where(.page-topics) .article-card {
     background: #fffdf9;
@@ -4886,12 +4884,12 @@ body.search-open { overflow: hidden; }
     border-bottom: 1px solid #e6e8e3;
 }
 :where(.page-topics) .card-img-placeholder i {
-    font-size: 2.2rem;
+    font-size: 3rem;
     color: #3c6b5f;
     opacity: 0.3;
 }
 :where(.page-topics) .card-content {
-    padding: 1.1rem;
+    padding: 1.5rem;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -4899,15 +4897,15 @@ body.search-open { overflow: hidden; }
 :where(.page-topics) .card-content h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.25rem;
-    margin: 0.5rem 0 0.9rem 0;
+    font-size: 1.4rem;
+    margin: 0.5rem 0 1rem 0;
     line-height: 1.3;
 }
 :where(.page-topics) .card-content p {
     color: #555;
     font-size: 0.95rem;
     line-height: 1.6;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.5rem;
     flex-grow: 1;
 }
 :where(.page-topics) .card-footer {
@@ -4915,7 +4913,7 @@ body.search-open { overflow: hidden; }
     justify-content: space-between;
     align-items: center;
     border-top: 1px solid #f4f1ea;
-    padding-top: 0.9rem;
+    padding-top: 1rem;
     margin-top: auto;
 }
 :where(.page-topics) .read-link {
@@ -4935,7 +4933,7 @@ body.search-open { overflow: hidden; }
     display: none;
     grid-column: 1 / -1;
     text-align: center;
-    padding: 2.4rem 1.4rem;
+    padding: 4rem 2rem;
     background: #fffdf9;
     border: 2px dashed #d6dbd2;
     border-radius: 8px;
@@ -4943,7 +4941,7 @@ body.search-open { overflow: hidden; }
 :where(.page-topics) .empty-state h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     margin-bottom: 0.5rem;
 }
 :where(.page-topics) .empty-state p {
@@ -4961,27 +4959,27 @@ body.search-open { overflow: hidden; }
 :where(.page-topics) .stay-tuned-container {
     border: 2px dashed #d6dbd2;
     border-radius: 12px;
-    padding: 2.9rem 1.4rem;
+    padding: 5rem 2rem;
     text-align: center;
     background-color: #fffdf9;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
-    margin: 0.9rem 0 1.4rem;
+    margin: 1rem 0 2rem;
 }
 :where(.page-topics) .stay-tuned-icon {
-    font-size: 2.2rem;
+    font-size: 3rem;
     color: #d4af37;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-topics) .stay-tuned-title {
     font-family: "Georgia", serif;
-    font-size: 1.7rem;
+    font-size: 2.2rem;
     color: #2f3e2b;
     margin-top: 0;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
 }
 :where(.page-topics) .stay-tuned-text {
     color: #555555;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto;
     line-height: 1.6;
@@ -4992,7 +4990,7 @@ body.search-open { overflow: hidden; }
 :where(.page-volunteer) .volunteer-container {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
-    gap: 1.9rem;
+    gap: 3rem;
     text-align: left;
     max-width: 1000px;
     margin: 0 auto;
@@ -5004,7 +5002,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-volunteer) .volunteer-form {
     background: #f4f1ea;
-    padding: 1.6rem;
+    padding: 2.5rem;
     border-radius: 6px;
     border-top: 4px solid #3c6b5f;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
@@ -5012,11 +5010,11 @@ body.search-open { overflow: hidden; }
 :where(.page-volunteer) .form-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.9rem;
-    margin-bottom: 0.9rem;
+    gap: 1rem;
+    margin-bottom: 1rem;
 }
 :where(.page-volunteer) .form-group {
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
     display: flex;
     flex-direction: column;
 }
@@ -5047,7 +5045,7 @@ body.search-open { overflow: hidden; }
 :where(.page-volunteer) .form-submit-btn {
     background-color: #3c6b5f;
     color: #fff;
-    padding: 0.8rem;
+    padding: 0.85rem;
     font-weight: 600;
     border: none;
     border-radius: 4px;
@@ -5062,7 +5060,7 @@ body.search-open { overflow: hidden; }
 @media (max-width: 768px) {
     :where(.page-volunteer) .volunteer-container {
         grid-template-columns: 1fr;
-        gap: 1.4rem;
+        gap: 2rem;
     }
     :where(.page-volunteer) .volunteer-info {
         text-align: center;
@@ -5074,8 +5072,6 @@ header.photo-banner.dawn-banner {
     background-image: var(--banner);
     background-color: #1d1421;
 }
-/* A little taller than the other banners so the names under the symbols stay readable */
-@media (min-width: 769px) { header.photo-banner.dawn-banner { min-height: 340px; } }
 .dawn-banner .dawn-symbols {
     position: absolute;
     inset: 1.25rem 1.5rem;
@@ -5101,5 +5097,5 @@ header.photo-banner.dawn-banner {
 
 /* Cultures banner: on phones, keep it the same height as the faith page banners */
 @media (max-width: 599px) {
-    :where(.page-cultures) .cultures-header.photo-banner { min-height: 200px; }
+    :where(.page-cultures) .cultures-header.photo-banner { min-height: 389px; }
 }
