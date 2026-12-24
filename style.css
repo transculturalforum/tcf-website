@@ -312,7 +312,7 @@ body {
     max-width: 700px;
     margin: 0 auto 2.5rem auto;
     font-size: 1.15rem;
-    color: #D6DBD2;
+    color: #FEFAE0;
 }
 
 /* Grid Layouts */
@@ -691,7 +691,7 @@ footer .footer-links a:hover { color: #FFFDF9; text-decoration: underline; }
 .legal-page a { color: #3C6B5F; }
 .legal-page ul { padding-left: 1.4rem; }
 .legal-page li { margin-bottom: 0.4rem; }
-.legal-updated { font-style: italic; color: #777; }
+.legal-updated { font-style: italic; color: #555; }
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .credits-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 .credits-table th, .credits-table td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid #E5DED3; vertical-align: top; }
@@ -1134,7 +1134,7 @@ body.search-open { overflow: hidden; }
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: #d4af37;
+    color: #8a4b22;
     display: block;
 }
 :where(.page-articles-archive) .pillar-description {
@@ -2408,7 +2408,7 @@ body.search-open { overflow: hidden; }
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    color: #d4af37;
+    color: #8a4b22;
     font-size: 0.85rem;
     font-weight: bold;
     text-transform: uppercase;
@@ -2633,7 +2633,6 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-cultures) .chip-count {
     font-weight: normal;
-    opacity: 0.7;
     margin-left: 2px;
 }
 :where(.page-cultures) .filter-selects {
@@ -3042,7 +3041,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-dialogue) .thread-meta {
     font-size: 0.85rem;
-    color: #777;
+    color: #555;
     font-weight: 600;
     margin-bottom: 0.5rem;
     display: flex;
@@ -3209,7 +3208,7 @@ body.search-open { overflow: hidden; }
 :where(.page-dialogue) .question-author {
     display: block;
     font-size: 0.8rem;
-    color: #777;
+    color: #555;
     margin-top: 0.5rem;
     font-weight: normal;
 }
@@ -3424,7 +3423,7 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-donate) .payment-note {
     margin: 0.75rem 0 0 0;
-    color: #888;
+    color: #555;
     font-size: 0.9rem;
 }
 /* Zelle Card Styling */
@@ -3728,6 +3727,15 @@ body.search-open { overflow: hidden; }
 }
 
 /* --- Home page --- */
+/* Card titles are links: site green instead of the browser's default blue */
+:where(.page-index) .card h3 a {
+    color: #2f3e2b;
+    text-decoration: none;
+}
+:where(.page-index) .card h3 a:hover {
+    color: #3c6b5f;
+    text-decoration: underline;
+}
 /* Custom contact layout styles to support the form layout cleanly */
 :where(.page-index) .contact-container {
     display: grid;
@@ -4012,15 +4020,16 @@ body.search-open { overflow: hidden; }
 }
 :where(.page-podcast) .badge-spotify {
     background-color: #1db954;
+    color: #111;
 }
 :where(.page-podcast) .badge-spotify:hover {
     background-color: #1aa34a;
 }
 :where(.page-podcast) .badge-youtube {
-    background-color: #ff0000;
+    background-color: #cc0000;
 }
 :where(.page-podcast) .badge-youtube:hover {
-    background-color: #cc0000;
+    background-color: #a80000;
 }
 /* Featured Episode Section */
 :where(.page-podcast) .featured-episode {
@@ -4427,7 +4436,7 @@ body.search-open { overflow: hidden; }
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    color: #d4af37;
+    color: #8a4b22;
     display: block;
 }
 :where(.page-religions) .card-description {
@@ -4565,16 +4574,16 @@ body.search-open { overflow: hidden; }
     transition: background-color 0.2s;
 }
 :where(.page-social-media) .btn-instagram {
-    background-color: #e1306c;
-}
-:where(.page-social-media) .btn-instagram:hover {
     background-color: #c13584;
 }
+:where(.page-social-media) .btn-instagram:hover {
+    background-color: #a32a6e;
+}
 :where(.page-social-media) .btn-facebook {
-    background-color: #1877f2;
+    background-color: #1464cc;
 }
 :where(.page-social-media) .btn-facebook:hover {
-    background-color: #166fe5;
+    background-color: #1056b0;
 }
 :where(.page-social-media) .btn-x {
     background-color: #000000;
@@ -4590,10 +4599,10 @@ body.search-open { overflow: hidden; }
     color: #010101;
 }
 :where(.page-social-media) .btn-reddit {
-    background-color: #ff4500;
+    background-color: #c73600;
 }
 :where(.page-social-media) .btn-reddit:hover {
-    background-color: #e03d00;
+    background-color: #a82e00;
 }
 :where(.page-social-media) .btn-linkedin {
     background-color: #0077b5;
