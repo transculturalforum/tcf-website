@@ -4557,6 +4557,9 @@ body.search-open { overflow: hidden; }
 :where(.page-social-media) .icon-linkedin {
     color: #0077b5;
 }
+:where(.page-social-media) .icon-youtube {
+    color: #ff0000;
+}
 :where(.page-social-media) .platform-card h3 {
     font-family: "Georgia", serif;
     color: #2f3e2b;
@@ -4585,6 +4588,12 @@ body.search-open { overflow: hidden; }
     border-radius: 4px;
     color: #fff;
     transition: background-color 0.2s;
+}
+:where(.page-social-media) .btn-youtube {
+    background-color: #cc0000;
+}
+:where(.page-social-media) .btn-youtube:hover {
+    background-color: #a80000;
 }
 :where(.page-social-media) .btn-instagram {
     background-color: #c13584;
