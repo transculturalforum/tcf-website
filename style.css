@@ -5108,3 +5108,17 @@ header.photo-banner.dawn-banner {
 @media (max-width: 599px) {
     :where(.page-cultures) .cultures-header.photo-banner { min-height: 389px; }
 }
+
+/* Home page on phones: show the whole banner photo above the title
+   instead of cropping it to fill a tall screen. */
+@media (max-width: 768px) {
+    body.page-index header.hero.photo-banner {
+        height: auto;
+        min-height: 0;
+        background-image: var(--banner);
+        background-size: 100% auto;
+        background-position: top center;
+        background-color: #2F3E2B;
+        padding: calc(56.25vw + 2rem) 1.5rem 3.5rem;
+    }
+}
