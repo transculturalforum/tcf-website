@@ -83,7 +83,7 @@
       {
         "title": "Articles & Research",
         "href": "%BASE%/articles-archive.html",
-        "text": "Peer-reviewed articles and research, grounded in expert guidance and community data.",
+        "text": "Carefully researched articles, guided by expert insight and community input.",
         "image": "%BASE%/images/photos/pexels-13061431-w800.jpg",
         "imageAlt": "Antique books on library shelves"
       }
@@ -130,9 +130,9 @@
   },
   "archive": {
     "title": "Articles & Research",
-    "description": "Explore peer-reviewed articles, research, and community data across Religions, Cultures, Topics, and Comparisons.",
+    "description": "Explore carefully researched articles, research, and community data across Religions, Cultures, Topics, and Comparisons.",
     "heading": "Articles & Research",
-    "intro": "Your gateway to our research library, peer-reviewed articles, and structured analyses across world religions, global cultures, contemporary topics, and comparative studies.",
+    "intro": "Your gateway to our research library, carefully researched articles, and structured analyses across world religions, global cultures, contemporary topics, and comparative studies.",
     "overview": "<h2>About Our Research &amp; Educational Archive</h2>\n            <p>At Transcultural Forum Inc., our written scholarship and educational resources are designed to bridge divides through accurate, accessible, and well-researched knowledge. We examine how belief systems and cultural identities shape daily life, ethical decisions, health practices, and community cohesion across the globe.</p>\n            <p>To help you navigate our work effortlessly, our articles, encyclopedic profiles, and analytical tools are organized into four core areas below: <strong>Religions</strong>, <strong>Cultures</strong>, <strong>Topics</strong>, and <strong>Comparisons</strong>. Select any category to open its dedicated section.</p>",
     "sectionTitle": "Select a Research Category",
     "sectionText": "Choose one of our four foundational hubs below to explore its articles, profiles, and interactive tools.",

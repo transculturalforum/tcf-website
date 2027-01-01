@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { FilterBar } from "@/features/filter/FilterBar";
 import { useFilter } from "@/features/filter/useFilter";
 import type { EventsData } from "@/lib/events";
+import { passed } from "./passed";
 
 /** The two calendar tabs. Both are in the HTML; the chosen one is shown. */
 export function EventsCalendar({ data }: { data: EventsData }) {
@@ -10,6 +11,9 @@ export function EventsCalendar({ data }: { data: EventsData }) {
   const filter = useFilter(data.events, (e) => `${e.title} ${e.date} ${e.type}`, {
     type: (e) => [e.type],
   });
+  // set after load: the page is built ahead of time, so only the reader knows today
+  const [now, setNow] = useState<Date>();
+  useEffect(() => setNow(new Date()), []);
   return (
     <>
       <ToggleGroup
@@ -40,9 +44,17 @@ export function EventsCalendar({ data }: { data: EventsData }) {
         <FilterBar filter={filter} label="Search the calendar" />
         <ul className="grid gap-4">
           {filter.results.map((e) => (
-            <li key={e.title} className="rounded-2xl bg-card p-5 ring-1 ring-border">
+            <li
+              key={e.title}
+              className={`rounded-2xl p-5 ring-1 ring-border ${now && passed(e.date, now) ? "bg-muted" : "bg-card"}`}
+            >
               <h3 className="text-xl font-extrabold">{e.title}</h3>
-              <p className="font-semibold">{e.date}</p>
+              <p className="font-semibold">
+                {e.date}
+                {now && passed(e.date, now) && (
+                  <span className="text-muted-foreground"> · Passed</span>
+                )}
+              </p>
               <p
                 className="mt-2 max-w-[70ch] [&_strong]:mt-2 [&_strong]:block"
                 dangerouslySetInnerHTML={{ __html: e.html }}
