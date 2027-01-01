@@ -17,8 +17,8 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.13",
-    "@fontsource-variable/bricolage-grotesque": "6.0.3",
     "@fontsource-variable/figtree": "6.0.1",
+    "@fontsource/young-serif": "6.0.2",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-form": "1.33.6",
     "@tanstack/react-hotkeys": "1.1.0",

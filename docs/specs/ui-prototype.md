@@ -14,6 +14,7 @@ Cloudflare and community work is parked in [later.md](later.md).
 - Same words as today's site. Forms say "Demo, nothing is sent" and send nothing.
 - Every prototype page is `noindex` and labelled as a prototype, so it is not taken for the real site.
 - Home page (chosen 2027-01-01): [home-v3.html](../prototypes/home-v3.html). Doors as the way in, with the woven fonts, symbols and one pattern per faith. Each faith page is themed with its pattern. Fonts: Bricolage Grotesque + Figtree, self-hosted. Patterns are plain geometry, not sacred motifs.
+- Fonts (chosen 2027-01-01): Young Serif headings, Figtree body.
 
 ## Tickets
 

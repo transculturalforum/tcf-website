@@ -3,7 +3,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource/young-serif";
 @import "@fontsource-variable/figtree";
 @import "./tokens.css";
 @import "./patterns.css";
@@ -12,7 +12,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-heading: "Bricolage Grotesque Variable", sans-serif;
+  --font-heading: "Young Serif", serif;
   --font-sans: "Figtree Variable", sans-serif;
   --color-highlight: var(--highlight);
   --color-thread-ink: var(--thread-ink);
@@ -63,6 +63,8 @@
   }
   html {
     @apply font-sans;
+    /* Young Serif has one weight: never fake a bold. */
+    font-synthesis-weight: none;
   }
   h1,
   h2,
