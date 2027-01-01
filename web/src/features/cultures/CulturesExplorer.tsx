@@ -19,6 +19,8 @@ import { useFilter } from "@/features/filter/useFilter";
 import type { Culture, CulturesPage, Option } from "@/lib/cultures";
 import { ComparePanel } from "./ComparePanel";
 import { CultureCard, type FaithIcons } from "./CultureCard";
+import { Globe as WorldGlobe } from "./Globe";
+import { places, regionCentres } from "./places";
 import { GlanceTable } from "./GlanceTable";
 
 const strip = (html: string) => html.replace(/<[^>]+>/g, " ");
@@ -187,87 +189,95 @@ export function CulturesExplorer({
 
   return (
     <div>
-      <div className="mb-5 flex flex-col gap-4">
-        <Input
-          type="search"
-          aria-label={page.searchLabel}
-          placeholder="Search cultures, food, people…"
-          value={filter.query}
-          onChange={(e) => filter.setQuery(e.currentTarget.value)}
-          className="h-12"
-        />
-        {chips(
-          "Location",
-          [filter.selected.region?.[0] ?? "all"],
-          page.regions.map((o) => ({
-            ...o,
-            label: o.value === "all" ? "All" : o.label,
-            icon: o.value === "all" ? Globe : undefined,
-          })),
-          (v) => filter.select("region", v[0] && v[0] !== "all" ? v : []),
-        )}
-        <div className="flex flex-wrap items-start gap-3">
-          <details className="mr-auto open:basis-full">
-            <summary className="flex min-h-11 w-max cursor-pointer list-none items-center gap-2 rounded-lg border border-border px-4 text-sm font-semibold">
-              <SlidersHorizontal aria-hidden="true" className="size-4 text-link" />
-              More filters
-              {narrowed > 0 && (
-                <span className="rounded-full bg-primary px-2 text-primary-foreground">
-                  {narrowed}
-                </span>
-              )}
-            </summary>
-            <div className="mt-3 flex flex-col gap-4 rounded-2xl bg-secondary p-4">
-              <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-                {facetSelect("Sub-region", "subregion", [
-                  { value: "", label: "Any sub-region" },
-                  ...[...new Set(cultures.map((c) => c.subregion))]
-                    .sort()
-                    .map((v) => ({ value: v, label: v })),
-                ])}
-                {facetSelect("Faith tradition", "faith", [
-                  { value: "", label: "Any faith" },
-                  ...[...faithNames]
-                    .map(([value, label]) => ({ value, label }))
-                    .sort((a, b) => a.label.localeCompare(b.label)),
-                ])}
-                {facetSelect("Language family", "language", page.languageFamilies)}
-                {facetSelect("Type of culture", "scope", page.scopes)}
-                {facetSelect("Population", "population", page.populations)}
-                {select("Sort by", sort, page.sorts, setSort)}
-              </div>
-              {chips(
-                "Shared threads",
-                themes,
-                page.themes.map((o) => ({ ...o, icon: themeIcons[o.value] })),
-                setThemes,
-                true,
-              )}
-            </div>
-          </details>
-          {(narrowed > 0 || results.length < cultures.length) && (
-            <Button variant="link" className="h-11 p-0 text-link" onClick={clear}>
-              Clear
-            </Button>
+      <div className="mb-5 grid items-center gap-4 md:grid-cols-[minmax(0,1fr)_20rem]">
+        <div className="mx-auto w-full max-w-64 md:order-last md:max-w-none">
+          <WorldGlobe
+            points={results.flatMap((c) => (places[c.id] ? [places[c.id]!] : []))}
+            focus={regionCentres[filter.selected.region?.[0] ?? ""]}
+          />
+        </div>
+        <div className="flex min-w-0 flex-col gap-4">
+          <Input
+            type="search"
+            aria-label={page.searchLabel}
+            placeholder="Search cultures, food, people…"
+            value={filter.query}
+            onChange={(e) => filter.setQuery(e.currentTarget.value)}
+            className="h-12"
+          />
+          {chips(
+            "Location",
+            [filter.selected.region?.[0] ?? "all"],
+            page.regions.map((o) => ({
+              ...o,
+              label: o.value === "all" ? "All" : o.label,
+              icon: o.value === "all" ? Globe : undefined,
+            })),
+            (v) => filter.select("region", v[0] && v[0] !== "all" ? v : []),
           )}
-          <p role="status" className="flex min-h-11 items-center text-sm text-muted-foreground">
-            {results.length === cultures.length
-              ? `${cultures.length} cultures`
-              : `${results.length} of ${cultures.length}`}
-          </p>
-          <ToggleGroup
-            variant="outline"
-            aria-label="View"
-            value={[view]}
-            onValueChange={(v) => v[0] && setView(v[0] as string)}
-          >
-            <ToggleGroupItem value="cards" aria-label="Cards" className="size-11">
-              <LayoutGrid aria-hidden="true" className="size-4" />
-            </ToggleGroupItem>
-            <ToggleGroupItem value="table" aria-label="At a glance" className="size-11">
-              <Table2 aria-hidden="true" className="size-4" />
-            </ToggleGroupItem>
-          </ToggleGroup>
+          <div className="flex flex-wrap items-start gap-3">
+            <details className="mr-auto open:basis-full">
+              <summary className="flex min-h-11 w-max cursor-pointer list-none items-center gap-2 rounded-lg border border-border px-4 text-sm font-semibold">
+                <SlidersHorizontal aria-hidden="true" className="size-4 text-link" />
+                More filters
+                {narrowed > 0 && (
+                  <span className="rounded-full bg-primary px-2 text-primary-foreground">
+                    {narrowed}
+                  </span>
+                )}
+              </summary>
+              <div className="mt-3 flex flex-col gap-4 rounded-2xl bg-secondary p-4">
+                <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+                  {facetSelect("Sub-region", "subregion", [
+                    { value: "", label: "Any sub-region" },
+                    ...[...new Set(cultures.map((c) => c.subregion))]
+                      .sort()
+                      .map((v) => ({ value: v, label: v })),
+                  ])}
+                  {facetSelect("Faith tradition", "faith", [
+                    { value: "", label: "Any faith" },
+                    ...[...faithNames]
+                      .map(([value, label]) => ({ value, label }))
+                      .sort((a, b) => a.label.localeCompare(b.label)),
+                  ])}
+                  {facetSelect("Language family", "language", page.languageFamilies)}
+                  {facetSelect("Type of culture", "scope", page.scopes)}
+                  {facetSelect("Population", "population", page.populations)}
+                  {select("Sort by", sort, page.sorts, setSort)}
+                </div>
+                {chips(
+                  "Shared threads",
+                  themes,
+                  page.themes.map((o) => ({ ...o, icon: themeIcons[o.value] })),
+                  setThemes,
+                  true,
+                )}
+              </div>
+            </details>
+            {(narrowed > 0 || results.length < cultures.length) && (
+              <Button variant="link" className="h-11 p-0 text-link" onClick={clear}>
+                Clear
+              </Button>
+            )}
+            <p role="status" className="flex min-h-11 items-center text-sm text-muted-foreground">
+              {results.length === cultures.length
+                ? `${cultures.length} cultures`
+                : `${results.length} of ${cultures.length}`}
+            </p>
+            <ToggleGroup
+              variant="outline"
+              aria-label="View"
+              value={[view]}
+              onValueChange={(v) => v[0] && setView(v[0] as string)}
+            >
+              <ToggleGroupItem value="cards" aria-label="Cards" className="size-11">
+                <LayoutGrid aria-hidden="true" className="size-4" />
+              </ToggleGroupItem>
+              <ToggleGroupItem value="table" aria-label="At a glance" className="size-11">
+                <Table2 aria-hidden="true" className="size-4" />
+              </ToggleGroupItem>
+            </ToggleGroup>
+          </div>
         </div>
       </div>
       {view === "table" && results.length > 0 && (

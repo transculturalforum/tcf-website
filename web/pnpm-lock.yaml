@@ -239,6 +239,9 @@ importers:
       cn:
         specifier: ^0.5.2
         version: 0.5.2
+      cobe:
+        specifier: ^2.2.1
+        version: 2.2.1
       flag-icons:
         specifier: 7.10.0
         version: 7.10.0
@@ -1853,6 +1856,9 @@ packages:
     resolution: {integrity: sha512-wm10E6iuJ37rALOw3D+3cfaXXZSLNMh2uxpQn3dNICqfJM59yXqgbA9/9Iiz155j5kYNLdK6WreNdW3NQtx3OQ==}
     engines: {node: '>=22'}
     hasBin: true
+
+  cobe@2.2.1:
+    resolution: {integrity: sha512-TgNskAOz68oxr13K7DuUsjMIT/Hg8karfTzT+vMoofpWST+C7iXNXilmsor8IlsVnN2tMEoS0eDDkk/iOPdJ4g==}
 
   code-block-writer@13.1.1:
     resolution: {integrity: sha512-mi5UgLr/JdWy68ABoe7GHyukgvEeLCV4RCHv1rOaJX1++EQU+EYOKp0cxUKL+/1cOuI89zeU86DCdW9DSaN63Q==}
@@ -4606,6 +4612,8 @@ snapshots:
   cn@0.2.6: {}
 
   cn@0.5.2: {}
+
+  cobe@2.2.1: {}
 
   code-block-writer@13.1.1: {}
 

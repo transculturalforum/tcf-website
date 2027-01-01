@@ -12,11 +12,18 @@ import {
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import dishData from "@/content/dishes.json";
 import type { Culture, Option } from "@/lib/cultures";
 import { href } from "@/lib/href";
 import type { FaithIcons } from "./CultureCard";
 import { clearCompare, compareStore, MAX_COMPARE } from "./compareStore";
 import { flagsFor } from "./flags";
+
+// one freely licensed photo per dish (content/dishes.json)
+const dishes = dishData as Record<
+  string,
+  { name: string; file?: string; author?: string; license?: string; source?: string }[]
+>;
 
 const factIcons: Record<string, Icon> = {
   location: MapPin,
@@ -29,9 +36,13 @@ const factIcons: Record<string, Icon> = {
 
 // one colour per compared culture, in the order they were ticked
 const colours = [
-  { fill: "bg-primary text-primary-foreground", edge: "border-l-primary" },
-  { fill: "bg-link text-background", edge: "border-l-link" },
-  { fill: "bg-highlight text-highlight-foreground", edge: "border-l-highlight" },
+  { fill: "bg-primary text-primary-foreground", edge: "border-l-primary", dot: "bg-primary" },
+  { fill: "bg-link text-background", edge: "border-l-link", dot: "bg-link" },
+  {
+    fill: "bg-highlight text-highlight-foreground",
+    edge: "border-l-highlight",
+    dot: "bg-highlight",
+  },
 ];
 
 const topics = [
@@ -70,6 +81,9 @@ export function ComparePanel({
     return html?.replace(/<[^>]+>/g, "") ?? key;
   };
   const sharedFaiths = shared((c) => c.faiths).map(faithName);
+  // one dot stands for the same number of people in every column, 50 dots at most
+  const largest = Math.max(0, ...chosen.map((c) => c.population));
+  const perDot = [1, 2, 5, 10, 20, 50].find((n) => largest / n <= 50) ?? 100;
 
   return (
     <>
@@ -143,7 +157,10 @@ export function ComparePanel({
           >
             <div className="col-span-full grid grid-cols-[repeat(var(--n),minmax(0,1fr))] gap-3">
               {chosen.map((c, i) => (
-                <div key={c.id} className="flex flex-col overflow-hidden rounded-xl ring-1 ring-border">
+                <div
+                  key={c.id}
+                  className="flex flex-col overflow-hidden rounded-xl ring-1 ring-border"
+                >
                   <img
                     src={c.gallery.find((g) => g.src)?.src}
                     alt=""
@@ -166,6 +183,18 @@ export function ComparePanel({
                     </ul>
                     <h3 className="text-base sm:text-xl">{c.name}</h3>
                     <p className="text-xs sm:text-sm">{c.tag}</p>
+                    <ul className="mt-2 flex flex-col gap-1 text-xs font-semibold sm:text-sm">
+                      {c.faiths.map((key) => (
+                        <li key={key} className="flex items-center gap-1.5">
+                          <span
+                            aria-hidden="true"
+                            className="block size-4 flex-none *:size-full"
+                            dangerouslySetInnerHTML={{ __html: faithIcons[key]?.icon ?? "" }}
+                          />
+                          {faithIcons[key]?.name}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               ))}
@@ -178,6 +207,11 @@ export function ComparePanel({
                     <h4 className="col-span-full mt-3 flex items-center gap-2 font-heading">
                       <RowIcon aria-hidden="true" className="size-5 text-link" />
                       {row.label}
+                      {row.key === "population" && (
+                        <span className="ml-auto font-sans text-sm text-muted-foreground">
+                          1 dot = {perDot} million
+                        </span>
+                      )}
                     </h4>
                     {chosen.map((c, i) => {
                       const fact = c.facts.find((f) => f.key === row.key);
@@ -187,7 +221,41 @@ export function ComparePanel({
                           className={`min-w-0 rounded-lg border-l-4 bg-secondary px-3 py-2 text-sm ${colours[i]!.edge}`}
                         >
                           <p className="font-bold md:sr-only">{c.name}</p>
-                          {row.key === "faiths" ? (
+                          {row.key === "population" && (
+                            <div aria-hidden="true" className="mb-2 flex flex-wrap gap-1">
+                              {Array.from({ length: Math.ceil(c.population / perDot) }, (_, n) => (
+                                <span
+                                  key={n}
+                                  className="size-3 overflow-hidden rounded-full bg-card"
+                                >
+                                  <span
+                                    className={`block h-full ${colours[i]!.dot}`}
+                                    style={{
+                                      width: `${Math.min(1, c.population / perDot - n) * 100}%`,
+                                    }}
+                                  />
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                          {row.key === "dish" && (
+                            <ul className="mb-1 grid grid-cols-[repeat(auto-fill,minmax(6.5rem,1fr))] gap-2">
+                              {dishes[c.id]?.map((dish) => (
+                                <li key={dish.name}>
+                                  {dish.file && (
+                                    <img
+                                      src={href(`images/dishes/${dish.file}`)}
+                                      alt=""
+                                      loading="lazy"
+                                      className="aspect-square w-full rounded-lg object-cover"
+                                    />
+                                  )}
+                                  <p className="mt-1 font-semibold">{dish.name}</p>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                          {row.key === "dish" && dishes[c.id] ? null : row.key === "faiths" ? (
                             <ul className="flex flex-wrap gap-2">
                               {c.faiths.map((key, n) => (
                                 <li
@@ -240,6 +308,26 @@ export function ComparePanel({
                 </div>
               ))}
           </div>
+          {topic === "glance" && (
+            <details className="text-sm text-muted-foreground">
+              <summary className="cursor-pointer">Food photo credits (Wikimedia Commons)</summary>
+              <ul className="mt-2">
+                {chosen.flatMap((c) =>
+                  (dishes[c.id] ?? []).map(
+                    (dish) =>
+                      dish.source && (
+                        <li key={`${c.id}-${dish.name}`}>
+                          <a className="underline" href={dish.source}>
+                            {dish.name}
+                          </a>
+                          : {dish.author}, {dish.license}
+                        </li>
+                      ),
+                  ),
+                )}
+              </ul>
+            </details>
+          )}
           <p>
             Want to compare any two cultures by a single topic? Try the{" "}
             <a className="text-link underline" href={href("comparisons.html")}>
