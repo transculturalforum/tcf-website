@@ -12,6 +12,8 @@ import {
   ChatCircleIcon,
   ScalesIcon,
   UsersIcon,
+  MapPinIcon,
+  TranslateIcon,
   PersonArmsSpreadIcon,
   PackageIcon,
   CubeIcon,
@@ -80,7 +82,7 @@ import {
   CaretRightIcon,
   CaretDownIcon,
   ArrowsLeftRightIcon,
-  ArrowSquareOutIcon
+  ArrowSquareOutIcon,
 } from "@phosphor-icons/react/dist/ssr";
 import type { Icon as Phosphor, IconProps, IconWeight } from "@phosphor-icons/react";
 
@@ -170,3 +172,5 @@ export const ChevronDown = icon(CaretDownIcon, "regular");
 export const SearchIcon = icon(MagnifyingGlassIcon, "regular");
 export const ArrowLeftRight = icon(ArrowsLeftRightIcon, "regular");
 export const ExternalLink = icon(ArrowSquareOutIcon, "regular");
+export const MapPin = icon(MapPinIcon, "duotone");
+export const Languages = icon(TranslateIcon, "duotone");

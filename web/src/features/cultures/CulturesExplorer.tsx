@@ -281,13 +281,13 @@ export function CulturesExplorer({
       )}
       <div
         hidden={view !== "cards"}
-        className="grid grid-flow-dense items-start gap-4 sm:grid-cols-2 lg:grid-cols-3 [&[hidden]]:hidden"
+        className="grid grid-flow-dense gap-4 sm:grid-cols-2 lg:grid-cols-3 [&[hidden]]:hidden"
       >
         {ordered.map((c) => (
           <CultureCard key={c.id} culture={c} hidden={!shown.has(c)} faithIcons={faithIcons} />
         ))}
       </div>
-      <ComparePanel cultures={cultures} themes={page.themes} />
+      <ComparePanel cultures={cultures} themes={page.themes} faithIcons={faithIcons} />
     </div>
   );
 }

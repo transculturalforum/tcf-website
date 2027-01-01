@@ -1,0 +1,173 @@
+---
+/** The reading layout: progress and contents on the left, notes beside the text on wide screens. */
+interface Entry {
+  id: string;
+  label: string;
+  children?: Entry[];
+}
+interface Props {
+  contents: Entry[];
+  class?: string;
+}
+const { contents, class: extra } = Astro.props;
+const link =
+  "block py-1.5 text-sm text-muted-foreground hover:text-foreground aria-[current=true]:font-bold aria-[current=true]:text-foreground";
+---
+
+<div class="scroll-progress" aria-hidden="true"></div>
+<div class="mx-auto grid max-w-[80rem] grid-cols-[minmax(0,40rem)] justify-center gap-x-12 px-4 py-8 lg:grid-cols-[14rem_minmax(0,40rem)] xl:grid-cols-[14rem_minmax(0,40rem)_16rem]">
+  {Astro.slots.has("header") && (
+    <header class="mb-8 lg:col-start-2">
+      <slot name="header" />
+    </header>
+  )}
+
+  <div class="lg:col-start-1 lg:row-start-2">
+    <details
+      id="contents"
+      class="mb-6 rounded-xl bg-secondary px-4 py-3 lg:sticky lg:top-6 lg:mb-0 lg:max-h-[calc(100dvh-3rem)] lg:overflow-y-auto lg:bg-transparent lg:p-0"
+    >
+      <summary class="cursor-pointer font-heading text-lg lg:pointer-events-none lg:list-none">
+        Contents
+      </summary>
+      <nav aria-label="Contents" class="relative mt-2 pl-4">
+        <span aria-hidden="true" class="absolute inset-y-0 left-0 w-0.5 bg-border"></span>
+        <span aria-hidden="true" class="rail absolute inset-y-0 left-0 w-0.5 bg-primary"></span>
+        <ol>
+          {contents.map((entry) => (
+            <li>
+              <a href={`#${entry.id}`} class={link}>
+                {entry.label}
+              </a>
+              {!!entry.children?.length && (
+                <ol class="sub ml-3">
+                  {entry.children.map((child) => (
+                    <li>
+                      <a href={`#${child.id}`} class={link}>
+                        {child.label}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </details>
+  </div>
+
+  <article class:list={["prose-tcf article lg:col-start-2 lg:row-start-2", extra]}>
+    <slot />
+  </article>
+
+  <aside
+    id="sidenotes"
+    aria-hidden="true"
+    class="prose-tcf relative hidden text-sm text-muted-foreground xl:col-start-3 xl:row-start-2 xl:block"
+  ></aside>
+</div>
+
+<style>
+  .article {
+    font-size: 1.125rem;
+  }
+  .article :global(h2) {
+    font-size: 1.75rem;
+    scroll-margin-top: 1rem;
+  }
+  .article :global(li + li) {
+    margin-top: 0.5rem;
+  }
+  .article :global(sup) {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    margin-left: 0.1em;
+  }
+  .article :global(.footnotes) {
+    margin-top: 3rem;
+    border-top: 1px solid var(--border);
+    font-size: 1rem;
+  }
+  /* Markdown hides the heading for sighted readers; we show it. */
+  .article :global(#footnote-label) {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    margin: 1.5rem 0 0;
+    font-size: 1.375rem;
+  }
+  .article :global(#footnote-label)::after {
+    content: " and references";
+  }
+  @media (min-width: 64rem) {
+    li:not(:has([aria-current="true"])) > .sub {
+      display: none;
+    }
+  }
+  .rail {
+    transform-origin: top;
+    transform: scaleY(0);
+  }
+  @supports (animation-timeline: scroll()) {
+    .rail {
+      animation-name: fill;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: scroll(root);
+    }
+  }
+  @keyframes fill {
+    to {
+      transform: scaleY(1);
+    }
+  }
+</style>
+
+<script>
+  // The contents list stays open beside the text, and shows where the reader is.
+  const contents = document.getElementById("contents") as HTMLDetailsElement;
+  const wide = matchMedia("(min-width: 64rem)");
+  const openWhenWide = () => (contents.open = wide.matches);
+  wide.addEventListener("change", openWhenWide);
+  openWhenWide();
+
+  const links = [...contents.querySelectorAll<HTMLAnchorElement>("a")];
+  const mark = () => {
+    const passed = links.filter(
+      (a) => document.getElementById(a.hash.slice(1))!.getBoundingClientRect().top < 140,
+    );
+    const now = passed.at(-1) ?? links[0];
+    for (const a of links) a.setAttribute("aria-current", String(a === now));
+  };
+  addEventListener("scroll", mark, { passive: true });
+  mark();
+
+  // Wide screens: copy each note beside the line that mentions it. The list at the end stays.
+  const article = document.querySelector<HTMLElement>(".article")!;
+  const aside = document.getElementById("sidenotes")!;
+  const place = () => {
+    aside.replaceChildren();
+    if (!aside.offsetParent) return;
+    let floor = 0;
+    for (const ref of article.querySelectorAll<HTMLAnchorElement>("[data-footnote-ref]")) {
+      const source = document.getElementById(ref.hash.slice(1))!;
+      const note = document.createElement("div");
+      note.className = "absolute inset-x-0 border-t border-border pt-2 leading-snug";
+      note.innerHTML = `<b class="text-link">${ref.textContent}.</b> ${source.querySelector("p")!.innerHTML}`;
+      note.querySelector("[data-footnote-backref]")?.remove();
+      for (const a of note.querySelectorAll("a")) a.tabIndex = -1;
+      aside.append(note);
+      const top = Math.max(
+        floor,
+        ref.getBoundingClientRect().top - aside.getBoundingClientRect().top - 8,
+      );
+      note.style.top = `${top}px`;
+      floor = top + note.offsetHeight + 12;
+    }
+  };
+  new ResizeObserver(place).observe(article);
+</script>

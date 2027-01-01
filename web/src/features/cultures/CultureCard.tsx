@@ -67,12 +67,17 @@ export function CultureCard({
           <h2 className="text-xl">{c.name}</h2>
           <p className="text-sm text-muted-foreground">{c.tag}</p>
         </div>
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold">
+        <div className="flex flex-col gap-2 text-sm font-semibold">
           {population && (
             <p className="flex items-center gap-1.5">
               <Users aria-hidden="true" className="size-4 text-link" />
               <span className="sr-only">{population.label}: </span>
-              <span dangerouslySetInnerHTML={{ __html: population.html }} />
+              {/* the short figure; "Read more" has the whole note */}
+              <span
+                dangerouslySetInnerHTML={{
+                  __html: population.html.replace(/\s*\(.*\)|, plus.*| on the peninsula/g, ""),
+                }}
+              />
             </p>
           )}
           <ul className="flex gap-2">
