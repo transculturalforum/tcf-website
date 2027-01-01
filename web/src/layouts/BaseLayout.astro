@@ -3,6 +3,7 @@ import "@/styles/global.css";
 import Header from "@/components/layout/Header.astro";
 import Footer from "@/components/layout/Footer.astro";
 import BehindButton from "@/components/layout/BehindButton.astro";
+import WikiPreview from "@/components/layout/WikiPreview.astro";
 import { site } from "@/data/site";
 import { href } from "@/lib/href";
 
@@ -46,6 +47,7 @@ const prototype = import.meta.env.PUBLIC_PROTOTYPE === "true";
     <Header />
     <main id="main" {...(listed ? { "data-pagefind-body": true } : {})}>
       <slot />
+      <WikiPreview />
     </main>
     <Footer prototype={prototype} />
     {prototype && listed && <BehindButton />}

@@ -1,0 +1,111 @@
+---
+/**
+ * Hover and keyboard-focus previews for links inside article text (.prose-tcf).
+ * A mouse or keyboard extra only: a tap on a phone simply opens the page.
+ */
+import { getReligions } from "@/lib/religions";
+import { href } from "@/lib/href";
+
+const previews = Object.fromEntries(
+  getReligions().map((r) => [
+    href(`${r.slug}.html`),
+    { title: r.name, text: r.intro, image: r.banner.src },
+  ]),
+);
+---
+
+<script type="application/json" id="wiki-data" set:html={JSON.stringify(previews)} />
+<div
+  id="wiki-preview"
+  popover="manual"
+  role="tooltip"
+  class="m-0 w-72 overflow-hidden rounded-2xl border border-border bg-popover p-0 text-popover-foreground shadow-xl"
+>
+  <img alt="" width="288" height="112" class="h-28 w-full object-cover" />
+  <div class="p-4">
+    <strong class="block font-heading text-lg font-normal"></strong>
+    <p class="mt-1 text-sm leading-snug text-muted-foreground"></p>
+  </div>
+</div>
+
+<script>
+  type Preview = { title: string; text: string; image: string };
+  const data: Record<string, Preview> = JSON.parse(
+    document.getElementById("wiki-data")!.textContent!,
+  );
+  const card = document.getElementById("wiki-preview")!;
+  const image = card.querySelector("img")!;
+  let current: HTMLAnchorElement | undefined;
+  let timer = 0;
+
+  const linkAt = (target: EventTarget | null) => {
+    const a = (target as Element | null)?.closest?.<HTMLAnchorElement>(".prose-tcf a[href]");
+    return a && data[a.pathname] && a.pathname !== location.pathname ? a : undefined;
+  };
+
+  function hide() {
+    clearTimeout(timer);
+    current?.removeAttribute("aria-describedby");
+    current = undefined;
+    card.hidePopover();
+  }
+
+  function show(a: HTMLAnchorElement) {
+    const { title, text, image: src } = data[a.pathname]!;
+    hide();
+    current = a;
+    image.src = src;
+    card.querySelector("strong")!.textContent = title;
+    card.querySelector("p")!.textContent = text;
+    a.setAttribute("aria-describedby", card.id);
+    card.showPopover();
+    place(a);
+  }
+
+  // under the link, or above it when there is no room
+  function place(a: HTMLAnchorElement) {
+    const link = a.getClientRects()[0]!;
+    const { offsetWidth: w, offsetHeight: h } = card;
+    const below = link.bottom + h + 8 < innerHeight || link.top < h + 8;
+    card.style.position = "fixed";
+    card.style.inset = "auto";
+    card.style.left = `${Math.max(8, Math.min(link.left, innerWidth - w - 8))}px`;
+    card.style.top = `${below ? link.bottom + 6 : link.top - h - 6}px`;
+  }
+
+  const soon = (run: () => void, ms: number) => {
+    clearTimeout(timer);
+    timer = window.setTimeout(run, ms);
+  };
+
+  document.addEventListener("pointerover", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const a = linkAt(e.target);
+    if (a && a !== current) soon(() => show(a), 250);
+    // moving onto the card or back to its link keeps it open
+    else if (a || card.contains(e.target as Node)) clearTimeout(timer);
+  });
+  document.addEventListener("pointerout", (e) => {
+    if (linkAt(e.target) || card.contains(e.target as Node)) soon(hide, 150);
+  });
+  document.addEventListener("focusin", (e) => {
+    const a = linkAt(e.target);
+    if (a?.matches(":focus-visible")) show(a);
+  });
+  document.addEventListener("focusout", (e) => {
+    if (e.target === current) hide();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") hide();
+  });
+  document.addEventListener("click", hide);
+  // Tabbing to a link can scroll the page, so a focused link keeps its card.
+  addEventListener(
+    "scroll",
+    () => {
+      if (current && current === document.activeElement) place(current);
+      else hide();
+    },
+    { passive: true, capture: true },
+  );
+</script>
