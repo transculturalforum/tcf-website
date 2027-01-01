@@ -6,6 +6,7 @@ import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
 import { CopyButton } from "@/features/donate/CopyButton";
 import { pages } from "@/lib/content";
+import { href } from "@/lib/href";
 
 const p = pages.donate;
 ---
@@ -18,8 +19,9 @@ const p = pages.donate;
       href={p.giveUrl}
       target="_blank"
       rel="noopener"
-      class={buttonVariants({ size: "lg", className: "mt-5 h-12 px-8 text-base" })}
+      class={buttonVariants({ size: "lg", className: "mt-5 h-12 gap-2 px-8 text-base" })}
     >
+      <img src={href("brands/zeffy.svg")} alt="" width="28" height="28" />
       {p.giveLabel}
     </a>
     <Prose html={p.zeffyNote} />

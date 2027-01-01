@@ -21,10 +21,7 @@ const p = pages.socialMedia;
     <CardGrid>
       {social.map((s) => (
         <LinkCard title={s.name} text={s.handle}>
-          <span
-            class="logo-mask size-10! text-link"
-            style={`--logo: url(${href(`brands/${s.logo}.svg`)})`}
-          />
+          <img src={href(`brands/${s.logo}.svg`)} alt="" width="48" height="48" />
           <a
             href={s.url}
             target="_blank"

@@ -39,14 +39,6 @@
   transform-origin: left;
   transform: scaleX(0);
 }
-.logo-mask {
-  display: inline-block;
-  width: 1.25rem;
-  height: 1.25rem;
-  flex: none;
-  background: currentColor;
-  mask: var(--logo) center / contain no-repeat;
-}
 @keyframes rise {
   from {
     opacity: 0;

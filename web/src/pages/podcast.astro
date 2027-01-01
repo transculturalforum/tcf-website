@@ -4,6 +4,7 @@ import PageHero from "@/components/layout/PageHero.astro";
 import StayTuned from "@/components/sections/StayTuned.astro";
 import { buttonVariants } from "@/components/ui/button";
 import { pages } from "@/lib/content";
+import { href } from "@/lib/href";
 
 const p = pages.podcast;
 ---
@@ -17,8 +18,14 @@ const p = pages.podcast;
           href={l.url}
           target="_blank"
           rel="noopener noreferrer"
-          class={buttonVariants({ size: "lg", className: "h-11 px-5" })}
+          class={buttonVariants({ size: "lg", className: "h-11 gap-2 px-5" })}
         >
+          <img
+            src={href(`brands/${l.url.includes("spotify") ? "spotify" : "youtube"}.svg`)}
+            alt=""
+            width="24"
+            height="24"
+          />
           {l.label}
         </a>
       ))}
