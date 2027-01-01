@@ -6,6 +6,7 @@ import LinkCard from "@/components/ui/LinkCard.astro";
 import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
 import { pages } from "@/lib/content";
+import { href } from "@/lib/href";
 
 const p = pages.archive;
 ---
@@ -14,6 +15,18 @@ const p = pages.archive;
   <PageHero title={p.heading} intro={p.intro} thread="judaism" />
   <Section>
     <Prose html={p.overview} />
+  </Section>
+  <Section title="See how an article will look">
+    <CardGrid>
+      <LinkCard
+        title="One week, several holy days"
+        href={href("articles/sample-shared-calendar.html")}
+        thread="bahai"
+        text="A sample article with contents, reading progress, notes and references."
+      >
+        <p class="font-semibold text-link">Read the sample</p>
+      </LinkCard>
+    </CardGrid>
   </Section>
   <Section title={p.sectionTitle} tone="sand">
     <p class="mb-5">{p.sectionText}</p>
