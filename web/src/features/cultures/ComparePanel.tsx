@@ -40,7 +40,10 @@ export function ComparePanel({ cultures, themes }: { cultures: Culture[]; themes
   return (
     <>
       {ids.length > 0 && (
-        <div className="sticky bottom-2 z-10 mt-4 flex flex-wrap items-center gap-3 rounded-2xl bg-header p-3 text-header-foreground shadow-lg">
+        <div
+          data-compare-bar
+          className="sticky bottom-2 z-10 mt-4 flex flex-wrap items-center gap-3 rounded-2xl bg-header p-3 text-header-foreground shadow-lg"
+        >
           <p className="mr-auto font-semibold">
             {ids.length} Cultures Selected (Max {MAX_COMPARE})
           </p>

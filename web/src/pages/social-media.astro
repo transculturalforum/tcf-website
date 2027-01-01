@@ -6,15 +6,14 @@ import CardGrid from "@/components/ui/CardGrid.astro";
 import LinkCard from "@/components/ui/LinkCard.astro";
 import Section from "@/components/ui/Section.astro";
 import { social } from "@/data/site";
-import { readPage, toNewUrl } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title, description } = readPage("social-media.html");
-const cta = $(".cta-banner");
+const p = pages.socialMedia;
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="hinduism">
-    <p class="mt-3 font-semibold">{$("header .subtitle").text()}</p>
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="hinduism">
+    <p class="mt-3 font-semibold">{p.subtitle}</p>
   </PageHero>
   <Section>
     <h2 class="sr-only">Platforms</h2>
@@ -33,11 +32,11 @@ const cta = $(".cta-banner");
       ))}
     </CardGrid>
   </Section>
-  <Section title={cta.find("h2").text()} tone="sand">
-    <p class="max-w-[70ch]">{cta.find("p").text()}</p>
-    <p class="my-3 text-xl font-extrabold">{cta.find(".hashtag").text()}</p>
-    <a class="font-bold text-link underline" href={toNewUrl(cta.find("a").attr("href")!)}>
-      {cta.find("a").text()}
+  <Section title={p.ctaTitle} tone="sand">
+    <p class="max-w-[70ch]">{p.ctaText}</p>
+    <p class="my-3 text-xl font-extrabold">{p.hashtag}</p>
+    <a class="font-bold text-link underline" href={p.ctaUrl}>
+      {p.ctaLabel}
     </a>
   </Section>
 </BaseLayout>

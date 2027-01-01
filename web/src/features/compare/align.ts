@@ -1,4 +1,4 @@
-// Puts two religions' headings on shared rows. Plain data in, plain data out (ported from the old page).
+// Puts two religions' headings on shared rows. Plain data in, plain data out.
 export type Block = { key: string; title: string; html: string };
 export type Row = { a: Block[]; b: Block[]; matched: boolean };
 

@@ -3,14 +3,14 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHero from "@/components/layout/PageHero.astro";
 import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
-import { cleanHtml, readPage } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title, description } = readPage("privacy.html");
+const p = pages.privacy;
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="secular" />
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="secular" />
   <Section>
-    <Prose html={cleanHtml($("main.legal-page").html()!)} />
+    <Prose html={p.body} />
   </Section>
 </BaseLayout>

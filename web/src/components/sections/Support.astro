@@ -1,20 +1,15 @@
 ---
 import { buttonVariants } from "@/components/ui/button";
 import Section from "@/components/ui/Section.astro";
-import { readPage, toNewUrl } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $ } = readPage("index.html");
-const block = $("#donate");
-const links = block
-  .find("a")
-  .toArray()
-  .map((a) => ({ label: $(a).text(), url: toNewUrl($(a).attr("href")!) }));
+const p = pages.support;
 ---
 
-<Section id="donate" tone="sand" title={block.find("h2").text()}>
-  <p class="max-w-[70ch]">{block.find("p").text()}</p>
+<Section id="donate" tone="sand" title={p.title}>
+  <p class="max-w-[70ch]">{p.text}</p>
   <div class="mt-5 flex flex-wrap gap-3">
-    {links.map((l, i) => (
+    {p.links.map((l, i) => (
       <a
         href={l.url}
         class={buttonVariants({

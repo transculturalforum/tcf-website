@@ -5,34 +5,31 @@ import { buttonVariants } from "@/components/ui/button";
 import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
 import { CopyButton } from "@/features/donate/CopyButton";
-import { cleanHtml, readPage } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title, description } = readPage("donate.html");
-const give = $(".donate-button");
-const zelle = $(".zelle-container");
-const email = $("#zelle-email").text();
+const p = pages.donate;
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="bahai" />
-  <Section title={$(".donate-container > h2").text()}>
-    <Prose html={cleanHtml($.html($(".donate-container > .lead-text")))} />
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="bahai" />
+  <Section title={p.sectionTitle}>
+    <Prose html={p.lead} />
     <a
-      href={give.attr("href")}
+      href={p.giveUrl}
       target="_blank"
       rel="noopener"
       class={buttonVariants({ size: "lg", className: "mt-5 h-12 px-8 text-base" })}
     >
-      {give.text()}
+      {p.giveLabel}
     </a>
-    <Prose html={cleanHtml($(".zeffy-container p").toString())} />
+    <Prose html={p.zeffyNote} />
   </Section>
-  <Section title={zelle.find("h3").text()} tone="sand">
-    <p>{zelle.find("h3 + p").text()}</p>
+  <Section title={p.zelleTitle} tone="sand">
+    <p>{p.zelleText}</p>
     <p class="my-3 flex flex-wrap items-center gap-3">
-      <strong class="text-lg break-all">{email}</strong>
-      <CopyButton client:load text={email} />
+      <strong class="text-lg break-all">{p.email}</strong>
+      <CopyButton client:load text={p.email} />
     </p>
-    <p class="text-sm text-muted-foreground">{zelle.find(".payment-note").text()}</p>
+    <p class="text-sm text-muted-foreground">{p.note}</p>
   </Section>
 </BaseLayout>

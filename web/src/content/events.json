@@ -1,0 +1,115 @@
+{
+  "title": "Events",
+  "description": "Join Transcultural Forum for upcoming community events, interactive workshops, and open dialogues that bring people together to share and preserve traditions.",
+  "heading": "Events",
+  "intro": "Gatherings, interactive workshops, and open dialogues that bring communities together to share and preserve traditions.",
+  "tcf": {
+    "heading": "Upcoming TCF Events",
+    "stayTitle": "Stay Tuned!",
+    "stayText": "We are actively organizing our next round of panels, community dialogs, and interactive events. Please check back soon."
+  },
+  "cultures": {
+    "heading": "Global Cultures Calendar (2027)",
+    "intro": "An in-depth guide to major interfaith observances, sacred holy days, and global heritage celebrations for the year 2027. Jewish holidays are listed from the evening they begin. Islamic holidays begin at sunset the evening before the date shown, and their dates depend on the sighting of the moon. Some festivals fall on slightly different days in different communities, so please check locally."
+  },
+  "tabs": ["TCF Event Calendar", "Cultures Calendar"],
+  "questionsHtml": "<h3>Questions?</h3>\n                <p>If you have any question or concern please contact us at <strong>transculturalforum@gmail.com</strong>.</p>",
+  "events": [
+    {
+      "title": "Lunar New Year (Year of the Goat)",
+      "date": "February 6, 2027",
+      "type": "East Asian Heritage",
+      "html": "Signifying the end of the winter season and the renewal of life, the Lunar New Year is deeply rooted in ancient agricultural rhythms and astronomical calculations. In East Asian cosmology, the transition of the year relies on the lunisolar calendar, ensuring a dynamic shift in elemental alignments. \n                            <strong>Traditions &amp; Rituals:</strong>\n                            Families gather across geographic boundaries for the essential \"reunion dinner\" (Nian Ye Fan) to honor ancestors and sweep away the accumulated misfortune of the previous year. Celebrations are defined by the giving of red envelopes (Hongbao) filled with crisp money to symbolize prosperity and protection, the lighting of loud firecrackers to ward off the mythical, destructive beast Nian, and spectacular public dragon dances. In 2027, the transition welcomes the Year of the Goat (also called the Sheep or Ram), a zodiac sign traditionally associated with gentleness, kindness, and creativity."
+    },
+    {
+      "title": "Ramadan (Holy Month of Fasting)",
+      "date": "Feb 8 - Mar 8, 2027",
+      "type": "Islam",
+      "html": "Commemorating the historical month in which the Quran was first revealed to Prophet Muhammad on Laylat al-Qadr (the Night of Decree), Ramadan is the spiritual anchor of the Islamic year. It constitutes the fourth pillar of Islam, during which the gates of heaven are believed to be opened and spiritual rewards are exponentially multiplied.\n                            <strong>Spiritual Mechanics &amp; Community:</strong>\n                            Observing Muslims practice strict fasting (Sawm)—abstaining entirely from food, liquids, smoking, and negative behaviors from dawn (Fajr) until dusk (Maghrib). The pre-dawn meal of Suhoor and the sunset breaking of the fast (Iftar), traditionally initiated with dates and water, serve as deeply communal points of gathering. Spiritually, the month emphasizes self-discipline, inner purification, intensive nightly prayers (Taraweeh), and obligatory charity (Zakat) to build empathy for the less fortunate, redirecting the human heart back to its divine creator."
+    },
+    {
+      "title": "Eid al-Fitr (Festival of Breaking the Fast)",
+      "date": "March 9, 2027",
+      "type": "Islam",
+      "html": "To celebrate the successful completion of the intensive spiritual training and physical endurance of Ramadan, Muslims around the globe observe Eid al-Fitr, which translates directly to the \"Festival of Breaking the Fast.\" It begins on the first day of Shawwal, the tenth month of the lunar Islamic calendar.\n                            <strong>Gratitude &amp; Festivities:</strong>\n                            The day commences with a special, highly attended congregational prayer in the early morning, preceded by the distribution of a specific, mandatory charity (Zakat al-Fitr) to ensure those in poverty can also participate in the holiday. Affectionately nicknamed the \"Sweet Eid,\" it is marked by wearing new clothes, exchanging gifts, visiting extended family, forgiving past disputes, and consuming decadent traditional desserts. It serves as a moment of profound gratitude to God for giving believers the strength to observe the fast."
+    },
+    {
+      "title": "Holi (Festival of Colors)",
+      "date": "March 22, 2027",
+      "type": "Hinduism",
+      "html": "This ancient Hindu spring festival is an exuberant celebration of rebirth, love, and the divine triumph of good over evil. Theologically, it is anchored in the scriptural legend of young Prahlad's miraculous survival over the demoness Holika due to his absolute devotion to Lord Vishnu, as well as the playful, divine love shared between Lord Krishna and Radha.\n                            <strong>The Ritual of Color &amp; Unity:</strong>\n                            The festivities begin the night before with the lighting of the Holika bonfire, where communities gather to sing, dance, and perform rites symbolizing the burning away of past grievances, internal impurities, and negative ego. The following day, communities take to the streets to playfully throw vibrant colored powders (gulal) and water, effectively dissolving rigid social hierarchies of caste, age, and gender, reconciling broken relationships, and welcoming the arrival of spring with music, dancing, and traditional cardamom-infused sweets like gujiya."
+    },
+    {
+      "title": "Easter",
+      "date": "March 28, 2027 (Orthodox: May 2)",
+      "type": "Christianity",
+      "html": "Easter stands as the absolute cornerstone of Christian theology, celebrating the resurrection of Jesus Christ from the dead three days after his crucifixion on Good Friday. This miraculous event is understood by believers as the ultimate triumph over sin, physical mortality, and spiritual darkness, establishing a path to eternal salvation.\n                            <strong>Liturgy &amp; Symbolism:</strong>\n                            Marking the culmination of the forty-day penitential season of Lent and the intensity of Holy Week, Easter Sunday is a festival of profound hope and joy. Believers celebrate with festive liturgical church services, joyful hymns of resurrection, and sunrise services. Culturally, the holiday has also incorporated rich, ancient symbols of new life, such as decorative Easter lilies, newly hatched chicks, and painted eggs, which represent the tomb of Christ from which new, eternal life cracked open."
+    },
+    {
+      "title": "Vaisakhi",
+      "date": "April 14, 2027",
+      "type": "Sikhism",
+      "html": "While historically rooted in the agricultural rhythms of the Punjab region as a joyous harvest festival, Vaisakhi holds paramount spiritual and historical significance for Sikhs. It commemorates the creation of the Khalsa (the collective body of initiated Sikhs) by Guru Gobind Singh in 1699, which established a distinct community identity, a code of high moral discipline, and a commitment to fighting social injustice and defending the oppressed.\n                            <strong>Religious Observances:</strong>\n                            The day is celebrated by raising the Sikh flag (Nishan Sahib) outside Gurudwaras, performing intensive devotional singing (Kirtan), and holding massive, vibrant community processions (Nagar Kirtans) that fill the streets with martial arts displays (Gatka) and hymns. Free communal kitchens (Langar) are expanded, offering hot vegetarian meals to all visitors regardless of background, caste, or creed, reinforcing the radical equality at the core of Sikhism."
+    },
+    {
+      "title": "Passover (Pesach)",
+      "date": "April 21 - April 29, 2027",
+      "type": "Judaism",
+      "html": "Passover is a foundational Jewish holiday commemorating the biblical Exodus and the physical and spiritual liberation of the Israelites from Egyptian slavery under the leadership of Moses. It is a profound celebration of human dignity, liberty, and the enduring covenant between God and the Jewish people.\n                            <strong>The Seder &amp; Unleavened Bread:</strong>\n                            Over the first two nights, families gather for the highly structured Seder meal, where they read the Haggadah to retell the story of freedom to the next generation. The Seder plate features deeply symbolic foods, including bitter herbs (maror) to recall the pain of bondage, and Matzo (unleavened flatbread) to remember the haste in which the Israelites fled. Throughout the eight-day holiday, all leavened grain products (chametz) are strictly avoided, turning the physical home and the human heart into spaces of deep cleansing and historical remembrance."
+    },
+    {
+      "title": "Eid al-Adha (Festival of Sacrifice & Culmination of Hajj)",
+      "date": "May 16, 2027",
+      "type": "Islam",
+      "html": "Eid al-Adha is the second of the two major Islamic holidays, honoring the profound devotion of Prophet Ibrahim (Abraham), who was willing to sacrifice his son in obedience to God's command before a ram was miraculously substituted. This sacred festival marks the grand finale of the annual Hajj pilgrimage to Mecca—the mandatory, once-in-a-lifetime spiritual journey that constitutes the fifth pillar of Islam.\n                            <strong>The Ritual of Sacrifice &amp; Hajj:</strong>\n                            Millions of pilgrims conclude their exhausting rites in Mina and Mount Arafat, shedding their worldly status in simple white garments (Ihram) to stand equal before God. In solidarity with the pilgrims, families worldwide who are financially able perform the ritual sacrifice of an animal (Qurbani). The meat is strictly divided into three equal portions: one-third for the immediate household, one-third for friends and neighbors, and one-third for those experiencing poverty and hunger, cementing social cohesion, global charity, and absolute devotion."
+    },
+    {
+      "title": "Vesak (Buddha Day)",
+      "date": "May 20, 2027",
+      "type": "Buddhism",
+      "html": "Vesak is the most sacred day in the Buddhist calendar, commemorating three pivotal, interconnected milestones in the life of Gautama Buddha: his physical birth, his attainment of supreme enlightenment (Nirvana) under the Bodhi tree, and his passing into final liberation (Parinirvana). It is a day dedicated to the peaceful contemplation of the Dharma (the Buddha's teachings on suffering and liberation).\n                            <strong>Mindfulness &amp; Compassion:</strong>\n                            Observers gather at temples before dawn to hoist Buddhist flags, sing spiritual hymns, meditate deeply, and make symbolic offerings of flowers, candles, and incense. These offerings serve to remind believers that all physical form is impermanent and fleeting. Devotees prioritize acts of compassion (Dana), giving charity to shelters, organizing blood drives, and releasing captive animals to reflect the Buddha's teachings of universal loving-kindness and non-harming (Ahimsā)."
+    },
+    {
+      "title": "Al-Hijra (The Islamic New Year - 1st Muharram)",
+      "date": "June 6, 2027",
+      "type": "Islam",
+      "html": "Al-Hijra, occurring on the first day of the sacred month of Muharram, marks the beginning of the Islamic lunar year (marking the transition to Hijri year 1449). Unlike solar-based celebrations, Al-Hijra is not observed with fireworks or boisterous parties; instead, it is a period of quiet spiritual reflection, historical remembrance, and deep communal solidarity.\n                            <strong>The Migration &amp; Creation of the Calendar:</strong>\n                            The holiday commemorates the historic migration (Hijrah) of Prophet Muhammad and his early companions in 622 CE from the persecution of Mecca to the welcoming oasis of Yathrib (later renamed Medina, \"The City of the Prophet\"). This journey was not merely a flight from danger, but a pivotal transition that allowed the first Islamic community (Ummah) to establish a society built on justice, mutual defense, and religious freedom. Recognizing the transformative nature of this migration, the second Caliph, Umar ibn al-Khattab, officially established the Hijri calendar in 639 CE, designating the year of the Hijrah as Year 1. Muslims use this day to reflect on the sacrifices of the early pioneers and to set spiritual intentions for the upcoming year."
+    },
+    {
+      "title": "Mid-Autumn Festival",
+      "date": "September 15, 2027",
+      "type": "East Asian Heritage",
+      "html": "Dating back over three thousand years to ancient emperors worshipping the autumn moon for prosperous harvests, the Mid-Autumn Festival is a celebration of family unity, thanksgiving, and abundance. Linked deeply to the mythological tale of Chang'e, the Moon Goddess who drank the elixir of immortality and took residence on the moon, the festival highlights the harmony of nature.\n                            <strong>Mooncakes &amp; Illuminated Lanterns:</strong>\n                            Families gather to gaze at the full moon, which, in its perfect roundness, represents completion and family reunion. The holiday's signature custom is the sharing of mooncakes—rich, intricately molded pastries filled with sweet lotus seed paste, sweet bean paste, and salted egg yolks representing the moon. Cities and parks are illuminated with thousands of glowing paper lanterns, and families write poetry and drink cassia-flavored wine to honor their heritage."
+    },
+    {
+      "title": "Rosh Hashanah (The Jewish New Year)",
+      "date": "Oct 1 - Oct 3, 2027",
+      "type": "Judaism",
+      "html": "Translating literally to \"Head of the Year,\" Rosh Hashanah is the Jewish New Year and the solemn gateway to the Ten Days of Repentance (Yamim Noraim). It is understood in Jewish theology as the anniversary of the creation of the world, serving as a period of deep self-assessment, reflection, and prayer before the Divine.\n                            <strong>The Call of the Shofar:</strong>\n                            A central commandment of the holiday is the sounding of the Shofar (a ram's horn) in the synagogue, a raw, piercing sound that serves as a spiritual wake-up call to shake off moral slumber, return to righteous paths, and seek forgiveness. Festivities are highlighted by eating round challah bread (symbolizing the cyclical, crown-like flow of life) and dipping fresh apples in honey, expressing a collective, hopeful prayer for a sweet, fruitful year ahead."
+    },
+    {
+      "title": "Yom Kippur (The Day of Atonement)",
+      "date": "Oct 10 - Oct 11, 2027",
+      "type": "Judaism",
+      "html": "Yom Kippur is the absolute holiest, most solemn day of the Jewish year, concluding the Ten Days of Repentance that began on Rosh Hashanah. It is a day of radical purification, where humanity stands bare before God, seeking atonement for transgressions committed over the past year.\n                            <strong>Self-Denial &amp; Rebirth:</strong>\n                            The holiday is defined by a strict, twenty-five-hour fast from all food and water, during which physical comforts—including bathing, perfumes, and leather shoes—are set aside to focus entirely on the soul's relationship with the Divine. The day is spent in almost continuous prayer inside the synagogue, culminating in the five services of atonement where the community confesses collective sins. It is a profound, meditative space for seeking forgiveness from both God and fellow human beings, ending with a single, long blast of the Shofar (the Tekiah Gedolah) to signal the sealing of the Book of Life."
+    },
+    {
+      "title": "Diwali (The Festival of Lights)",
+      "date": "October 29, 2027",
+      "type": "Hinduism",
+      "html": "Diwali is India’s biggest and most celebrated five-day festival, symbolizing the spiritual victory of light over darkness, good over evil, and knowledge over ignorance. For many, it celebrates the epic return of Lord Rama, along with his wife Sita and brother Lakshmana, to his kingdom of Ayodhya after defeating the demon king Ravana and completing 14 years of exile.\n                            <strong>Lamps, Rangoli, &amp; Wealth:</strong>\n                            Families prepare by thoroughly cleaning and decorating their homes, painting beautiful geometric floor patterns (rangoli) made of colored powder, sand, or flower petals at entryways. The night of Diwali is marked by lighting hundreds of tiny clay oil lamps (diyas) and setting off fireworks to guide Lakshmi, the goddess of wealth, fortune, and prosperity, into the home. It is a time for sharing rich sweets, wearing new clothing, and forgiving past conflicts to begin the year anew."
+    },
+    {
+      "title": "Hanukkah (The Festival of Lights)",
+      "date": "Dec 24, 2027 - Jan 1, 2028",
+      "type": "Judaism",
+      "html": "Hanukkah is an eight-day Jewish festival commemorating the heroic reclamation of Jerusalem and the rededication of the Second Temple in the 2nd century BCE after a successful revolt against the Seleucid Empire. It is a powerful celebration of religious freedom, cultural preservation, and resilience against forced assimilation.\n                            <strong>The Miracle of the Oil:</strong>\n                            According to historical tradition, when the Maccabees went to light the Temple's menorah, they found only a single cruse of sacred olive oil—enough to last one day. Miraculously, the oil burned bright for eight full days. Families celebrate by lighting one additional candle on the nine-branched menorah (Hanukkiah) each night, eating traditional foods fried in oil (like latkes and jelly donuts) to honor the miracle, playing the game of dreidel, and celebrating the triumph of the few over the many."
+    },
+    {
+      "title": "Christmas",
+      "date": "December 25, 2027",
+      "type": "Christianity",
+      "html": "Christmas is the major Christian celebration commemorating the Nativity and birth of Jesus Christ in Bethlehem. Theologically, the day represents the Incarnation—God entering the human world to offer salvation, reconciliation, and hope to humanity.\n                            <strong>Liturgical Rites &amp; Secular Customs:</strong>\n                            Communities celebrate with candlelight Christmas Eve services, Midnight Masses, and nativity scene displays (creches). Globally, the holiday has inspired extensive cultural traditions of generosity, including decorating evergreen trees, hanging wreaths, singing carols, and exchanging gifts to mirror the offerings of the Biblical Magi. It is a season defined by charity, reaching out to those experiencing isolation, and celebrating the warmth of family and community."
+    }
+  ]
+}

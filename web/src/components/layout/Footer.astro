@@ -1,14 +1,13 @@
 ---
-import { site } from "@/data/site";
+interface Props {
+  prototype?: boolean;
+}
+const { prototype } = Astro.props;
 ---
 
-<footer class="bg-header px-4 py-8 text-center text-sm text-header-foreground">
-  <p class="font-semibold">This is a design prototype of the new website.</p>
-  <p>
-    The current site is at{" "}
-    <a class="underline" href={site.live}>
-      transculturalforum.org
-    </a>
-    . Icons: Font Awesome Free (CC BY 4.0).
-  </p>
+<footer
+  class={`bg-header px-4 py-8 text-center text-sm text-header-foreground ${prototype ? "pb-20" : ""}`}
+>
+  {prototype && <p class="font-semibold">This is a design preview of the new website.</p>}
+  <p>Icons: Font Awesome Free (CC BY 4.0).</p>
 </footer>

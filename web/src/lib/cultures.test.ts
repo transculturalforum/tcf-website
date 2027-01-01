@@ -25,7 +25,7 @@ const ids = [
   "polynesian",
 ];
 
-test("all 20 cultures with their old ids and full content", () => {
+test("all 20 cultures with their ids and full content", () => {
   const cultures = getCultures();
   assert.deepEqual(
     cultures.map((c) => c.id),

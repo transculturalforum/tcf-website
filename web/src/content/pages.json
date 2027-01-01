@@ -1,0 +1,306 @@
+{
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Contact Us",
+    "text": "Have questions, ideas for partnership, or want to contribute an article? Reach out directly via email or use our contact form:",
+    "follow": "Follow our digital platforms:"
+  },
+  "mission": {
+    "eyebrow": "Our Foundation",
+    "title": "Our Mission & Core Principles",
+    "lead": "Originally founded in the Tampa Bay area, Transcultural Forum Inc. is organized to promote mutual transcultural communications, education, and meaningful dialogues. Our aim is to build higher understanding and harmony among diverse cultural, religious, and intellectual groups across the United States and throughout the world.",
+    "principles": [
+      {
+        "title": "Neutrality & Openness",
+        "text": "We provide a balanced, welcoming space where all backgrounds can engage together without bias."
+      },
+      {
+        "title": "Respect & Free Speech",
+        "text": "We uphold absolute respect for individual heritage while fiercely protecting freedom of expression."
+      },
+      {
+        "title": "Civic Engagement",
+        "text": "From local neighborhoods to communities nationwide, we inspire active public and intellectual participation."
+      }
+    ]
+  },
+  "newsletter": {
+    "title": "Join Our Mailing List",
+    "text": "Stay updated on our latest research, podcast episodes, and community events."
+  },
+  "explore": {
+    "eyebrow": "Start Exploring",
+    "title": "Explore Religions & Cultures",
+    "cards": [
+      {
+        "title": "Religions & Worldviews",
+        "href": "%BASE%/religions.html",
+        "text": "Learn about 11 faiths and worldviews: their beliefs, history, daily life, and the myths people often hear about them.",
+        "image": "%BASE%/images/home-religions.jpg",
+        "imageAlt": "Symbols of eleven faiths and worldviews above hills at dawn"
+      },
+      {
+        "title": "Global Cultures",
+        "href": "%BASE%/cultures.html",
+        "text": "Discover the food, history, traditions, and notable people of 20 cultures around the world.",
+        "image": "%BASE%/images/photos/pexels-14896273-w800.jpg",
+        "imageAlt": "Hands joined in a circle on the grass"
+      },
+      {
+        "title": "Comparisons",
+        "href": "%BASE%/comparisons.html",
+        "text": "Choose two religions and a subject, and see what each page says, side by side.",
+        "image": "%BASE%/images/share/comparisons.jpg",
+        "imageAlt": "World map in warm light and shadow"
+      }
+    ]
+  },
+  "programs": {
+    "eyebrow": "Our Initiatives",
+    "title": "Engaging with Culture",
+    "cards": [
+      {
+        "title": "Community Events",
+        "href": "%BASE%/events.html",
+        "text": "Gatherings, interactive workshops, and open dialogues that bring people together to share traditions.",
+        "image": "%BASE%/images/photos/pexels-1207513-w800.jpg",
+        "imageAlt": "Colourful festival lanterns"
+      },
+      {
+        "title": "The Podcast",
+        "href": "%BASE%/podcast.html",
+        "text": "Deep-dive conversations with cultural experts, historians, and everyday individuals sharing their heritage journeys.",
+        "image": "%BASE%/images/photos/pexels-31236088-w800.jpg",
+        "imageAlt": "Studio microphone ready for a podcast recording"
+      },
+      {
+        "title": "Social Platforms",
+        "href": "%BASE%/social-media.html",
+        "text": "Expanding the conversation online. We leverage digital networks to amplify marginalized voices and cultural storytelling globally.",
+        "image": "%BASE%/images/photos/pexels-14896273-w800.jpg",
+        "imageAlt": "Hands joined in a circle"
+      },
+      {
+        "title": "Articles & Research",
+        "href": "%BASE%/articles-archive.html",
+        "text": "Peer-reviewed articles and research, grounded in expert guidance and community data.",
+        "image": "%BASE%/images/photos/pexels-13061431-w800.jpg",
+        "imageAlt": "Antique books on library shelves"
+      }
+    ]
+  },
+  "support": {
+    "title": "Support Transcultural Forum Inc.",
+    "text": "Transcultural Forum Inc. is a tax-exempt 501(c)(3) nonprofit organization, and our work depends entirely on community generosity. Your contributions directly fund events, projects, social platforms, research, articles, and public engagement.",
+    "links": [
+      {
+        "label": "Donate Securely Today",
+        "url": "%BASE%/donate.html"
+      },
+      {
+        "label": "Become a Volunteer",
+        "url": "%BASE%/volunteer.html"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "",
+    "heading": "Page not found",
+    "intro": "Sorry, we couldn't find that page. It may have moved, or the address may have a typo.",
+    "text": "Here are some good places to start:",
+    "links": [
+      {
+        "label": "Home",
+        "url": "%BASE%/"
+      },
+      {
+        "label": "Religions",
+        "url": "%BASE%/religions.html"
+      },
+      {
+        "label": "Cultures",
+        "url": "%BASE%/cultures.html"
+      },
+      {
+        "label": "Contact Us",
+        "url": "%BASE%/#contact"
+      }
+    ]
+  },
+  "archive": {
+    "title": "Articles & Research",
+    "description": "Explore peer-reviewed articles, research, and community data across Religions, Cultures, Topics, and Comparisons.",
+    "heading": "Articles & Research",
+    "intro": "Your gateway to our research library, peer-reviewed articles, and structured analyses across world religions, global cultures, contemporary topics, and comparative studies.",
+    "overview": "<h2>About Our Research &amp; Educational Archive</h2>\n            <p>At Transcultural Forum Inc., our written scholarship and educational resources are designed to bridge divides through accurate, accessible, and well-researched knowledge. We examine how belief systems and cultural identities shape daily life, ethical decisions, health practices, and community cohesion across the globe.</p>\n            <p>To help you navigate our work effortlessly, our articles, encyclopedic profiles, and analytical tools are organized into four core areas below: <strong>Religions</strong>, <strong>Cultures</strong>, <strong>Topics</strong>, and <strong>Comparisons</strong>. Select any category to open its dedicated section.</p>",
+    "sectionTitle": "Select a Research Category",
+    "sectionText": "Choose one of our four foundational hubs below to explore its articles, profiles, and interactive tools.",
+    "pillars": [
+      {
+        "title": "Religions",
+        "href": "%BASE%/religions.html",
+        "tag": "11 World Faiths & Worldviews",
+        "text": "Explore comprehensive profiles on major world religions, indigenous spiritualities, and secular worldviews—covering their 20 core principles, historical founders, daily life guidance, medical ethics, and societal impact.",
+        "action": "Explore Religions",
+        "thread": "islam"
+      },
+      {
+        "title": "Cultures",
+        "href": "%BASE%/cultures.html",
+        "tag": "Global Heritage & Traditions",
+        "text": "Discover the historical evolution, demographics, culinary traditions, and notable figures of major cultural spheres across Africa, Asia, the Americas, Europe, and the Middle East, alongside lived community stories.",
+        "action": "Explore Cultures",
+        "thread": "buddhism"
+      },
+      {
+        "title": "Topics",
+        "href": "%BASE%/topics.html",
+        "tag": "Thematic & Social Research",
+        "text": "Dive into focused articles and thematic analyses addressing contemporary questions, shared human values, ethics, sacred spaces, and the intersection of ancient traditions with modern society.",
+        "action": "Explore Topics",
+        "thread": "hinduism"
+      },
+      {
+        "title": "Comparisons",
+        "href": "%BASE%/comparisons.html",
+        "tag": "Side-by-Side Analysis",
+        "text": "Use our Interactive Comparison Engine and comparative research to examine any two religions or cultures side-by-side—highlighting shared values, theological contrasts, and historical intersections.",
+        "action": "Explore Comparisons",
+        "thread": "sikhism"
+      }
+    ]
+  },
+  "topics": {
+    "title": "Topics",
+    "description": "Read our latest articles, thematic explorations, and editorial pieces on global religions and cultures.",
+    "heading": "Topics: Religion & Culture",
+    "intro": "Dive deep into our curated editorial library. Explore how ancient traditions, modern practices, and cultural intersections shape the human experience.",
+    "stayTitle": "Stay Tuned!",
+    "stayText": "We are preparing our first collection of articles and thematic explorations on religion and culture. Please check back soon."
+  },
+  "podcast": {
+    "title": "The Transcultural Podcast",
+    "description": "Listen to The Transcultural Podcast. Join us as we unpack cultural misconceptions, share global traditions, and host community dialogues on your favorite apps.",
+    "heading": "The Transcultural Podcast",
+    "intro": "Listen, subscribe, and follow our audio journey. We unpack misconceptions across several cultures and religions, sharing global traditions and community dialogues on your favorite podcast apps.",
+    "subtitle": "Bridging Worlds through Audio",
+    "platforms": [
+      {
+        "label": "Follow on Spotify",
+        "url": "https://spotify.com"
+      },
+      {
+        "label": "Watch on YouTube",
+        "url": "https://www.youtube.com/@TransculturalForum"
+      }
+    ],
+    "stayTitle": "Stay Tuned!",
+    "stayText": "Our first episodes are in the works. Follow us on Spotify and YouTube using the buttons above, and you will hear about them as soon as they are released."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "How Transcultural Forum Inc. collects, uses and protects the information you share through our website forms and donations.",
+    "heading": "Privacy Policy",
+    "intro": "What we collect when you use this website, why, and the choices you have.",
+    "body": "<p>Last updated: November 23, 2026</p>\n\n        <p>Transcultural Forum Inc. (\"we\", \"us\") is a registered nonprofit organization. This policy explains what information we collect through this website, how we use it, and the choices you have. If you have any questions, email us at <a href=\"mailto:Transculturalforum@gmail.com\">Transculturalforum@gmail.com</a>.</p>\n\n        <h2>Information you give us</h2>\n        <p>We only collect personal information that you choose to send us through the forms on this website:</p>\n        <ul>\n            <li><strong>Contact form:</strong> your first and last name, email address, phone number (optional) and message.</li>\n            <li><strong>Newsletter sign-up:</strong> your email address.</li>\n            <li><strong>Volunteer form:</strong> your name, email address, phone number, areas of interest and message.</li>\n            <li><strong>Share your culture story:</strong> your name, email address, the culture you are writing about and your story.</li>\n            <li><strong>Free Dialogue submissions:</strong> your name, email address, the type of submission, topic, sources and message.</li>\n        </ul>\n        <p>These forms are processed by <a href=\"https://formspree.io/legal/privacy-policy\" target=\"_blank\" rel=\"noopener\">Formspree</a>, a service that delivers form submissions to our email inbox.</p>\n\n        <h2>Donations</h2>\n        <p>Online donations are handled by <a href=\"https://www.zeffy.com/privacy-policy\" target=\"_blank\" rel=\"noopener\">Zeffy</a> on its own secure page. Zeffy collects your name, contact details and payment information so it can process your gift and send your tax receipt. We never see or store your full card details. Zeffy shares your name, email and gift amount with us so we can thank you and keep the records a non-profit must keep.</p>\n        <p>If you give by Zelle, your bank shares your name and the payment details with us. We use them only to record your gift and send your receipt.</p>\n\n        <h2>How we use your information</h2>\n        <ul>\n            <li>To reply to your messages and questions.</li>\n            <li>To send our newsletter, if you signed up for it.</li>\n            <li>To organize volunteers and events.</li>\n            <li>To review stories and dialogue submissions. If we publish a submission, we will only use your name with it if you agree.</li>\n            <li>To process, record and acknowledge donations, and to meet our legal and tax obligations.</li>\n        </ul>\n        <p><strong>We do not sell, rent or trade your personal information.</strong> We only share it with the services listed on this page, which help us run the website, or when the law requires it.</p>\n\n        <h2>Cookies and tracking</h2>\n        <p>This website does not use advertising cookies or analytics tracking. Everything on our pages, including photos and icons, comes from this website itself. Like any website, our web host (Netlify) may record your IP address and browser type to deliver the pages. Zeffy and Formspree may use cookies on their own pages to keep payments and forms secure.</p>\n\n        <h2>How long we keep information</h2>\n        <p>We keep messages and volunteer details only as long as we need them to respond or work with you. Newsletter addresses are kept until you unsubscribe. Donation records are kept for as long as tax law requires.</p>\n\n        <h2>Your choices</h2>\n        <p>You can ask us at any time to see, correct or delete the personal information we hold about you, or to stop sending you emails. Every newsletter includes an unsubscribe option, or you can email <a href=\"mailto:Transculturalforum@gmail.com\">Transculturalforum@gmail.com</a> and we will act on your request promptly.</p>\n\n        <h2>Children</h2>\n        <p>This website is meant for a general audience. We do not knowingly collect personal information from children under 13. If you believe a child has sent us information, please contact us and we will delete it.</p>\n\n        <h2>Changes to this policy</h2>\n        <p>If we change this policy, we will post the new version on this page and update the date at the top.</p>\n\n        <h2>Contact us</h2>\n        <p>Transcultural Forum Inc.<br>Email: <a href=\"mailto:Transculturalforum@gmail.com\">Transculturalforum@gmail.com</a></p>"
+  },
+  "dialogue": {
+    "title": "Free Dialogue",
+    "description": "Join the conversation. Discuss cultural topics, ask questions, comment on articles with references, and engage in free, respectful dialogue.",
+    "heading": "Free Dialogue",
+    "intro": "A public square for open, respectful conversation. Engage with our official discussion topics, comment on a specific article or idea with supporting references, or ask a question for our community Q&A board.",
+    "discussionsTitle": "Active Discussions",
+    "qaTitle": "Community Q&A Board",
+    "rulesTitle": "Forum Guidelines",
+    "formTitle": "Ask a Question or Comment on an Idea",
+    "threads": [
+      {
+        "meta": ["Posted: Oct 12, 2026", "Admin Topic"],
+        "title": "How does your culture balance tradition with modernity?",
+        "text": "In a rapidly globalizing world, maintaining ancient traditions while adapting to modern lifestyles is a universal challenge. Whether it's dietary laws, modest dress codes, or language preservation, how do you or your family navigate this balance daily? Share your thoughts below.",
+        "toggle": "Join the Discussion (3)",
+        "empty": "",
+        "comments": [
+          {
+            "author": "Elena R.",
+            "time": "Oct 12, 2026 at 2:15 PM",
+            "text": "For us, the biggest challenge is preserving the language. We speak English at work and school, but we strictly instituted a \"Spanish only\" rule at the dinner table. It keeps the kids connected to their grandparents."
+          },
+          {
+            "author": "David K.",
+            "time": "Oct 13, 2026 at 9:30 AM",
+            "text": "As a modern secular Jew, I don't keep strict Kosher, but we still observe Shabbat dinners every Friday. It's less about the literal laws for me, and more about enforcing a mandatory technology-free evening for family connection."
+          },
+          {
+            "author": "Aisha F.",
+            "time": "Oct 13, 2026 at 11:05 AM",
+            "text": "Modest fashion has actually gotten much easier with the internet! There are so many brands now creating beautiful, modern hijabs and clothing that let me express my personal style without compromising my faith."
+          }
+        ]
+      },
+      {
+        "meta": ["Posted: Oct 05, 2026", "Admin Topic"],
+        "title": "The Role of Fasting Across Faiths",
+        "text": "From Yom Kippur and Ramadan to Lent and the Bahá'í 19-Day Fast, voluntary abstention from food is a shared human practice. What does fasting mean to you personally? Is it about discipline, empathy for the poor, or spiritual clarity?",
+        "toggle": "Join the Discussion (0)",
+        "empty": "Be the first to reply to this topic.",
+        "comments": []
+      }
+    ],
+    "answers": [
+      {
+        "question": "I've noticed that several cultures have a version of a \"Festival of Lights.\" Is there a historical connection between Diwali in Hinduism and Hanukkah in Judaism?",
+        "author": "Submitted by: Marcus T.",
+        "answer": "<strong>Transcultural Forum Admin:</strong> Great question, Marcus! While they are both beautifully centered around the symbolism of light triumphing over darkness, there is no direct historical or theological link between the two. Diwali has ancient roots in the Indian subcontinent, marking the triumphant return of Lord Rama (among other traditions depending on the region). Hanukkah commemorates a specific historical event in 2nd-century BCE Judea—the rededication of the Second Temple. The shared theme of \"light\" is a universal human response to the approaching winter months and the innate desire for hope in the dark!"
+      },
+      {
+        "question": "Can you explain the difference between 'Secular Humanism' and simply being 'Atheist'?",
+        "author": "Submitted by: Sarah J.",
+        "answer": "<strong>Transcultural Forum Admin:</strong> Absolutely. \"Atheism\" is simply the lack of belief in a god or gods—it tells you what a person <em>doesn't</em> believe, but nothing about their morals or worldview. \"Secular Humanism,\" on the other hand, is an active, positive philosophy. It states that since we do not rely on supernatural intervention, human beings have the profound responsibility to shape their own lives, create their own meaning, and act ethically based on empathy, reason, and a desire to reduce human suffering."
+      }
+    ],
+    "rules": "<ul>\n                    <li><strong>Assume Good Intent:</strong> We are here to learn from one another. Ask questions out of curiosity, not judgment.</li>\n                    <li><strong>Maintain Neutrality:</strong> Share your own beliefs and experiences proudly, but do not invalidate the beliefs of others.</li>\n                    <li><strong>Cite Your References:</strong> If you are adding a comment or perspective to an article or idea, you <strong>must</strong> select the specific article/idea and provide a verifiable reference (scripture, historical source, or peer-reviewed study).</li>\n                    <li><strong>Zero Tolerance:</strong> Hate speech, proselytizing, or derogatory language will result in immediate removal.</li>\n                </ul>",
+    "formIntro": "Submit a question for our Q&A board, or select a specific article/idea to contribute a comment. Note: All comments on an article or idea must include a supporting reference."
+  },
+  "donate": {
+    "title": "Support Us",
+    "description": "Support Transcultural Forum Inc. by making a secure, tax-deductible donation. 100% of your contribution directly funds our cross-cultural programs.",
+    "heading": "Make a Donation",
+    "intro": "Your generosity directly funds our community events, cultural research, and the platforms we use to elevate diverse voices.",
+    "sectionTitle": "Partner With Us",
+    "lead": "<p>As a registered 501(c)(3) nonprofit organization, your contribution is tax-deductible. We use Zeffy for our secure donations, which means <strong>100% of your gift goes directly to Transcultural Forum Inc.</strong> without any platform fees being deducted.</p>",
+    "giveUrl": "https://www.zeffy.com/donation-form/support-transcultural-forum-inc",
+    "giveLabel": "Donate Now",
+    "zeffyNote": "<p>Give securely with <strong>Apple Pay</strong>, <strong>Google Pay</strong>, or any credit or debit card.</p><p>You'll be taken to our secure donation page on Zeffy.</p>",
+    "zelleTitle": "Prefer Zelle?",
+    "zelleText": "You can send your gift directly through your bank's Zelle app to:",
+    "email": "Transculturalforum@gmail.com",
+    "note": "Please include your full name and email in the memo. Receipts for Zelle gifts are sent by email within a few days."
+  },
+  "socialMedia": {
+    "title": "Our Social Platforms",
+    "description": "Connect with Transcultural Forum online. We leverage digital networks to amplify marginalized voices, share oral histories, and promote cross-cultural dialogue.",
+    "heading": "Connect With Us Online",
+    "intro": "We leverage digital networks to amplify marginalized voices, share oral histories, and make cross-cultural dialogue accessible to everyone.",
+    "subtitle": "Our Digital Neighborhood",
+    "ctaTitle": "Share Your Story With Us",
+    "ctaText": "Do you have a family oral history, a traditional recipe, or photos from a cultural event? We would love to feature your heritage on our official Instagram, TikTok, or website!",
+    "hashtag": "#TransculturalForum",
+    "ctaUrl": "%BASE%/#contact",
+    "ctaLabel": "Click Here to Send Us Your Story Details"
+  },
+  "volunteer": {
+    "title": "Volunteer With Us",
+    "description": "Join the Transcultural Forum volunteer team. Help us bridge cultures by supporting community events, writing articles, and growing cross-cultural dialogues.",
+    "heading": "Join Our Volunteer Team",
+    "intro": "Help us bridge cultures, support community events, and grow cross-cultural dialogues.",
+    "interests": [
+      "Event Setup & Support",
+      "Writing & Research (Articles)",
+      "Social Media & Outreach",
+      "General Community Support"
+    ],
+    "info": "<span>Get Involved</span>\n                <h2>Why Volunteer With Us?</h2>\n                <p>Our nonprofit thrives on community dedication and shared effort. Whether you want to help coordinate events, write articles, moderate social channels, or offer technical support, your time makes a massive impact.</p>\n                <p>Fill out the form with your areas of interest and availability, and our team will get in touch with you shortly!</p>\n                <p><strong>Transculturalforum@gmail.com</strong></p>"
+  }
+}

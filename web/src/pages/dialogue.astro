@@ -4,56 +4,17 @@ import PageHero from "@/components/layout/PageHero.astro";
 import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
 import { DialogueForm } from "@/features/dialogue/DialogueForm";
-import { cleanHtml, readPage } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title, description } = readPage("dialogue.html");
-const text = (el: ReturnType<typeof $>) => el.text().replace(/\s+/g, " ").trim();
-const [discussionsTitle, qaTitle] = $(".section-title")
-  .toArray()
-  .map((h) => text($(h)));
-const [rulesTitle, formTitle] = $(".sidebar-box h3")
-  .toArray()
-  .map((h) => text($(h)));
-
-const threads = $(".thread-card")
-  .toArray()
-  .map((el) => {
-    const t = $(el);
-    return {
-      meta: t
-        .find(".thread-meta span")
-        .toArray()
-        .map((s) => text($(s))),
-      title: text(t.children("h3")),
-      text: text(t.children("p")),
-      toggle: text(t.find(".action-btn")),
-      empty: text(t.find(".comments-section > p")),
-      comments: t
-        .find(".comment")
-        .toArray()
-        .map((c) => ({
-          author: text($(c).find(".comment-author")),
-          time: text($(c).find(".comment-time")),
-          text: text($(c).find(".comment-text")),
-        })),
-    };
-  });
-
-const answers = $(".qa-card")
-  .toArray()
-  .map((el) => ({
-    question: text($(el).find(".question-text")),
-    author: text($(el).find(".question-author")),
-    answer: cleanHtml($(el).find(".answer-text").html()!),
-  }));
+const p = pages.dialogue;
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero title={text($("header h1"))} intro={text($("header p"))} thread="sikhism" />
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="sikhism" />
 
-  <Section title={discussionsTitle}>
+  <Section title={p.discussionsTitle}>
     <div class="flex flex-col gap-4">
-      {threads.map((t) => (
+      {p.threads.map((t) => (
         <article class="rounded-2xl bg-card p-5 ring-1 ring-border">
           <p class="text-sm text-muted-foreground">{t.meta.join(" · ")}</p>
           <h3 class="text-xl font-extrabold">{t.title}</h3>
@@ -77,9 +38,9 @@ const answers = $(".qa-card")
     </div>
   </Section>
 
-  <Section title={qaTitle} tone="sand">
+  <Section title={p.qaTitle} tone="sand">
     <div class="flex flex-col gap-4">
-      {answers.map((a) => (
+      {p.answers.map((a) => (
         <div class="rounded-2xl bg-card p-5 ring-1 ring-border">
           <p class="font-semibold">{a.question}</p>
           <p class="text-sm text-muted-foreground">{a.author}</p>
@@ -89,12 +50,12 @@ const answers = $(".qa-card")
     </div>
   </Section>
 
-  <Section title={rulesTitle}>
-    <Prose html={cleanHtml($.html($(".guidelines-list")))} />
+  <Section title={p.rulesTitle}>
+    <Prose html={p.rules} />
   </Section>
 
-  <Section title={formTitle} tone="sand">
-    <p class="mb-5 max-w-[70ch]">{text($("#qa-form").prev("p"))}</p>
+  <Section title={p.formTitle} tone="sand">
+    <p class="mb-5 max-w-[70ch]">{p.formIntro}</p>
     <DialogueForm client:load />
   </Section>
 </BaseLayout>

@@ -15,7 +15,7 @@ export function ReligionDirectory({
   searchHint: string;
   empty: { heading: string; text: string };
 }) {
-  // by name only, as on the old page
+  // by name only
   const filter = useFilter(cards, (c) => c.search);
   return (
     <>

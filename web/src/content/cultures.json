@@ -1,0 +1,1949 @@
+{
+  "cultures": [
+    {
+      "id": "african",
+      "name": "African Cultures",
+      "tag": "Africa · Continent & Diaspora",
+      "regions": ["africa"],
+      "subregion": "Whole continent",
+      "scope": "sphere",
+      "population": 1500,
+      "languageFamilies": ["afroasiatic", "nigercongo", "nilosaharan"],
+      "faiths": ["christianity", "islam", "indigenous"],
+      "themes": ["empires", "colonial", "diaspora", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "54 countries across Africa, plus a worldwide diaspora"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 1.5 billion"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "2,000+ languages, incl. Arabic, Swahili, Hausa, Amharic, Yoruba"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Varies widely: Eid, Christmas, Timkat, harvest and yam festivals"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Jollof rice, tagine, ugali, injera"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Encompassing a continent of about 1.5 billion people and upwards of 3,000 distinct ethnic groups, Africa is home to the greatest human diversity on Earth. While major world religions like Islam and Christianity are deeply embedded across the continent, they are frequently intertwined with rich Indigenous animist traditions that revere ancestors and the natural world. A powerful philosophical thread unifying many sub-Saharan cultures is <em>Ubuntu</em>—the belief that \"I am because we are,\" placing communal well-being and interconnectedness above strict individualism. Life transitions are heavily honored through intricate rites of passage, and textiles like vibrant Kente cloth, Ankara wax prints, and Maasai Shuka act as a profound canvas for storytelling, status, and regional pride.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>African cuisine masterfully utilizes indigenous, drought-resistant staples such as cassava, millet, sorghum, yams, and plantains. Culinary profiles shift dramatically across the continent—from the fragrant, slow-cooked tagines of the Maghreb and the spicy, complex stews of West Africa to the maize-based <em>Ugali</em> or <em>Pap</em> paired with roasted meats in the East and South. Dining is inherently social and tactile, frequently centering around a shared communal bowl, reinforcing the bonds of family and community through the act of breaking bread together.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>As the cradle of humankind, Africa's historical timeline features formidable ancient empires like Mali, Songhai, Aksum, and Great Zimbabwe, known for immense wealth, architecture, and centers of learning like Timbuktu. The continent endured and survived the devastating eras of the transatlantic slave trade and European colonialism, fighting fiercely for independence throughout the 20th century. Today, Pan-Africanism and a rapidly expanding global diaspora celebrate this resilience, deeply influencing international politics and global economic frameworks.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>African oral history is preserved by <em>Griots</em>—master storytellers, poets, and musicians who carry the genealogical and historical memory of their people. The continent's musical DNA, characterized by complex polyrhythms and instruments like the Djembe and Mbira, serves as the foundational root of global genres including jazz, blues, reggae, and modern Afrobeats. The culture is defined by monumental leaders and thinkers, from Nelson Mandela and Wangari Maathai to literary giants like Chinua Achebe, who have fundamentally shaped global human rights and literature.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-12716001-w800.jpg",
+          "alt": "Man wearing colourful Kente cloth",
+          "label": "Kente Weaving",
+          "caption": "Textile Craft"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-33627196-w800.jpg",
+          "alt": "Hands playing a djembe drum",
+          "label": "Djembe Rhythms",
+          "caption": "Musical Arts"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-17952748-w800.jpg",
+          "alt": "Jollof rice with fried plantains",
+          "label": "Jollof & Tagine",
+          "caption": "Culinary Heritage"
+        }
+      ]
+    },
+    {
+      "id": "yoruba",
+      "name": "Yoruba Culture",
+      "tag": "Africa · West Africa",
+      "regions": ["africa"],
+      "subregion": "West Africa",
+      "scope": "people",
+      "population": 47,
+      "languageFamilies": ["nigercongo"],
+      "faiths": ["christianity", "islam", "indigenous"],
+      "themes": ["empires", "colonial", "diaspora", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Southwestern Nigeria, Benin and Togo; diaspora in Brazil, Cuba, the US and UK"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 45 to 50 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Yoruba"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Osun-Osogbo Festival, Ojude Oba"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Pounded yam (iyan) with egusi soup, amala"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Flourishing primarily in Southwestern Nigeria, Benin, and Togo, the Yoruba people number over 45 million globally, representing one of Africa's largest and most influential ethnic groups. The spiritual landscape is dynamic, seamlessly weaving Christianity and Islam with the ancient Isese religion, centered on the worship of the Supreme Creator (Olodumare) and a pantheon of intermediary spirits (Orisas). Social structure is deeply rooted in respect for age and hierarchy, exemplified by the custom of <em>Idobale</em> (prostration, traditionally by men) and <em>Ikunle</em> (kneeling, traditionally by women) when greeting elders. Rites of passage are monumental, particularly the <em>Isomoloruko</em>, a joyous naming ceremony held about a week after birth (often on the seventh, eighth, or ninth day, depending on family tradition).</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Yoruba culinary heritage is bold, textural, and richly aromatic, utilizing indigenous staple crops like yams, cassava, and plantains, elevated by the liberal use of palm oil, deeply flavored locust beans (Iru), and intense scotch bonnet peppers. Signature dishes require immense physical skill to prepare, such as Pounded Yam (Iyan) traditionally served with <em>Egusi</em> (melon seed) soup. Dining is a profoundly communal and tactile experience, with meals traditionally eaten with the right hand.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The cultural cradle of the Yoruba lies in the ancient, sacred city of Ile-Ife, inhabited since at least the first millennium BCE and flourishing as a powerful city-state between the 11th and 15th centuries CE. The civilization saw massive shifts of power through the expansion of the Oyo Empire, renowned for its cavalry and complex political checks and balances. Tragically, global interaction was violently defined by the transatlantic slave trade. Today, this displacement has evolved into a powerful global diaspora, where Yoruba linguistic and religious fragments profoundly shape Afro-Latin cultures, forming the bedrock of spiritual practices like Santería in Cuba and Candomblé in Brazil.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The culture is bound by the Yoruba language, a tonal Niger-Congo language where pitch dictates meaning. This musicality extends to the arts, specifically the legendary \"talking drum\" (Dundun), which mimics the tonal inflections of Yoruba speech to transmit messages. Historically, Yoruba artisans are globally celebrated for their astonishingly realistic bronze, terracotta, and brass portrait heads from ancient Ife. The culture continues to produce monumental global figures, from Wole Soyinka, the first Black African Nobel Laureate in Literature, to Fela Kuti, the pioneering architect of Afrobeat music.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-31806626-w800.jpg",
+          "alt": "Woman in Yoruba attire with blue gele",
+          "label": "Aso-Oke & Gele",
+          "caption": "Ceremonial Attire"
+        },
+        {
+          "alt": "",
+          "label": "Ife Bronzes",
+          "caption": "Sculptural Heritage"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34143558-w800.jpg",
+          "alt": "Fresh yams piled high at a market in Abuja, Nigeria",
+          "label": "Pounded Yam",
+          "caption": "Traditional Cuisine"
+        }
+      ]
+    },
+    {
+      "id": "ethiopian",
+      "name": "Ethiopian Culture",
+      "tag": "Africa · Horn of Africa",
+      "regions": ["africa"],
+      "subregion": "Horn of Africa",
+      "scope": "nation",
+      "population": 130,
+      "languageFamilies": ["afroasiatic"],
+      "faiths": ["christianity", "islam"],
+      "themes": ["empires", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Ethiopia, in the Horn of Africa, with diaspora communities in the US, the Middle East and Europe"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 130 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Oromo, Amharic, Somali, Tigrinya and 80+ others"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/islam.html\">Islam</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Enkutatash (New Year), Meskel, Timkat"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Injera with wat, coffee ceremony"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Ethiopia is a nation of about 130 million people and more than 80 ethnic groups, the largest being the Oromo and Amhara. It is one of the world's oldest Christian lands: the Ethiopian Orthodox Tewahedo Church dates to the 4th century, and roughly two-thirds of Ethiopians are Christian. Islam also has deep roots here, as early followers of the Prophet Muhammad found refuge in the Aksumite kingdom around 615 CE, and about a third of Ethiopians are Muslim today. Ethiopia keeps its own calendar, with the New Year (<em>Enkutatash</em>) in September, and celebrates vibrant festivals such as <em>Meskel</em> and <em>Timkat</em> (Epiphany).</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Ethiopian food centers on <em>injera</em>, a spongy, slightly sour flatbread made from teff, a tiny grain domesticated in the Ethiopian highlands. Injera serves as both plate and utensil, topped with spicy stews (<em>wat</em>) seasoned with the chili blend <em>berbere</em> and spiced butter (<em>niter kibbeh</em>). Because Orthodox Christians abstain from animal products on many fasting days, Ethiopia also has one of the world's richest vegan traditions. Meals are shared from a single platter, and <em>gursha</em>, hand-feeding a loved one a mouthful, is a gesture of affection. The elaborate coffee ceremony honors Ethiopia as the homeland of coffee.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Fossils such as \"Lucy\" (<em>Australopithecus afarensis</em>, about 3.2 million years old) make Ethiopia central to the story of human origins. The Kingdom of Aksum was a major trading power that minted its own coins and raised monumental stone stelae. Around the 12th and 13th centuries, the Zagwe dynasty carved the rock-hewn churches of Lalibela. Ethiopia defeated an Italian invasion at the Battle of Adwa in 1896 and, apart from Italy's occupation of 1936 to 1941, was never colonized, making it a powerful symbol of African independence.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Ethiopia has its own ancient script, Ge'ez (<em>Fidel</em>), used to write Amharic, Tigrinya, and the liturgical Ge'ez language, while Oromo is the most widely spoken first language. The Orthodox tradition preserves illuminated manuscripts and sacred chant attributed to Saint Yared. Ethiopian music uses its own distinctive five-note scales, which Mulatu Astatke fused with jazz to create Ethio-jazz. Notable figures include Emperor Menelik II, victor at Adwa, Emperor Haile Selassie, and marathon legend Abebe Bikila, who won Olympic gold in 1960 running barefoot.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-38519871-w800.jpg",
+          "alt": "Ethiopian coffee ceremony, pouring coffee",
+          "label": "Coffee Ceremony",
+          "caption": "Hospitality Ritual"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-12344991-w800.jpg",
+          "alt": "Church of Saint George, Lalibela, from above",
+          "label": "Lalibela Churches",
+          "caption": "Sacred Architecture"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-17486836-w800.jpg",
+          "alt": "Injera with vegetable stews",
+          "label": "Injera & Wat",
+          "caption": "Shared Platter"
+        }
+      ]
+    },
+    {
+      "id": "latin_american",
+      "name": "Latin American Cultures",
+      "tag": "Americas · Latin America & Caribbean",
+      "regions": ["americas"],
+      "subregion": "Latin America & Caribbean",
+      "scope": "sphere",
+      "population": 660,
+      "languageFamilies": ["indoeuropean", "indigenousamericas"],
+      "faiths": ["christianity", "indigenous", "afro"],
+      "themes": ["empires", "colonial", "diaspora"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Mexico, Central America, South America and the Caribbean"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 660 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Spanish, Portuguese, Quechua, Guaraní, Haitian Creole"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>, Afro-diasporic religions"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Carnival, Día de los Muertos, Inti Raymi"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Ceviche, arepas, feijoada, asado"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Spanning 33 countries and home to over 650 million people, Latin America is defined by the profound concept of <em>mestizaje</em>—the historical blending of Indigenous, European, and African lineages. The predominant spiritual framework is Roman Catholicism, famously syncretized with Indigenous earth-worship (such as the reverence for <em>Pachamama</em>) and powerful African diasporic traditions. The cultural bedrock is <em>familismo</em>, a powerful dedication to the extended family unit. The calendar is punctuated by globally renowned, vibrantly colorful celebrations, from the immense Samba parades of Rio Carnival to the ancient Incan sun festival of Inti Raymi.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Latin American cuisine gave the world its most vital crops—corn, potatoes, tomatoes, chocolate, and chili peppers—which remain the foundation of regional diets. Culinary traditions shift dramatically from the bright, citrus-cured Ceviche of the Pacific coast and the comforting corn Arepas of Venezuela and Colombia, to the slow-cooked Feijoada of Brazil and the massive wood-fired Asados of the Argentine Pampas. Street food culture thrives across the continent, acting as the great social equalizer.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The continent's history is anchored by formidable pre-Columbian civilizations—the Maya, Aztec, and Inca—who engineered sprawling metropolises. The 15th-century arrival of Iberian conquerors triggered a devastating era of colonization, heavily influencing the region's languages (Spanish and Portuguese) and architecture. Following fiery 19th-century independence movements led by figures like Simón Bolívar and José de San Martín, the region forged powerful modern identities that balance ancient roots with rapid global modernization.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Latin American arts are globally celebrated for their emotional intensity, best encapsulated by the literary genre of Magical Realism, popularized worldwide by Gabriel García Márquez. The region's music is remarkably rich in rhythm, gifting the world Salsa, Tango, Samba, Bossa Nova, and Reggaeton, deeply influenced by African drumming traditions. The culture is represented by iconic figures across all disciplines, from visionary painters like Frida Kahlo and Fernando Botero to beloved musicians like Celia Cruz.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-8879748-w800.jpg",
+          "alt": "Colourful Brazilian carnival masks",
+          "label": "Rio Carnival",
+          "caption": "Cultural Festival"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-33731283-w800.jpg",
+          "alt": "Traditional bandoneón, the instrument of tango",
+          "label": "Salsa & Tango",
+          "caption": "Music & Dance"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-9983077-w800.jpg",
+          "alt": "Meat grilling over a smoky open grill",
+          "label": "Wood-Fired Asado",
+          "caption": "Communal Feast"
+        }
+      ]
+    },
+    {
+      "id": "brazilian",
+      "name": "Brazilian Culture",
+      "tag": "Americas · South America",
+      "regions": ["americas"],
+      "subregion": "South America",
+      "scope": "nation",
+      "population": 212,
+      "languageFamilies": ["indoeuropean", "indigenousamericas"],
+      "faiths": ["christianity", "afro", "indigenous"],
+      "themes": ["colonial", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Brazil, the largest country in South America"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 212 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Portuguese, plus more than 270 Indigenous languages"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, Afro-diasporic religions, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Carnival, Festa Junina, Iemanjá festival"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Feijoada, pão de queijo, moqueca"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Brazil is home to about 212 million people, the largest Portuguese-speaking population in the world. Its culture blends Indigenous, Portuguese, and African heritage with later waves of Italian, German, Japanese, and Arab immigrants; São Paulo has the largest Japanese community outside Japan. Brazil has the world's largest Catholic population, though evangelical Protestant churches have grown quickly, and Afro-Brazilian religions such as Candomblé and Umbanda remain influential. Warmth and informality are prized in social life, and Carnival is the year's great national celebration.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Brazilian cooking varies by region: Afro-Brazilian dishes like <em>moqueca</em> (fish stew with coconut milk and palm oil) and <em>acarajé</em> in Bahia, Amazonian ingredients like açaí in the north, and the <em>churrasco</em> barbecue traditions of the southern <em>gaúchos</em>. <em>Feijoada</em>, a black bean and pork stew, is often called the national dish and is traditionally shared at long weekend lunches. Everyday staples include rice and beans, toasted cassava flour (<em>farofa</em>), and <em>pão de queijo</em> (cheese bread).</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The lands that became Brazil were home to millions of Indigenous people before the Portuguese navigator Pedro Álvares Cabral arrived in 1500. Sugar, gold, and later coffee economies relied on enslaved Africans; Brazil received more enslaved Africans than any other country in the Americas and was the last to abolish slavery, in 1888. Brazil became independent in 1822 as an empire under a Portuguese prince and a republic in 1889. In the 20th century, immigration and rapid urbanization shaped a modern, diverse nation.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Brazilian music has given the world samba, bossa nova (think \"The Girl from Ipanema\" by Antônio Carlos Jobim), and the Tropicália movement of Caetano Veloso and Gilberto Gil. <em>Capoeira</em>, an Afro-Brazilian art blending martial arts, dance, and music, is recognized by UNESCO. Brazil is football's most successful nation, with five World Cup titles, and the home of Pelé. Architect Oscar Niemeyer shaped the modernist capital Brasília, and writers like Machado de Assis and Clarice Lispector are celebrated worldwide.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-8879899-w800.jpg",
+          "alt": "Rio Carnival paper-cut artwork",
+          "label": "Carnival",
+          "caption": "Festive Heritage"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-37192943-w800.jpg",
+          "alt": "Capoeira group with musicians and traditional instruments",
+          "label": "Samba & Capoeira",
+          "caption": "Music & Movement"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34234280-w800.jpg",
+          "alt": "Brazilian feijoada with rice, beans and salad",
+          "label": "Feijoada",
+          "caption": "National Dish"
+        }
+      ]
+    },
+    {
+      "id": "mexican",
+      "name": "Mexican Culture",
+      "tag": "Americas · North America",
+      "regions": ["americas"],
+      "subregion": "North America",
+      "scope": "nation",
+      "population": 131,
+      "languageFamilies": ["indoeuropean", "indigenousamericas"],
+      "faiths": ["christianity", "indigenous"],
+      "themes": ["empires", "colonial", "diaspora"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Mexico, with a large diaspora in the United States"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 131 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Spanish, plus 68 recognized Indigenous languages such as Nahuatl and Maya"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Día de los Muertos, Las Posadas, Independence Day (16 September)"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Mole, tamales, tacos"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Representing a vibrant population of over 130 million natively, Mexican culture is a beautiful syncretism of Roman Catholicism and ancient Indigenous beliefs. This is most vividly expressed during annual festivals like <em>Día de los Muertos</em>, where families build magnificent altars (ofrendas) to joyfully remember deceased loved ones, and <em>Las Posadas</em> during the winter holidays. Rites of passage are monumental community events, especially the <em>Quinceañera</em>, which marks a young woman’s transition into adulthood. Traditional attire, from the embroidered <em>Huipil</em> to tailored <em>Charro</em> suits, reflects deep pride in regional heritage.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Recognized by UNESCO as an Intangible Cultural Heritage of Humanity, Mexican cuisine is built upon the ancient Mesoamerican trinity of corn, beans, and chili peppers. Signature dishes require immense labor, such as complex <em>Mole</em> sauces featuring dozens of roasted ingredients, and handcrafted <em>Tamales</em> steamed in corn husks. Dining rituals are centered around the <em>sobremesa</em>—the cherished tradition of remaining at the table long after the meal has ended to share stories, digest, and connect.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The cultural bedrock of Mexico was forged by advanced ancient civilizations, including the Olmec, Maya, and Zapotec civilizations and the Aztec Empire. A massive era of shift occurred during the 16th-century Spanish conquest, leading to <em>mestizaje</em>—the blending of Indigenous and European traditions. Independence from Spain (1810 to 1821) and the Mexican Revolution (1910 to 1920) shaped a modern national identity that proudly honors its Indigenous roots. Today, the modern diaspora continually adapts and preserves these traditions, maintaining strong transnational ties and influencing global art and music.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>While Spanish is the dominant language, over 60 Indigenous languages, such as Nahuatl, are still proudly spoken today. Mexican arts are globally renowned for their bold colors and political messaging, best seen in 20th-century Muralism. The musical landscape pulses with the brass and strings of <em>Mariachi</em> and the storytelling ballads of <em>Ranchera</em>. The culture has produced iconic figures, from visionary artists like Diego Rivera to revolutionary heroes like Emiliano Zapata.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-18950635-w800.jpg",
+          "alt": "Día de Muertos altar with marigolds, Puebla",
+          "label": "Ofrendas",
+          "caption": "Día de los Muertos"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-27603300-w800.jpg",
+          "alt": "Mexican mole with rice and beans",
+          "label": "Mole Poblano",
+          "caption": "Ancient Flavors"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-15145954-w800.jpg",
+          "alt": "Mariachi band in traditional outfits",
+          "label": "Traje de Charro",
+          "caption": "Traditional Attire"
+        }
+      ]
+    },
+    {
+      "id": "american",
+      "name": "American (U.S.) Culture",
+      "tag": "Americas · North America",
+      "regions": ["americas"],
+      "subregion": "North America",
+      "scope": "nation",
+      "population": 340,
+      "languageFamilies": ["indoeuropean"],
+      "faiths": ["christianity", "secular", "judaism"],
+      "themes": ["colonial"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "United States of America"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 340 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "English, Spanish"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/secular.html\">Secular / non-religious</a>, <a href=\"%BASE%/judaism.html\">Judaism</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Thanksgiving, Independence Day (4 July)"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Barbecue, hamburgers, apple pie"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Representing a population of about 340 million, the United States is often described as a cultural melting pot, defined not by a single ethnicity, but by a shared civic ideology. The cultural psyche is anchored by the \"American Dream\"—the belief in upward mobility, rugged individualism, and self-reliance. Secular civic holidays are the great unifiers, particularly Thanksgiving, which focuses on gratitude and family feasting, and the 4th of July, celebrating national independence. The approach to attire is heavily geared toward comfort, utility, and self-expression, having gifted the world universal fashion staples like denim jeans and sneakers.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>American cuisine is a landscape of profound fusion and agricultural abundance. Signature dishes are often regional and rooted in immigrant histories, ranging from the slow-smoked Barbecue and rich Soul Food of the Deep South to the iconic hamburgers, hot dogs, and apple pies that define the national palate. Dining rituals highly prioritize convenience and informal socialization, popularizing the drive-thru and the backyard cookout.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Built upon the ancient lands of highly diverse Indigenous nations, the modern American state was forged through European colonization, a revolutionary war, and a brutal Civil War. The 19th and 20th centuries were defined by massive westward expansion, waves of global immigration, and the transformative Civil Rights movement. Emerging as an economic and military superpower, the United States became a leading exporter of modern lifestyle trends.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The United States is a major engine of modern artistic creation, serving as the birthplace of Jazz, Blues, Rock and Roll, and Hip-Hop, while Hollywood cinema shapes global storytelling. Architectural contributions are monumental, having invented the steel-frame skyscraper. The nation is defined by figures who altered global history, from leaders like Abraham Lincoln and Martin Luther King Jr. to cultural pioneers like Walt Disney.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-12327112-w800.jpg",
+          "alt": "New York City skyline",
+          "label": "Skyscrapers",
+          "caption": "Modern Architecture"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-9213703-w800.jpg",
+          "alt": "Jazz band playing on a city street",
+          "label": "Jazz & Blues",
+          "caption": "Musical Heritage"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-8798704-w800.jpg",
+          "alt": "Family grilling burgers in the backyard",
+          "label": "Cookout BBQ",
+          "caption": "Informal Dining"
+        }
+      ]
+    },
+    {
+      "id": "arab",
+      "name": "Arab Culture",
+      "tag": "Middle East & North Africa",
+      "regions": ["middle-east", "africa"],
+      "subregion": "Arabian Peninsula, Levant & North Africa",
+      "scope": "sphere",
+      "population": 470,
+      "languageFamilies": ["afroasiatic"],
+      "faiths": ["islam", "christianity", "judaism"],
+      "themes": ["empires", "silk", "colonial", "diaspora", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "22 Arab League states from Morocco to Oman, plus a global diaspora"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 470 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Arabic (many regional dialects)"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/judaism.html\">Judaism</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Eid al-Fitr, Eid al-Adha, Ramadan nights"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Hummus, kabsa, mansaf"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Spanning across the Middle East and North Africa, Arab culture unites about 470 million people across 22 Arab League states through deeply woven linguistic and historical roots. While the region is the birthplace of Islam, it also hosts ancient and resilient Christian and Jewish communities. Social life is heavily governed by <em>Karam</em> (boundless generosity) and a deep-seated dedication to family honor. These values are most vividly on display during major religious festivals such as Eid al-Fitr and Eid al-Adha. Traditional aesthetics are elegant and climate-conscious, featuring flowing garments like the crisp <em>thobe</em> and the iconic <em>keffiyeh</em> headwear.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Arab gastronomy is an exercise in ancient hospitality and historic trade routes, utilizing staple ingredients like sweet dates, pure olive oil, slow-roasted lamb, saffron, and fresh mint. Signature culinary creations range from the Levantine perfection of Hummus and Shawarma to the richly spiced Kabsa of the Gulf. Dining rituals are intensely communal; meals are frequently served on a large central <em>sufra</em> spread on the floor, where guests gather in a circle, eating with their right hand to symbolize purity and unity.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Tracing its foundational roots to the Bedouin tribes and ancient kingdoms of the Arabian Peninsula, such as the Nabataeans and Saba, the culture experienced a massive era of shift during the 7th century with the rapid spread of Islam. This catalyzed the monumental Islamic Golden Age, where Arab metropolises like Baghdad became global epicenters for mathematics, medicine, and philosophy. Today, a vast and dynamic diaspora fiercely preserves its heritage while contributing profoundly to global arts and sciences.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The unifying thread of the culture is the Arabic language, celebrated for its poetic depth. Islamic artistic traditions prioritize intricate geometric arabesques and masterful calligraphy over figurative depictions. Architectural marvels define the landscape, from tranquil interior courtyards to majestic domes. The culture is immortalized by legendary figures like the Egyptian vocalist Umm Kulthum, alongside historical titans like Ibn al-Haytham, a pioneer of optics, and the historian Ibn Khaldun.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-35048693-w800.jpg",
+          "alt": "Arabic calligraphy panel with gold border",
+          "label": "Calligraphy",
+          "caption": "Sacred Geometry"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34471733-w800.jpg",
+          "alt": "Arabic coffee, dates and a dallah pot",
+          "label": "Dallah & Dates",
+          "caption": "Hospitality Rites"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-30041266-w800.jpg",
+          "alt": "Traditional oud resting on a patterned sofa",
+          "label": "The Oud",
+          "caption": "Classical Melodies"
+        }
+      ]
+    },
+    {
+      "id": "persian",
+      "name": "Persian Culture",
+      "tag": "Middle East · Iran & West Asia",
+      "regions": ["middle-east"],
+      "subregion": "Iran & Persian-speaking West/Central Asia",
+      "scope": "people",
+      "population": 90,
+      "languageFamilies": ["indoeuropean"],
+      "faiths": ["islam", "zoroastrianism", "bahai", "judaism", "christianity"],
+      "themes": ["empires", "silk", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Iran, with Persian-speaking communities in Afghanistan and Tajikistan and a global diaspora"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "Iran: about 90 million (roughly half ethnically Persian)"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Persian (Farsi; also Dari and Tajik)"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/zoroastrianism.html\">Zoroastrianism</a>, <a href=\"%BASE%/bahai.html\">Bahá'í Faith</a>, <a href=\"%BASE%/judaism.html\">Judaism</a>, <a href=\"%BASE%/christianity.html\">Christianity</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Nowruz, Yalda Night"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Ghormeh sabzi, tahdig, kebab"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Centered in modern-day Iran, a multi-ethnic nation of about 90 million people (roughly half of them ethnically Persian), Persian culture also lives on in Persian-speaking Afghanistan and Tajikistan and in a vibrant global diaspora. While the dominant modern religion is Shia Islam, the culture’s spiritual foundation is deeply tied to the ancient tenets of Zoroastrianism. Daily social life is governed by <em>Ta'arof</em>, an intricate, poetic system of politeness and hospitality. These values peak during <em>Nowruz</em>, the ancient Persian New Year celebrated on the spring equinox, involving the symbolic <em>Haft-Sin</em> table arrangement to welcome renewal.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Persian culinary traditions heavily utilize precious ingredients like saffron, rosewater, dried limes, pomegranate, and walnuts. Signature dishes include <em>Ghormeh Sabzi</em>, a deeply aromatic herb and lamb stew. Dining rituals are rooted in ancient medicinal philosophies that balance \"hot\" and \"cold\" natured foods. Meals are traditionally shared over expansive spreads, often featuring platters of perfectly steamed long-grain rice crowned with a crispy, golden crust known as <em>Tahdig</em>.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Persian history traces back to the formidable Achaemenid Empire founded by Cyrus the Great in the 6th century BCE, representing one of history's first super-states to embrace religious tolerance. Global interaction was sustained for centuries via the Silk Road, positioning Persia as a central conduit for trade and poetry. Today, a highly educated modern diaspora flourishes globally, particularly in Southern California's \"Tehrangeles.\"</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The culture is bound by the Persian language (Farsi), revered for its inherent poetic rhythm. The arts are renowned for their intricate detail, most famously realized in miniature paintings and hand-woven Persian carpets. Architecture embraces majestic blue-tiled mosques and walled paradise gardens. The culture is immortalized by the mystic poet Rumi, the lyric poet Hafez, and the epic poet Ferdowsi, whose verses remain beloved worldwide.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-7157612-w800.jpg",
+          "alt": "Haft-Sin table set for Nowruz",
+          "label": "Haft-Sin Table",
+          "caption": "Nowruz Equinox"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-16651526-w800.jpg",
+          "alt": "Persian carpets in the Tabriz Bazaar",
+          "label": "Persian Carpets",
+          "caption": "Woven Symmetry"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-37941013-w800.jpg",
+          "alt": "Persian saffron rice with herb stew",
+          "label": "Crispy Tahdig",
+          "caption": "Golden Saffron Rice"
+        }
+      ]
+    },
+    {
+      "id": "turkish",
+      "name": "Turkish Culture",
+      "tag": "Middle East · Anatolia & Thrace",
+      "regions": ["middle-east", "europe"],
+      "subregion": "Anatolia & Thrace",
+      "scope": "nation",
+      "population": 86,
+      "languageFamilies": ["turkic"],
+      "faiths": ["islam", "secular"],
+      "themes": ["empires", "silk", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Turkey (Anatolia and Eastern Thrace), with a large diaspora in Germany and across Europe"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "Turkey: about 86 million (a multi-ethnic country)"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Turkish (Kurdish is also widely spoken in Turkey)"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/secular.html\">Secular / non-religious</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Ramazan Bayramı, Kurban Bayramı, Republic Day (29 October)"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Kebab, meze, baklava"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Turkish culture is centered in Turkey, a multi-ethnic country of about 86 million that straddles Europe and Asia, with large diaspora communities in Germany, the Netherlands, and beyond. Most Turks are Sunni Muslims, alongside a significant Alevi community and small Christian and Jewish minorities, while the Republic has been officially secular since the 1920s. Hospitality is a point of honor, and guests are welcomed with tea, Turkish coffee, and sweets. Major celebrations include <em>Ramazan Bayramı</em> (Eid al-Fitr), <em>Kurban Bayramı</em> (Eid al-Adha), and Republic Day on 29 October.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Turkish cuisine blends the heritage of Central Asian nomads, Anatolian farmers, and the Ottoman palace kitchens. Staples include bread, yogurt, bulgur, eggplant, and lamb, with signature dishes ranging from kebabs and stuffed vegetables (<em>dolma</em>) to <em>meze</em> spreads and syrup-soaked <em>baklava</em>. Strong black tea is served throughout the day in tulip-shaped glasses, and Turkish coffee culture is recognized by UNESCO as Intangible Cultural Heritage. A long weekend <em>kahvaltı</em> (breakfast) with family is a cherished ritual.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Anatolia is one of the oldest inhabited regions on Earth, home to Göbekli Tepe, the Hittites, ancient Troy, and the Byzantine capital Constantinople. Turkic peoples migrated from Central Asia, and after the Seljuk victory at Manzikert in 1071 they settled across Anatolia. The Ottoman Empire, which took Constantinople in 1453, ruled much of southeastern Europe, the Middle East, and North Africa for centuries. After its collapse, Mustafa Kemal Atatürk founded the Republic of Turkey in 1923, introducing sweeping secular reforms and a Latin-based Turkish alphabet.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Turkish is a Turkic language related to Azerbaijani, Uzbek, and Kazakh. Architectural masterpieces include Hagia Sophia and the mosques of the great Ottoman architect Mimar Sinan, such as the Süleymaniye. The arts include marbled paper (<em>ebru</em>), Iznik tilework, carpet and kilim weaving, and the meditative whirling ceremony (<em>sema</em>) of the Mevlevi order, founded by followers of Rumi in Konya. Notable figures include the folk poet Yunus Emre and the Nobel Prize-winning novelist Orhan Pamuk.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-28617425-w800.jpg",
+          "alt": "Turkish tea in a traditional tulip glass",
+          "label": "Tea & Coffee",
+          "caption": "Hospitality"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34461178-w800.jpg",
+          "alt": "Süleymaniye Mosque at sunset, Istanbul",
+          "label": "Ottoman Domes",
+          "caption": "Architecture"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34157465-w800.jpg",
+          "alt": "Iznik tile with floral and bird designs",
+          "label": "Ebru & Iznik Tiles",
+          "caption": "Decorative Arts"
+        }
+      ]
+    },
+    {
+      "id": "jewish",
+      "name": "Jewish Cultures",
+      "tag": "Global · Israel & Diaspora",
+      "regions": ["middle-east", "europe", "americas"],
+      "subregion": "Global (Israel & diaspora)",
+      "scope": "people",
+      "population": 16,
+      "languageFamilies": ["afroasiatic", "indoeuropean"],
+      "faiths": ["judaism", "secular"],
+      "themes": ["empires", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Israel, the United States and communities worldwide"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 15.8 million worldwide"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Hebrew and English, plus heritage languages Yiddish and Ladino"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/judaism.html\">Judaism</a>, <a href=\"%BASE%/secular.html\">Secular / non-religious</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Shabbat, Passover, Rosh Hashanah, Yom Kippur, Hanukkah"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Challah, matzah ball soup, shakshuka"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Jewish culture belongs to a people of about 15.8 million worldwide, most of whom live in Israel and the United States, with significant communities in France, Canada, the United Kingdom, Argentina, and elsewhere. Jewish identity combines religion, peoplehood, and culture, and many secular Jews feel strong cultural ties. Judaism is the faith at its center (see our <a href=\"%BASE%/judaism.html\">Judaism page</a>), while customs vary across the main heritage communities: Ashkenazi (Central and Eastern Europe), Sephardi (Iberia and the Mediterranean), Mizrahi (the Middle East and North Africa), and Ethiopian Jews (Beta Israel), among others. The weekly Shabbat and festivals like Passover, Rosh Hashanah, Yom Kippur, and Hanukkah shape the calendar.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>For observant families, Jewish food follows the dietary laws of <em>kashrut</em>, separating meat and dairy and avoiding pork and shellfish, while adapting to every land Jews have lived in. Ashkenazi kitchens gave the world bagels, challah, matzah ball soup, and gefilte fish; Sephardi and Mizrahi cooking features North African <em>shakshuka</em>, flaky <em>bourekas</em>, and slow-cooked Sabbath stews like <em>dafina</em>. The Friday night Shabbat dinner, opening with blessings over wine and challah, and the Passover <em>Seder</em>, which retells the Exodus around a symbolic plate, are among the most cherished family rituals.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Jewish history begins in the ancient Land of Israel, with the kingdoms of Israel and Judah and the Temple in Jerusalem. After the Babylonian exile and the Roman destruction of the Second Temple in 70 CE, Jewish communities spread across the Middle East, North Africa, and Europe, at times flourishing, as in the golden age of Muslim Spain, and at times facing persecution and expulsion. The Holocaust murdered six million Jews, about a third of the world's Jewish population. The State of Israel was founded in 1948, and Jewish communities worldwide maintain strong ties to one another.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Hebrew, the ancient language of scripture, was revived as an everyday spoken language in the late 19th and 20th centuries and is now spoken by millions in Israel. Diaspora languages include Yiddish among Ashkenazim and Ladino (Judeo-Spanish) among Sephardim, each with a rich literary tradition. Jewish culture prizes learning, debate, and humor, and its music ranges from synagogue chant to klezmer. Notable figures include the philosopher Maimonides, the physicist Albert Einstein, the writer Franz Kafka, and Nobel laureates Isaac Bashevis Singer (literature) and Elie Wiesel (peace).</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-6150917-w800.jpg",
+          "alt": "Lit menorah on a Hanukkah table",
+          "label": "Hanukkah Lights",
+          "caption": "Festival of Lights"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-1002322-w800.jpg",
+          "alt": "Freshly baked challah",
+          "label": "Shabbat Challah",
+          "caption": "Weekly Ritual"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-7970105-w800.jpg",
+          "alt": "Musician playing the clarinet, the lead voice of klezmer",
+          "label": "Klezmer",
+          "caption": "Musical Heritage"
+        }
+      ]
+    },
+    {
+      "id": "indian",
+      "name": "Indian Culture",
+      "tag": "Asia · South Asia",
+      "regions": ["asia"],
+      "subregion": "South Asia",
+      "scope": "nation",
+      "population": 1450,
+      "languageFamilies": ["indoeuropean", "dravidian"],
+      "faiths": ["hinduism", "islam", "christianity", "sikhism", "buddhism", "jainism"],
+      "themes": ["empires", "silk", "colonial", "diaspora", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "India, with a diaspora of over 30 million worldwide"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 1.45 billion"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Hindi, Bengali, Marathi, Telugu, Tamil and 17 other scheduled languages"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/hinduism.html\">Hinduism</a>, <a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/sikhism.html\">Sikhism</a>, <a href=\"%BASE%/buddhism.html\">Buddhism</a>, <a href=\"%BASE%/jainism.html\">Jainism</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Diwali, Holi, Eid, Pongal"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Biryani, masala dosa, thali"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Centered in the South Asian subcontinent, Indian culture represents more than 1.45 billion people and stands as one of the oldest, most complex civilizations on Earth. It is the spiritual birthplace of Hinduism, Buddhism, Jainism, and Sikhism. Daily life is profoundly influenced by the concepts of <em>Dharma</em> (duty) and the enduring structure of the joint family system. The calendar is a relentless cycle of vibrant festivals, including the luminous celebrations of Diwali and the exuberant color-throwing of Holi. Traditional attire prominently features the elegant draped Sari for women and the tailored Kurta for men.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Indian cuisine is a masterclass in the medicinal and culinary use of spices—such as turmeric, cumin, cardamom, and coriander. Signature dishes vary dramatically by region, from the slow-cooked Biryanis of Lucknow and Hyderabad and the tandoori breads of Punjab to the fermented, crispy Masala Dosas of the South. Dining rituals often involve eating with the hands to fully engage the senses, traditionally served on a <em>Thali</em> (a large platter holding multiple small bowls), showcasing a long and sophisticated vegetarian tradition.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The cultural timeline stretches back millennia to the advanced urban planning of the Indus Valley Civilization. It has been shaped by a succession of golden eras and powerful empires, including the Maurya dynasty and the architectural opulence of the Mughal Empire. In 1947, a largely non-violent struggle won independence, though it came with the painful Partition of India and Pakistan. Today, the Indian diaspora is a massive global force, heavily influencing global technology and medicine.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>India is a linguistic powerhouse, home to hundreds of languages, with Hindi, Bengali, Marathi, Telugu, and Tamil being among the most spoken. The classical arts are highly codified, featuring expressive dance forms like Bharatanatyam. Architectural heritage is breathtaking, ranging from ancient stepwells to the stunning Indo-Islamic symmetry of the Taj Mahal. The culture has produced global icons, most notably Mahatma Gandhi and Rabindranath Tagore.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-2477363-w800.jpg",
+          "alt": "Textile shop full of colourful sari fabrics",
+          "label": "Silk Saris",
+          "caption": "Textile Weaving"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-34400038-w800.jpg",
+          "alt": "Rangoli design with a glowing diya",
+          "label": "Rangoli & Gulal",
+          "caption": "Festivals of Light & Color"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-32797056-w800.jpg",
+          "alt": "Indian vegetarian thali",
+          "label": "Ayurvedic Thali",
+          "caption": "Spice Balancing"
+        }
+      ]
+    },
+    {
+      "id": "han_chinese",
+      "name": "Han Chinese Culture",
+      "tag": "Asia · East Asia",
+      "regions": ["asia"],
+      "subregion": "East Asia",
+      "scope": "people",
+      "population": 1300,
+      "languageFamilies": ["sinotibetan"],
+      "faiths": ["chinese", "buddhism", "secular"],
+      "themes": ["empires", "silk", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Mainland China, Taiwan, Hong Kong, Singapore and a worldwide diaspora"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 1.3 billion"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Mandarin, Wu, Yue (Cantonese), Min, Hakka"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "Confucian &amp; Taoist traditions, <a href=\"%BASE%/buddhism.html\">Buddhism</a>, <a href=\"%BASE%/secular.html\">Secular / non-religious</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Lunar New Year, Mid-Autumn Festival, Qingming"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Dumplings, dim sum, Peking duck"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Rooted primarily in Greater China with a massive global diaspora, the Han Chinese constitute the world's largest ethnic group, numbering roughly 1.3 billion people. Foundational spiritual practices deeply interweave Confucianism, Taoism, Buddhism, and Chinese folk religion, though many Han Chinese today describe themselves as non-religious. Daily life is heavily influenced by filial piety, ensuring profound respect for elders and strong familial bonds. These values culminate during vibrant annual festivals, most notably the Lunar New Year and the Mid-Autumn Festival, where families gather to honor ancestors.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Chinese culinary heritage relies heavily on staple ingredients like soy sauce, rice, wheat noodles, ginger, garlic, and scallions to create deeply complex flavor profiles. Signature dishes vary wildly by geography—from the delicate, steamed <em>Dim Sum</em> of the south to the rich, slow-roasted <em>Peking Duck</em> of the north. Dining rituals prioritize communal unity and harmony; meals are typically served on a lazy Susan in the center of a round table, allowing all guests to share equally from central plates.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Originating in the fertile basin of the Yellow River, the Han civilization is one of the world's most enduring continuous cultural entities. The culture underwent massive shifts through dynastic eras—most notably the Han, Tang, and Ming periods. The culture's global interaction was profoundly shaped by the ancient Silk Road and remarkable technological innovations, introducing paper, printing, gunpowder, and the magnetic compass (the \"Four Great Inventions\") to the world.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>While bound by a single written script, the culture is incredibly linguistically diverse, encompassing major spoken subgroups like Mandarin, Wu, and Yue (Cantonese). The arts are defined by the elegant mastery of brush calligraphy and jade carving. Architectural philosophies emphasize harmony with nature, utilizing <em>Siheyuan</em> courtyard layouts. The philosophical bedrock of the culture was laid by immense historical figures, notably Confucius and Sun Tzu.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-9016466-w800.jpg",
+          "alt": "Hand using an ink brush for calligraphy",
+          "label": "Ink Calligraphy",
+          "caption": "Classical Fine Art"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-30364262-w800.jpg",
+          "alt": "Two women in Hanfu strolling outdoors",
+          "label": "Hanfu Robes",
+          "caption": "Historical Attire"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-9863598-w800.jpg",
+          "alt": "Mooncakes on ceramic plates with tea",
+          "label": "Mooncakes",
+          "caption": "Mid-Autumn Gathering"
+        }
+      ]
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese Culture",
+      "tag": "Asia · East Asia",
+      "regions": ["asia"],
+      "subregion": "East Asia",
+      "scope": "nation",
+      "population": 124,
+      "languageFamilies": ["japonic"],
+      "faiths": ["shinto", "buddhism"],
+      "themes": [],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Japan, with diaspora communities in Brazil and the US"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 124 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Japanese"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "Shinto, <a href=\"%BASE%/buddhism.html\">Buddhism</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Shōgatsu (New Year), Hanami, Obon"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Sushi, ramen, kaiseki"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Japanese culture informs the lives of about 124 million people and is renowned for its seamless integration of ancient tradition with hyper-modernity. The spiritual landscape is a unique syncretism of indigenous Shintoism—which finds divine spirits in nature—and imported Buddhism. Social mechanics are governed by <em>Wa</em> (group harmony) and <em>Omotenashi</em>, a philosophy of wholehearted hospitality. The changing of the seasons dictates the cultural calendar, celebrated during local shrine festivals and the national phenomenon of Hanami (cherry blossom viewing).</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Japanese culinary tradition, or <em>Washoku</em>, prioritizes the pure, unmasked flavor of fresh ingredients, relying on staples of short-grain rice, supreme-quality seafood, and miso. Signature dishes range from the globally beloved precision of Sushi to the elite, multi-course seasonal poetry of Kaiseki dining. Dining rituals are highly respectful; meals begin with the phrase \"Itadakimasu\" (I humbly receive) to honor the life given and the labor of the chef.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Japanese history is characterized by a long period of deliberate isolation (the 1630s to the 1850s) followed by eras of rapid modernization. From the refined courtly life of the Heian period to the centuries of military rule by the Shogunate, the culture absorbed ideas from China and Korea, including writing and Buddhism, and reshaped them into something distinctly its own. Following the devastation of World War II, Japan experienced an economic miracle that transformed it into a global technological powerhouse, shaping global youth culture through anime and design.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The Japanese language utilizes three distinct writing systems: Kanji, Hiragana, and Katakana. Traditional arts are focused on mindfulness and mastery, seen in Origami and the highly choreographed Tea Ceremony. Architecture emphasizes a seamless transition between indoors and nature, featuring translucent shoji screens. Cultural titans range from historical unifiers like Tokugawa Ieyasu to modern cinematic geniuses like Akira Kurosawa.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-31158397-w800.jpg",
+          "alt": "Torii gates at Fushimi Inari Taisha, Kyoto",
+          "label": "Shinto Shrines",
+          "caption": "Sacred Architecture"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-8474137-w800.jpg",
+          "alt": "Matcha bowl, bamboo whisk and matcha powder",
+          "label": "Tea Ceremony",
+          "caption": "Mindful Ritual"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-12878171-w800.jpg",
+          "alt": "Salmon and tuna nigiri",
+          "label": "Edomae Sushi",
+          "caption": "Artisanal Washoku"
+        }
+      ]
+    },
+    {
+      "id": "korean",
+      "name": "Korean Culture",
+      "tag": "Asia · East Asia",
+      "regions": ["asia"],
+      "subregion": "East Asia",
+      "scope": "people",
+      "population": 78,
+      "languageFamilies": ["koreanic"],
+      "faiths": ["secular", "christianity", "buddhism"],
+      "themes": ["empires", "colonial", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "South Korea and North Korea, with a diaspora in China, the US, Japan and beyond"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 78 million on the peninsula, plus 7 million abroad"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Korean"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/secular.html\">Secular / non-religious</a>, <a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/buddhism.html\">Buddhism</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Seollal (Lunar New Year), Chuseok"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Kimchi, bibimbap, bulgogi"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Korean culture is shared by about 78 million people across South and North Korea and a diaspora of more than 7 million, with large communities in China, the United States, and Japan. South Korea is one of the world's most religiously diverse societies: roughly half of its people are non-religious, while Christianity and Buddhism are the largest faiths, and older shamanic traditions survive in rituals led by <em>mudang</em>. Confucian values shape daily life, from respect for elders and honorific speech to <em>jesa</em> ancestral rites. The great family holidays are <em>Seollal</em> (Lunar New Year) and <em>Chuseok</em>, the autumn harvest festival.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Korean meals are built around rice, a soup or stew, and a spread of shared side dishes called <em>banchan</em>. Fermentation is central: <em>kimchi</em>, made each autumn in the communal tradition of <em>kimjang</em> (recognized by UNESCO), sits alongside fermented soybean paste (<em>doenjang</em>) and chili paste (<em>gochujang</em>). Signature dishes include <em>bibimbap</em>, <em>bulgogi</em>, and hearty stews like <em>kimchi jjigae</em>. Dining etiquette is respectful: younger diners traditionally wait for the eldest to begin eating.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Korean history is traditionally traced to the ancient kingdom of Gojoseon, followed by the Three Kingdoms of Goguryeo, Baekje, and Silla. The Goryeo dynasty, which gave Korea its English name, and the long-lived Joseon dynasty (1392 to 1897) built a highly literate Confucian state. Japanese colonial rule (1910 to 1945) was followed by the division of the peninsula and the Korean War (1950 to 1953). South Korea then achieved one of the fastest economic transformations in history, while North Korea remains a closed state.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>In 1443, King Sejong the Great created <em>Hangul</em>, an alphabet designed so that ordinary people could learn to read, and it is celebrated today with its own national holiday. Korea also produced the <em>Jikji</em> (1377), the oldest surviving book printed with movable metal type. Traditional arts include celadon pottery, <em>pansori</em> storytelling song, and the graceful <em>hanbok</em>. Today the <em>Hallyu</em>, or \"Korean Wave,\" of K-pop, film, and television, from BTS to the Oscar-winning film <em>Parasite</em>, carries Korean culture worldwide.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-34259246-w800.jpg",
+          "alt": "Women in hanbok by a historic palace in Seoul",
+          "label": "Hanbok",
+          "caption": "Traditional Dress"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-33676343-w800.jpg",
+          "alt": "Seoul street with Hangul signs",
+          "label": "Hangul",
+          "caption": "Writing System"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-8838806-w800.jpg",
+          "alt": "Kimchi in a ceramic bowl",
+          "label": "Kimjang Kimchi",
+          "caption": "Fermentation Heritage"
+        }
+      ]
+    },
+    {
+      "id": "filipino",
+      "name": "Filipino Culture",
+      "tag": "Asia · Southeast Asia",
+      "regions": ["asia"],
+      "subregion": "Southeast Asia",
+      "scope": "nation",
+      "population": 115,
+      "languageFamilies": ["austronesian"],
+      "faiths": ["christianity", "islam", "indigenous"],
+      "themes": ["colonial", "diaspora", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "The Philippine archipelago, with about 10 million Filipinos abroad"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 115 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Filipino (Tagalog), English, Cebuano, Ilocano and 170+ others"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/islam.html\">Islam</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Christmas season, Holy Week, Sinulog, Ati-Atihan"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Adobo, sinigang, lechon"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>The Philippines, an archipelago of more than 7,600 islands, is home to about 115 million people, and around 10 million more Filipinos live and work abroad. It is Asia's largest predominantly Christian nation: about eight in ten Filipinos are Catholic, while Muslims, concentrated in Mindanao, form the largest religious minority, alongside many Indigenous peoples. Life centers on family and community, expressed through <em>bayanihan</em> (communal unity and cooperation) and <em>utang na loob</em> (a debt of gratitude). The Christmas season famously begins in September, and towns honor patron saints with colorful fiestas such as Sinulog and Ati-Atihan.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Filipino cuisine combines Austronesian roots with Chinese, Spanish, and American influences. Rice is eaten at nearly every meal, and many dishes balance sour, salty, and sweet flavors. <em>Adobo</em>, meat braised in vinegar, soy sauce, garlic, and bay leaves, is often called the national dish, alongside the sour tamarind soup <em>sinigang</em> and festive whole roast pig (<em>lechon</em>). Eating by hand (<em>kamayan</em>) from banana leaves is a joyful communal tradition, and <em>merienda</em> afternoon snacks are a daily ritual.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Austronesian peoples settled the islands thousands of years ago, building trading societies linked to China, Southeast Asia, and the Muslim sultanates of Sulu and Maguindanao. Ferdinand Magellan's expedition arrived in 1521, and Spain ruled the islands for over three centuries, naming them after King Philip II. The Philippine Revolution of 1896 was followed by American colonial rule and Japanese occupation in World War II, before independence in 1946. The 1986 People Power Revolution peacefully restored democracy.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>More than 170 languages are spoken, with Filipino (based on Tagalog) and English as the official languages. José Rizal, the national hero, inspired the independence movement through his novels <em>Noli Me Tángere</em> and <em>El Filibusterismo</em>. Cultural landmarks include the UNESCO-listed Rice Terraces of the Philippine Cordilleras, the bamboo-pole dance <em>tinikling</em>, and the brightly decorated <em>jeepney</em>. Filipinos are celebrated for their love of music, and notable figures include boxing champion Manny Pacquiao and Broadway star Lea Salonga.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-33682348-w800.jpg",
+          "alt": "Colourful jeepney on a Philippine street",
+          "label": "Jeepney",
+          "caption": "Street Icon"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-3698534-w800.jpg",
+          "alt": "Aerial view of the Banaue rice terraces",
+          "label": "Rice Terraces",
+          "caption": "Living Landscape"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-20216658-w800.jpg",
+          "alt": "Filipino feast served on banana leaves",
+          "label": "Kamayan Feast",
+          "caption": "Communal Dining"
+        }
+      ]
+    },
+    {
+      "id": "french",
+      "name": "French Culture",
+      "tag": "Europe · Western Europe",
+      "regions": ["europe"],
+      "subregion": "Western Europe",
+      "scope": "nation",
+      "population": 68,
+      "languageFamilies": ["indoeuropean"],
+      "faiths": ["christianity", "secular", "islam"],
+      "themes": ["colonial"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "France, plus a worldwide French-speaking sphere"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 68 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "French (plus regional languages such as Breton and Occitan)"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/secular.html\">Secular / non-religious</a>, <a href=\"%BASE%/islam.html\">Islam</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Bastille Day (14 July)"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Coq au vin, baguette, regional cheeses"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>With a national population of about 68 million, French culture extends far beyond its European borders to influence a vast global Francophone sphere. Modern France is fiercely protective of <em>laïcité</em> (the strict separation of religion from the state and public institutions). Daily life is characterized by a deep appreciation for intellectual debate and an unwavering commitment to work-life balance. The national calendar peaks on Bastille Day, a grand celebration of the republic's founding values. France is the historical home of haute couture, viewing fashion as an essential expression of elegance and artistry.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>French gastronomy is enshrined by UNESCO, operating on absolute respect for <em>terroir</em>. Built upon foundational pillars of butter, artisanal cheeses, world-class wines, and daily-baked baguettes, signature dishes like Coq au Vin and Boeuf Bourguignon showcase refined culinary technique. Dining rituals are sacred; meals are leisurely, multi-course events strictly meant for sitting at a table with friends and family, actively resisting the culture of rushed, on-the-go consumption.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>From its ancient Celtic Gaulish roots, France has been at the geographic and political center of Europe. It defined absolute monarchy before the explosive French Revolution of 1789 completely upended global political thought. Through subsequent empires, devastating World Wars, and a controversial global colonial history, France has consistently exported its philosophies of human rights and republicanism. Today, it remains a pillar of the European Union.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>The French language is famously protected by the Académie Française and is spoken globally as a language of diplomacy. French artistic contributions are monumental, having pioneered the Impressionist movement and early cinema. The architectural landscape is breathtaking, juxtaposing Gothic cathedrals like Notre-Dame with the elegant Haussmann apartment blocks of Paris. The culture has produced global titans like Victor Hugo and groundbreaking scientists like the Polish-born Marie Curie.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-2877311-w800.jpg",
+          "alt": "French cheeses at a market in Aix-en-Provence",
+          "label": "Terroir & Cheese",
+          "caption": "Gastronomic Art"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-20494143-w800.jpg",
+          "alt": "Paris street with Haussmann buildings",
+          "label": "Haussmann Façades",
+          "caption": "Urban Heritage"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-9849657-w800.jpg",
+          "alt": "Fashion atelier with mannequins and fabrics",
+          "label": "Haute Couture",
+          "caption": "Sartorial Design"
+        }
+      ]
+    },
+    {
+      "id": "italian",
+      "name": "Italian Culture",
+      "tag": "Europe · Southern Europe",
+      "regions": ["europe"],
+      "subregion": "Southern Europe",
+      "scope": "nation",
+      "population": 59,
+      "languageFamilies": ["indoeuropean"],
+      "faiths": ["christianity"],
+      "themes": ["empires", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Italy, with a large diaspora in the Americas and Australia"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "About 59 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Italian (plus regional languages such as Sicilian and Sardinian)"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Carnevale, Ferragosto, patron saints' days"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Pasta, pizza, risotto"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Emanating from the Mediterranean peninsula, Italian culture informs the daily lives of about 59 million nationals and an estimated 60 to 80 million people of Italian descent worldwide. The spiritual landscape is deeply interwoven with Roman Catholicism, surrounding Vatican City, the independent seat of the Catholic Church. Daily life operates on a rhythm that fiercely protects work-life balance, exemplified by the <em>passeggiata</em>, a leisurely evening community stroll. Family networks anchor frequent gatherings and local festivals celebrating regional patron saints. Traditional regional dress has given way to an international reputation for sartorial elegance and effortless grace (<em>sprezzatura</em>).</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Italian gastronomy is founded on a philosophy of profound simplicity, relying on the exceptional quality of local, seasonal ingredients. The staples—olive oil, wheat, tomatoes, garlic, and wine—form the backbone of hyper-regionalized dishes, from the rich risottos of the North to the bright, tomato-based pizzas and dried pastas of the South. Dining rituals are highly structured, multi-course affairs (antipasto, primo, secondo, dolce) designed to pace conversation and connection.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The Italian peninsula has served as a crucible for Western civilization, acting as the epicenter of the Roman Empire, which standardized law and engineering. Following the Middle Ages, the region sparked the Renaissance in city-states like Florence and Venice, fundamentally shifting global perspectives on humanism and science. Millions of Italians migrated globally during the late 19th and early 20th centuries, taking their culture with them. Today, the modern diaspora transforms global culinary scenes and maintains strong transnational identities.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Unified by the melodious Italian language, the culture boasts an extraordinary artistic legacy. The peninsula holds more UNESCO World Heritage sites than any other nation, featuring architectural marvels spanning Roman aqueducts and Renaissance domes. Musically, Italy is the birthplace of opera and of the modern musical staff, developed by the monk Guido of Arezzo. The culture's prominent figures constitute a pillar of global history, from visionary polymaths like Leonardo da Vinci and Galileo Galilei to literary giants like Dante Alighieri.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-27647972-w800.jpg",
+          "alt": "Neapolitan pizza with basil",
+          "label": "Wood-Fired Pizza",
+          "caption": "Artisanal Simplicity"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-13092365-w800.jpg",
+          "alt": "Colosseum at sunset",
+          "label": "Roman Colosseum",
+          "caption": "Classical Antiquity"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-36343605-w800.jpg",
+          "alt": "Busy Piazza del Duomo in Cefalù, Sicily",
+          "label": "La Passeggiata",
+          "caption": "Social Tradition"
+        }
+      ]
+    },
+    {
+      "id": "greek",
+      "name": "Greek Culture",
+      "tag": "Europe · Southern Europe",
+      "regions": ["europe"],
+      "subregion": "Southern Europe",
+      "scope": "people",
+      "population": 10,
+      "languageFamilies": ["indoeuropean"],
+      "faiths": ["christianity"],
+      "themes": ["empires", "diaspora", "communal"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Greece and Cyprus, with a diaspora in the US, Australia and Germany"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "Greece: about 10.4 million, plus several million abroad"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Greek"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Pascha (Orthodox Easter), Independence Day (25 March), name days"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Moussaka, souvlaki, spanakopita"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Greek culture lives in Greece (about 10.4 million people), Cyprus, and a diaspora of several million in the United States, Australia, Germany, and beyond; Melbourne has one of the largest Greek-speaking communities outside Greece. Most Greeks identify with the Greek Orthodox Church, and Easter (<em>Pascha</em>) is the high point of the year, with candlelit midnight services and red-dyed eggs. Name days, the feast of the saint one is named after, are often celebrated more than birthdays. <em>Philoxenia</em>, literally \"love of strangers,\" makes hospitality a sacred duty.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Greek cuisine is a cornerstone of the Mediterranean diet, recognized by UNESCO, built on olive oil, vegetables, legumes, bread, cheese, fish, and wine. Signature dishes include <em>moussaka</em>, <em>souvlaki</em>, <em>spanakopita</em>, and fresh <em>horiatiki</em> (village salad) with feta. Meals often begin with shared <em>mezedes</em>, and Orthodox fasting periods have produced a rich tradition of olive-oil-braised vegetable dishes known as <em>ladera</em>. Dining is long and social, often continuing late into the evening at a <em>taverna</em>.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>Greek history stretches from the Bronze Age Minoan and Mycenaean civilizations to the city-states of the Classical era, when Athens developed early democracy, drama, and philosophy. Alexander the Great spread Greek language and culture from Egypt to India, and Greek became the language of the Eastern Roman (Byzantine) Empire. After nearly four centuries of Ottoman rule, the Greek War of Independence began in 1821, leading to the modern Greek state. Today Greece is a member of the European Union.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Greek has written records going back more than 3,000 years, making it one of the oldest recorded living languages, and its alphabet is the ancestor of the Latin and Cyrillic scripts. Ancient Greece gave the world the Olympic Games, theater, and foundations of philosophy, mathematics, and medicine. The Parthenon and the Byzantine monasteries of Mount Athos remain landmarks of human heritage. Notable figures range from Homer, Socrates, Plato, and Aristotle to the Nobel Prize-winning poets George Seferis and Odysseas Elytis.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-14375296-w800.jpg",
+          "alt": "The Parthenon on the Acropolis, Athens",
+          "label": "The Parthenon",
+          "caption": "Classical Heritage"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-8820571-w800.jpg",
+          "alt": "Red-dyed Easter eggs",
+          "label": "Pascha Eggs",
+          "caption": "Easter Tradition"
+        },
+        {
+          "src": "%BASE%/images/photos/pexels-724669-w800.jpg",
+          "alt": "Greek salad with feta and olives",
+          "label": "Olive Oil & Feta",
+          "caption": "Mediterranean Diet"
+        }
+      ]
+    },
+    {
+      "id": "polynesian",
+      "name": "Polynesian Cultures",
+      "tag": "Oceania · Polynesia",
+      "regions": ["oceania"],
+      "subregion": "Polynesia (Pacific)",
+      "scope": "sphere",
+      "population": 2,
+      "languageFamilies": ["austronesian"],
+      "faiths": ["christianity", "indigenous"],
+      "themes": ["colonial", "diaspora", "communal", "hands"],
+      "facts": [
+        {
+          "key": "location",
+          "label": "Location",
+          "html": "Hawai'i, Aotearoa New Zealand, Samoa, Tonga, Tahiti, Rapa Nui and other Pacific islands"
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "html": "Roughly 2 million"
+        },
+        {
+          "key": "languages",
+          "label": "Languages",
+          "html": "Māori, Samoan, Tongan, Tahitian, Hawaiian"
+        },
+        {
+          "key": "faiths",
+          "label": "Main faiths",
+          "html": "<a href=\"%BASE%/christianity.html\">Christianity</a>, <a href=\"%BASE%/indigenous.html\">Indigenous traditions</a>"
+        },
+        {
+          "key": "festival",
+          "label": "Key festivals",
+          "html": "Matariki (Māori New Year), Merrie Monarch hula festival, Teuila Festival"
+        },
+        {
+          "key": "dish",
+          "label": "Signature food",
+          "html": "Earth-oven feasts (umu, hāngī), poi, raw fish in coconut milk"
+        }
+      ],
+      "sections": [
+        {
+          "topic": "beliefs",
+          "title": "Demographics & Beliefs",
+          "html": "<p>Polynesia, meaning \"many islands,\" is a vast triangle of the Pacific Ocean framed by Hawai'i, Aotearoa New Zealand, and Rapa Nui (Easter Island), with Samoa, Tonga, Tahiti, and the Cook Islands within it. Its peoples, roughly two million including large communities in New Zealand, Australia, and the United States, share related languages and traditions. Most Polynesians today are Christian, following 19th-century missions, yet ancestral concepts remain powerful: <em>mana</em> (spiritual power and prestige), <em>tapu</em> (the sacred or restricted), and genealogy (<em>whakapapa</em> in Māori) linking people to ancestors, land, and sea. Extended family and respect for chiefs and elders anchor community life.</p>"
+        },
+        {
+          "topic": "food",
+          "title": "Culinary Traditions",
+          "html": "<p>Traditional Polynesian food comes from land and sea: taro, breadfruit, yams, sweet potato (<em>kūmara</em>), coconut, fish, and pork. Feasts are cooked in earth ovens, called <em>umu</em> in Samoa and Tonga, <em>hāngī</em> by Māori, and <em>imu</em> in Hawai'i, where food steams slowly over hot stones. Signature dishes include Hawaiian <em>poi</em> (pounded taro) and <em>poke</em>, Samoan <em>palusami</em> (taro leaves baked in coconut cream), and raw fish marinated in citrus and coconut milk, known as <em>'ota 'ika</em> in Tonga and <em>poisson cru</em> in Tahiti. Food is shared generously at communal feasts that mark every important occasion.</p>"
+        },
+        {
+          "topic": "history",
+          "title": "History & Evolution",
+          "html": "<p>The ancestors of Polynesians were Austronesian voyagers who reached Tonga and Samoa about 3,000 years ago, then made some of history's greatest ocean journeys, settling Hawai'i, Rapa Nui, and finally Aotearoa New Zealand around 1250 to 1300 CE. They navigated thousands of kilometers by reading stars, swells, winds, and birds from double-hulled voyaging canoes. European contact from the 18th century brought disease, missionaries, and colonization, including the overthrow of the Hawaiian Kingdom in 1893. Since the 1970s, a cultural renaissance, symbolized by the voyaging canoe <em>Hōkūle'a</em>, has revived traditional navigation, languages, and arts.</p>"
+        },
+        {
+          "topic": "features",
+          "title": "Notable Features & Figures",
+          "html": "<p>Polynesian languages such as Māori, Samoan, Tongan, Tahitian, and Hawaiian belong to the Austronesian family and share many words. Art forms include tattooing (the English word \"tattoo\" comes from Polynesian <em>tatau</em>), wood and stone carving, the monumental <em>moai</em> of Rapa Nui, and barkcloth (<em>tapa</em>). Dance tells stories, from the Hawaiian <em>hula</em> to the Māori <em>haka</em>, performed worldwide by New Zealand's All Blacks. Notable figures include Queen Lili'uokalani, the last monarch of Hawai'i, and master navigator Nainoa Thompson, a leader of the wayfinding revival.</p>"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "%BASE%/images/photos/pexels-39008241-w800.jpg",
+          "alt": "Outrigger canoe in Hawaiian waters",
+          "label": "Voyaging Canoes",
+          "caption": "Wayfinding"
+        },
+        {
+          "alt": "",
+          "label": "Tatau",
+          "caption": "Body Art"
+        },
+        {
+          "alt": "",
+          "label": "Earth Oven Feast",
+          "caption": "Communal Cooking"
+        }
+      ]
+    }
+  ],
+  "page": {
+    "title": "Global Cultures",
+    "description": "Explore the diverse locations, histories, culinary traditions, and prominent figures of global cultural spheres. Compare cultures side-by-side and share your heritage.",
+    "heading": "Global Cultures",
+    "intro": "Explore the historical foundations, vibrant culinary practices, and enduring traditions that shape our world. Compare cultures side-by-side and share your personal heritage.",
+    "tip": "Tip: Filter by location, faith, language or shared history, then tick \"Compare\" on up to three cultures to see them side-by-side.",
+    "searchLabel": "Search cultures, traditions, foods, or historical figures...",
+    "regions": [
+      {
+        "value": "all",
+        "label": "Show All"
+      },
+      {
+        "value": "africa",
+        "label": "Africa"
+      },
+      {
+        "value": "asia",
+        "label": "Asia"
+      },
+      {
+        "value": "americas",
+        "label": "Americas"
+      },
+      {
+        "value": "europe",
+        "label": "Europe"
+      },
+      {
+        "value": "middle-east",
+        "label": "Middle East"
+      },
+      {
+        "value": "oceania",
+        "label": "Oceania"
+      }
+    ],
+    "themes": [
+      {
+        "value": "empires",
+        "label": "Ancient empires"
+      },
+      {
+        "value": "silk",
+        "label": "Silk Road trade"
+      },
+      {
+        "value": "colonial",
+        "label": "Colonial history"
+      },
+      {
+        "value": "diaspora",
+        "label": "Global diaspora"
+      },
+      {
+        "value": "communal",
+        "label": "Communal dining"
+      },
+      {
+        "value": "hands",
+        "label": "Eating by hand"
+      }
+    ],
+    "languageFamilies": [
+      {
+        "value": "",
+        "label": "Any language family"
+      },
+      {
+        "value": "afroasiatic",
+        "label": "Afro-Asiatic (e.g. Arabic, Amharic)"
+      },
+      {
+        "value": "nigercongo",
+        "label": "Niger-Congo (e.g. Yoruba, Swahili)"
+      },
+      {
+        "value": "nilosaharan",
+        "label": "Nilo-Saharan (e.g. Luo, Kanuri)"
+      },
+      {
+        "value": "indoeuropean",
+        "label": "Indo-European (e.g. Spanish, Hindi, Persian)"
+      },
+      {
+        "value": "dravidian",
+        "label": "Dravidian (e.g. Tamil, Telugu)"
+      },
+      {
+        "value": "sinotibetan",
+        "label": "Sino-Tibetan (e.g. Mandarin, Cantonese)"
+      },
+      {
+        "value": "japonic",
+        "label": "Japonic (Japanese)"
+      },
+      {
+        "value": "koreanic",
+        "label": "Koreanic (Korean)"
+      },
+      {
+        "value": "turkic",
+        "label": "Turkic (e.g. Turkish, Uzbek)"
+      },
+      {
+        "value": "austronesian",
+        "label": "Austronesian (e.g. Tagalog, Māori)"
+      },
+      {
+        "value": "indigenousamericas",
+        "label": "Indigenous American (e.g. Nahuatl, Quechua)"
+      }
+    ],
+    "scopes": [
+      {
+        "value": "",
+        "label": "All types"
+      },
+      {
+        "value": "sphere",
+        "label": "Regional sphere (many countries)"
+      },
+      {
+        "value": "nation",
+        "label": "Nation"
+      },
+      {
+        "value": "people",
+        "label": "People / ethnic group"
+      }
+    ],
+    "populations": [
+      {
+        "value": "",
+        "label": "Any size"
+      },
+      {
+        "value": "0-100",
+        "label": "Under 100 million"
+      },
+      {
+        "value": "100-500",
+        "label": "100 to 500 million"
+      },
+      {
+        "value": "500-1000",
+        "label": "500 million to 1 billion"
+      },
+      {
+        "value": "1000-99999",
+        "label": "Over 1 billion"
+      }
+    ],
+    "sorts": [
+      {
+        "value": "default",
+        "label": "Featured order"
+      },
+      {
+        "value": "az",
+        "label": "Name (A to Z)"
+      },
+      {
+        "value": "pop-desc",
+        "label": "Population (largest first)"
+      },
+      {
+        "value": "pop-asc",
+        "label": "Population (smallest first)"
+      },
+      {
+        "value": "region",
+        "label": "Region"
+      }
+    ],
+    "empty": {
+      "title": "No cultures found",
+      "text": "We couldn't find a culture matching your search and filters. Try clearing a filter, or be the first to share a story about it using the form on the right!"
+    },
+    "spotlight": {
+      "title": "Community Spotlight",
+      "note": "These are sample stories. Share your own below and it could be featured here.",
+      "quotes": [
+        {
+          "quote": "\"Celebrating Nowruz across three generations in our new apartment keeps our Persian roots alive with every sprout of Sabzeh on our Haft-Sin table.\"",
+          "author": "— Sample story"
+        },
+        {
+          "quote": "\"Making homemade tamales every December isn't just about eating; it's five hours of hearing my abuela's stories from Michoacán that aren't written in any history book.\"",
+          "author": "— Sample story"
+        },
+        {
+          "quote": "\"When we play the talking drum at naming ceremonies here in Boston, it connects my children directly back to our ancestors in Osun State.\"",
+          "author": "— Sample story"
+        },
+        {
+          "quote": "\"Sunday dinners with slow-simmered sugo and handmade pasta are the uninterrupted hours where our Italian family pauses the rush of everyday life.\"",
+          "author": "— Sample story"
+        }
+      ]
+    },
+    "story": {
+      "title": "Share Your Story",
+      "intro": "Select your culture below and share your lived experience, family traditions, or recipes to help us build a richer historical archive.",
+      "cultures": [
+        "African Cultures",
+        "Yoruba Culture",
+        "Latin American Cultures",
+        "Mexican Culture",
+        "American (U.S.) Culture",
+        "Arab Culture",
+        "Persian Culture",
+        "Indian Culture",
+        "Han Chinese Culture",
+        "Japanese Culture",
+        "French Culture",
+        "Italian Culture",
+        "Ethiopian Culture",
+        "Brazilian Culture",
+        "Turkish Culture",
+        "Jewish Cultures",
+        "Korean Culture",
+        "Filipino Culture",
+        "Greek Culture",
+        "Polynesian Cultures"
+      ]
+    }
+  }
+}

@@ -2,14 +2,18 @@
 import "@/styles/global.css";
 import Header from "@/components/layout/Header.astro";
 import Footer from "@/components/layout/Footer.astro";
+import BehindButton from "@/components/layout/BehindButton.astro";
 import { site } from "@/data/site";
 import { href } from "@/lib/href";
 
 interface Props {
   title?: string;
   description?: string;
+  /** false keeps the page out of search engines and site search. */
+  listed?: boolean;
 }
-const { title, description = site.description } = Astro.props;
+const { title, description = site.description, listed = true } = Astro.props;
+const prototype = import.meta.env.PUBLIC_PROTOTYPE === "true";
 ---
 
 <!doctype html>
@@ -17,12 +21,13 @@ const { title, description = site.description } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
+    {(prototype || !listed) && <meta name="robots" content="noindex, nofollow" />}
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content={description} />
     <title>
       {title ? `${title} | ` : ""}
-      {site.name} (prototype)
+      {site.name}
+      {prototype && " (prototype)"}
     </title>
     <link rel="icon" href={href("favicon.ico")} />
     <script is:inline>
@@ -39,9 +44,10 @@ const { title, description = site.description } = Astro.props;
       Skip to content
     </a>
     <Header />
-    <main id="main" data-pagefind-body>
+    <main id="main" {...(listed ? { "data-pagefind-body": true } : {})}>
       <slot />
     </main>
-    <Footer />
+    <Footer prototype={prototype} />
+    {prototype && listed && <BehindButton />}
   </body>
 </html>

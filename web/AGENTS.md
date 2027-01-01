@@ -1,14 +1,15 @@
-# Prototype of the new site (Astro)
+# The new site (Astro)
 
-The old site in the repo root is the source of the words; do not edit it from here.
+Self-contained: nothing here reads files outside `web/`.
 
 - Run: `pnpm dev`, `pnpm build`. Before pushing: `pnpm check && pnpm lint && pnpm colors && pnpm build`.
-- Pushing the `remake` branch publishes to https://today20092.github.io/tcf-website/.
+- Pushing the `remake` branch publishes a preview to https://today20092.github.io/tcf-website/. The build defaults to the real site (root path, indexed); the preview sets `SITE_URL`, `BASE_PATH` and `PUBLIC_PROTOTYPE=true` (noindex, footer note, "How we built this" button).
+- The forms are demos and send nothing. Connect them before going live.
 - Structure: pages list sections (`components/sections`), client behaviour lives in `features/`. Internal links go through `lib/href.ts`.
 - Colors come from `src/styles/tokens.css` only. Each faith has one pattern class, `thread-<slug>`, in `styles/patterns.css`: plain geometry, no sacred motifs.
 - Components: shadcn on UI SDK (beta, versions pinned). UI SDK docs: `node_modules/@ui-sdk/react/docs/llms.txt`.
 - TanStack Form, Table, Store, Pacer and Hotkeys are in use; Devtools is installed, unused.
-- Plan: `docs/specs/ui-prototype.md`.
-- Words have one owner: the old `*.html` files in the repo root. `lib/{legacy,religions,cultures,comparisons,events}.ts` are the only code that knows their markup; pages use those modules. When the old site goes away, replace the modules' insides, not the pages.
+- Plan: `docs/specs/ui-prototype.md`; later work: `docs/specs/later.md`.
+- Words live in `src/content/*.json` (HTML fields hold trusted markup; links start with `%BASE%/`). The modules in `lib/` are how pages read them. Photos are in `public/images`.
 - Shared pieces before new ones: `components/ui` (Section, Prose, CardGrid, LinkCard, shadcn), `components/layout/PageHero`, `features/filter`, `features/forms/DemoForm`, `features/search`.
 - Site search (Pagefind) exists only after `pnpm build`, not in `pnpm dev`.

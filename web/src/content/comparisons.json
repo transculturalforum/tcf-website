@@ -1,0 +1,138 @@
+{
+  "subjects": [
+    {
+      "value": "overview",
+      "label": "Overview"
+    },
+    {
+      "value": "glance",
+      "label": "At a Glance"
+    },
+    {
+      "value": "principles",
+      "label": "Core Principles"
+    },
+    {
+      "value": "guidance",
+      "label": "Guidance on Daily Life"
+    },
+    {
+      "value": "history",
+      "label": "History of the Religion"
+    },
+    {
+      "value": "continuity",
+      "label": "Continuity of Principles"
+    },
+    {
+      "value": "misconceptions",
+      "label": "Misconceptions"
+    },
+    {
+      "value": "challenges",
+      "label": "Current Challenges"
+    },
+    {
+      "value": "practices",
+      "label": "Practical Daily Practices"
+    },
+    {
+      "value": "impact",
+      "label": "Positive Impact on Society"
+    }
+  ],
+  "cultureTopics": [
+    {
+      "value": "beliefs",
+      "label": "Demographics & Beliefs"
+    },
+    {
+      "value": "food",
+      "label": "Culinary Traditions"
+    },
+    {
+      "value": "history",
+      "label": "History & Evolution"
+    },
+    {
+      "value": "features",
+      "label": "Notable Features & Figures"
+    },
+    {
+      "value": "all",
+      "label": "All Topics"
+    }
+  ],
+  "religions": [
+    {
+      "key": "christianity",
+      "title": "Christianity",
+      "page": "christianity.html"
+    },
+    {
+      "key": "islam",
+      "title": "Islam",
+      "page": "islam.html"
+    },
+    {
+      "key": "judaism",
+      "title": "Judaism",
+      "page": "judaism.html"
+    },
+    {
+      "key": "buddhism",
+      "title": "Buddhism",
+      "page": "buddhism.html"
+    },
+    {
+      "key": "hinduism",
+      "title": "Hinduism",
+      "page": "hinduism.html"
+    },
+    {
+      "key": "sikhism",
+      "title": "Sikhism",
+      "page": "sikhism.html"
+    },
+    {
+      "key": "bahai",
+      "title": "Bahá'í Faith",
+      "page": "bahai.html"
+    },
+    {
+      "key": "jainism",
+      "title": "Jainism",
+      "page": "jainism.html"
+    },
+    {
+      "key": "indigenous",
+      "title": "Indigenous Traditions",
+      "page": "indigenous.html"
+    },
+    {
+      "key": "zoroastrianism",
+      "title": "Zoroastrianism",
+      "page": "zoroastrianism.html"
+    },
+    {
+      "key": "secular",
+      "title": "Secular Worldviews",
+      "page": "secular.html"
+    }
+  ],
+  "page": {
+    "title": "Comparisons",
+    "description": "Compare world religions side by side by subject, and compare cultures by topic.",
+    "heading": "Comparisons",
+    "intro": "Discover the historical intersections, theological contrasts, and shared values between global religions and cultures.",
+    "religionHeading": "Religion Comparison Engine",
+    "cultureHeading": "Culture Comparison Engine",
+    "articlesHeading": "Articles & Research",
+    "religionIntro": "Choose two religions and the subject you want to compare. You will see everything each religion's page says on that subject, side by side.",
+    "cultureIntro": "Choose two cultures and a topic to see them side by side.",
+    "stayTuned": {
+      "title": "Stay Tuned!",
+      "text": "We are actively compiling our next round of comparative articles, essays, and cross-cultural research papers. Please check back soon for deeper insights into global traditions."
+    }
+  }
+}

@@ -4,9 +4,9 @@ import PageHero from "@/components/layout/PageHero.astro";
 import Prose from "@/components/ui/Prose.astro";
 import Section from "@/components/ui/Section.astro";
 import { DemoForm, type FormField } from "@/features/forms/DemoForm";
-import { cleanHtml, readPage } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title, description } = readPage("volunteer.html");
+const p = pages.volunteer;
 
 const fields: FormField[] = [
   { name: "first_name", label: "First Name", required: true, placeholder: "John" },
@@ -24,9 +24,7 @@ const fields: FormField[] = [
     label: "Area of Interest",
     type: "select",
     required: true,
-    options: $("#volunteer-interest option")
-      .toArray()
-      .map((o) => $(o).text()),
+    options: p.interests,
   },
   {
     name: "message",
@@ -38,11 +36,11 @@ const fields: FormField[] = [
 ];
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="jainism" />
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="jainism" />
   <Section>
     <div class="grid gap-8 md:grid-cols-2">
-      <Prose html={cleanHtml($(".volunteer-info").html()!)} />
+      <Prose html={p.info} />
       <DemoForm client:load fields={fields} submitLabel="Submit Application" />
     </div>
   </Section>

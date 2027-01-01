@@ -2,11 +2,10 @@
 import Section from "@/components/ui/Section.astro";
 import { site, social } from "@/data/site";
 import { DemoForm, type FormField } from "@/features/forms/DemoForm";
-import { readPage } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 import SectionHeading from "./SectionHeading.astro";
 
-const { $ } = readPage("index.html");
-const info = $(".contact-info");
+const p = pages.contact;
 
 const fields: FormField[] = [
   { name: "first_name", label: "First Name", required: true, placeholder: "John" },
@@ -32,14 +31,14 @@ const fields: FormField[] = [
 <Section id="contact">
   <div class="grid gap-8 md:grid-cols-2">
     <div>
-      <SectionHeading eyebrow={info.find(".subtitle").text()} title={info.find("h2").text()} />
-      <p>{info.children("p").first().text()}</p>
+      <SectionHeading eyebrow={p.eyebrow} title={p.title} />
+      <p>{p.text}</p>
       <p class="my-4">
         <a class="font-bold break-all text-link underline" href={`mailto:${site.email}`}>
           {site.email}
         </a>
       </p>
-      <p>{info.find(".social-links p").text()}</p>
+      <p>{p.follow}</p>
       <ul class="flex flex-wrap gap-x-4">
         {social.map((s) => (
           <li>

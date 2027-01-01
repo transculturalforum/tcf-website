@@ -3,20 +3,17 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHero from "@/components/layout/PageHero.astro";
 import { buttonVariants } from "@/components/ui/button";
 import Section from "@/components/ui/Section.astro";
-import { readPage, toNewUrl } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 
-const { $, title } = readPage("404.html");
-const links = $(".not-found a")
-  .toArray()
-  .map((a) => ({ label: $(a).text(), url: toNewUrl($(a).attr("href")!) }));
+const p = pages.notFound;
 ---
 
-<BaseLayout title={title}>
-  <PageHero title={$("header h1").text()} intro={$("header p").text()} />
+<BaseLayout title={p.title}>
+  <PageHero title={p.heading} intro={p.intro} />
   <Section>
-    <p class="mb-4">{$(".not-found > p").text()}</p>
+    <p class="mb-4">{p.text}</p>
     <div class="flex flex-wrap gap-3">
-      {links.map((l, i) => (
+      {p.links.map((l, i) => (
         <a
           href={l.url}
           class={buttonVariants({

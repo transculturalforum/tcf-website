@@ -1,9 +1,9 @@
 ---
-/** The photo cards of one section of the old home page ("explore" or "programs"). */
+/** The photo cards of one home page section ("explore" or "programs"). */
 import CardGrid from "@/components/ui/CardGrid.astro";
 import LinkCard from "@/components/ui/LinkCard.astro";
 import Section from "@/components/ui/Section.astro";
-import { readPage, toNewUrl } from "@/lib/legacy";
+import { pages } from "@/lib/content";
 import SectionHeading from "./SectionHeading.astro";
 
 interface Props {
@@ -11,27 +11,13 @@ interface Props {
   tone?: "plain" | "sand";
 }
 const { id, tone } = Astro.props;
-const { $ } = readPage("index.html");
-const section = $(`#${id}`);
-const cards = section
-  .find(".card")
-  .toArray()
-  .map((el) => {
-    const card = $(el);
-    return {
-      title: card.find("h3").text(),
-      href: toNewUrl(card.find("h3 a").attr("href")!),
-      text: card.find("p").text(),
-      image: toNewUrl(card.find("img").attr("src")!),
-      imageAlt: card.find("img").attr("alt"),
-    };
-  });
+const p = pages[id];
 ---
 
 <Section id={id} tone={tone}>
-  <SectionHeading eyebrow={section.find(".subtitle").text()} title={section.find("h2").text()} />
+  <SectionHeading eyebrow={p.eyebrow} title={p.title} />
   <CardGrid>
-    {cards.map((c) => (
+    {p.cards.map((c) => (
       <LinkCard {...c} />
     ))}
   </CardGrid>

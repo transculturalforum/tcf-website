@@ -6,8 +6,8 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "node scripts/copy-images.mjs && astro dev",
-    "build": "node scripts/copy-images.mjs && astro build && pagefind --site dist",
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro sync && tsrs --noEmit --runExternalCode",
     "lint": "oxlint src",
@@ -43,7 +43,6 @@
     "@astrojs/ts-content-mapper": "0.2.1",
     "@tanstack/react-devtools": "0.10.17",
     "@types/node": "26.6.12",
-    "cheerio": "1.2.0",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
     "pagefind": "1.6.0",

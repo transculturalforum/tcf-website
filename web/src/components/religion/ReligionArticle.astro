@@ -24,7 +24,7 @@ const { sections } = Astro.props;
     <Toc sections={sections} />
   </nav>
 
-  {/* the Arabic line on the Islam page and its translation were centred on the old page */}
+  {/* the Arabic line on the Islam page and its translation are centred */}
   <article class="[&_[lang=ar]]:text-center [&_[lang=ar]]:text-2xl [&_[lang=ar]+p]:text-center">
     {sections.map((section) => (
       <section

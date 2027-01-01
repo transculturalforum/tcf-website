@@ -1,0 +1,201 @@
+---
+/** For the organization: what the new site is made of, its colours, and what comes next. */
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import Section from "@/components/ui/Section.astro";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { roadmap, stack } from "@/data/behind";
+import { getDirectory } from "@/lib/religions";
+import pkg from "../../package.json";
+import tokens from "../styles/tokens.css?raw";
+
+const versions: Record<string, string> = { ...pkg.dependencies, ...pkg.devDependencies };
+const version = (name?: string) => (name ? versions[name]?.replace("^", "") : undefined);
+
+// The swatches are read from the token file itself, so this page cannot drift from it.
+const block = (start: string) => tokens.slice(tokens.indexOf(start)).split("}")[0]!;
+const roleMap = (css: string) =>
+  Object.fromEntries(
+    [...css.matchAll(/--([\w-]+): var\(--([\w-]+)\);/g)].map((m) => [m[1]!, m[2]!]),
+  );
+const light = roleMap(block(":root {\n  color-scheme: light"));
+const dark = roleMap(block(".dark {"));
+const primitives = [...tokens.matchAll(/--([\w-]+): oklch\([^)]*\); \/\* (#\w+) \*\//g)].map(
+  (m) => ({
+    name: m[1]!,
+    hex: m[2]!,
+  }),
+);
+const hex = Object.fromEntries(primitives.map((p) => [p.name, p.hex]));
+
+const groups = [
+  { role: "primary", text: "primary-foreground", use: "Main buttons and actions" },
+  { role: "secondary", text: "secondary-foreground", use: "Quiet bands and second choices" },
+  { role: "accent", text: "accent-foreground", use: "Hover and selection" },
+  { role: "background", text: "foreground", use: "The page and its words" },
+  { role: "card", text: "card-foreground", use: "Cards and menus" },
+  { role: "muted", text: "muted-foreground", use: "Supporting text" },
+  { role: "header", text: "header-foreground", use: "Footer and compare bar" },
+  { role: "highlight", text: "highlight-foreground", use: "Gold emphasis" },
+  { role: "background", text: "link", use: "Links" },
+  { role: "destructive", text: "destructive-foreground", use: "Errors" },
+  { role: "success", text: "success-foreground", use: "Success" },
+  { role: "info", text: "info-foreground", use: "Notes" },
+];
+
+const threads = getDirectory().cards;
+const jumps = [
+  ["stack", "What it is built with"],
+  ["components", "Components"],
+  ["colors", "Colour system"],
+  ["roadmap", "Roadmap"],
+];
+---
+
+<BaseLayout
+  title="How we built this"
+  description="The tools, components, colour system and roadmap behind the new site."
+  listed={false}
+>
+  <PageHero
+    title="How we built this"
+    intro="What the new site is made of, how its colours work, and what can come next."
+    thread="jainism"
+  >
+    <nav aria-label="On this page" class="mt-4 flex flex-wrap gap-x-5">
+      {jumps.map(([id, label]) => (
+        <a class="inline-block py-2 font-semibold text-link underline" href={`#${id}`}>
+          {label}
+        </a>
+      ))}
+    </nav>
+  </PageHero>
+
+  <Section id="stack" title="What it is built with">
+    <p class="mb-5 max-w-[70ch]">
+      Pages are built ahead of time into plain HTML, so they load fast and cost little to host.
+      JavaScript runs only where something is interactive. There are no trackers and no outside
+      fonts. The site was built with AI coding agents (Claude Code).
+    </p>
+    <CardGrid>
+      {stack.map((s) => (
+        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <h3 class="text-xl font-extrabold">{s.name}</h3>
+          {version(s.package) && (
+            <p class="text-sm text-muted-foreground">Version {version(s.package)}</p>
+          )}
+          <p class="mt-2">{s.does}</p>
+        </li>
+      ))}
+    </CardGrid>
+  </Section>
+
+  <Section id="components" title="Components" tone="sand">
+    <p class="mb-5 max-w-[70ch]">
+      Each piece is made once and reused on every page: header, footer, page banner, sections,
+      cards, forms, filters and search. The controls are shadcn/ui on UI SDK. These are the real
+      ones.
+    </p>
+    <div class="flex flex-wrap items-center gap-3 rounded-2xl bg-card p-5 ring-1 ring-border">
+      <Button>Primary button</Button>
+      <Button variant="secondary">Secondary</Button>
+      <Button variant="outline">Outline</Button>
+      <Button variant="destructive">Delete</Button>
+      <Badge>Badge</Badge>
+      <Input aria-label="Example text field" placeholder="Text field" className="max-w-56" />
+    </div>
+  </Section>
+
+  <Section id="colors" title="Colour system: Copper and Verdigris">
+    <p class="mb-3 max-w-[70ch]">
+      The colours come from the logo medallion: copper, and the green that copper turns with age
+      (verdigris). They work in three steps.
+    </p>
+    <ol class="mb-6 max-w-[70ch] list-decimal pl-5">
+      <li>
+        <strong>Palette:</strong> {primitives.length} named colours, such as verdigris-600.
+      </li>
+      <li>
+        <strong>Roles:</strong> components ask for a job, such as "primary", never for a colour.
+      </li>
+      <li>
+        <strong>Themes:</strong> light and dark point each role at a different palette colour. Text
+        pairs are checked for readable contrast (WCAG AA) on every publish.
+      </li>
+    </ol>
+
+    <h3 class="mb-3 text-2xl font-extrabold">Roles</h3>
+    <CardGrid>
+      {groups.map((g) => (
+        <li class="overflow-hidden rounded-2xl ring-1 ring-border">
+          <p class="bg-card px-4 py-2 font-semibold">
+            {g.text === "link" ? "link" : g.role}
+            <span class="block text-sm font-normal text-muted-foreground">{g.use}</span>
+          </p>
+          <div class="grid grid-cols-2">
+            {[
+              ["Light", light],
+              ["Dark", dark],
+            ].map(([mode, map]) => {
+              const m = map as Record<string, string>;
+              return (
+                <div
+                  class="p-3 text-sm"
+                  style={`background: var(--${m[g.role]}); color: var(--${m[g.text]})`}
+                >
+                  <p class="font-bold">{mode as string}</p>
+                  <p>{m[g.role]}</p>
+                  <p>text: {m[g.text]}</p>
+                </div>
+              );
+            })}
+          </div>
+        </li>
+      ))}
+    </CardGrid>
+
+    <h3 class="mt-8 mb-3 text-2xl font-extrabold">Palette</h3>
+    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+      {primitives.map((p) => (
+        <li class="overflow-hidden rounded-xl bg-card text-sm ring-1 ring-border">
+          <div class="h-14" style={`background: var(--${p.name})`} />
+          <p class="px-2 pt-1 font-semibold">{p.name}</p>
+          <p class="px-2 pb-2 text-muted-foreground">{hex[p.name]}</p>
+        </li>
+      ))}
+    </ul>
+
+    <h3 class="mt-8 mb-3 text-2xl font-extrabold">A pattern for each faith</h3>
+    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+      {threads.map((t) => (
+        <li class="overflow-hidden rounded-xl bg-card text-sm ring-1 ring-border">
+          <div class={`h-16 thread-${t.slug}`} />
+          <p class="px-2 py-1 font-semibold">{t.name}</p>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <Section id="roadmap" title="Roadmap" tone="sand">
+    <p class="mb-5 max-w-[70ch]">
+      Only the first step exists today. The rest is a plan for the organization to approve. It would
+      all run on Cloudflare, so there is one place to manage.
+    </p>
+    <ol class="flex flex-col gap-4">
+      {roadmap.map((step, i) => (
+        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <Badge variant={i ? "outline" : "default"}>{step.status}</Badge>
+          <h3 class="mt-2 text-xl font-extrabold">{step.title}</h3>
+          <ul class="mt-2 list-disc pl-5">
+            {step.items.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  </Section>
+</BaseLayout>
