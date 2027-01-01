@@ -13,7 +13,7 @@ import {
   Hand,
   Mail,
   ShieldCheck,
-} from "lucide-react";
+} from "@/components/icons";
 import { faiths } from "@/lib/faiths";
 
 export const mainLinks = [

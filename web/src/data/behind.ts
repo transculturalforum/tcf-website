@@ -36,8 +36,8 @@ import {
   Moon,
   Smartphone,
   Lock,
-  type LucideIcon,
-} from "lucide-react";
+  type Icon,
+} from "@/components/icons";
 
 /** The words of the "How we built this" page. `package` shows that package's version. */
 export const stack: { name: string; logo: string; package?: string; does: string }[] = [
@@ -56,10 +56,10 @@ export const stack: { name: string; logo: string; package?: string; does: string
 
 export const roadmap: {
   title: string;
-  icon: LucideIcon;
+  icon: Icon;
   done?: boolean;
   sketch: "site" | "launch" | "login" | "editor" | "dashboard";
-  items: [LucideIcon, string][];
+  items: [Icon, string][];
 }[] = [
   {
     title: "The new design",
@@ -115,7 +115,7 @@ export const roadmap: {
   },
 ];
 
-export const articleFlow: [LucideIcon, string][] = [
+export const articleFlow: [Icon, string][] = [
   [PenLine, "Write"],
   [Send, "Submit"],
   [Eye, "Review"],
@@ -123,7 +123,7 @@ export const articleFlow: [LucideIcon, string][] = [
 ];
 
 /** The words of the "Build it yourself" page. */
-export const skills: { name: string; icon: LucideIcon; does: string; url?: string }[] = [
+export const skills: { name: string; icon: Icon; does: string; url?: string }[] = [
   {
     name: "impeccable",
     icon: Gem,
@@ -176,7 +176,7 @@ export const skills: { name: string; icon: LucideIcon; does: string; url?: strin
 ];
 
 /** What was actually typed (or dictated), with filler words trimmed. */
-export const prompts: { step: string; icon: LucideIcon; said: string; learn: string }[] = [
+export const prompts: { step: string; icon: Icon; said: string; learn: string }[] = [
   {
     step: "Start by asking",
     icon: Search,

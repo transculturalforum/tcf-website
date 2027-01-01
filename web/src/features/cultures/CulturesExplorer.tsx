@@ -9,7 +9,7 @@ import {
   SlidersHorizontal,
   Table2,
   Utensils,
-} from "lucide-react";
+} from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

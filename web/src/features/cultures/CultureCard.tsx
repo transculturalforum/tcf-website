@@ -1,4 +1,4 @@
-import { ChevronDown, Users } from "lucide-react";
+import { ChevronDown, Users } from "@/components/icons";
 import type { Culture } from "@/lib/cultures";
 import { CompareBox } from "./CompareBox";
 import { flagsFor } from "./flags";

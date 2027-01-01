@@ -1,10 +1,10 @@
 ---
 /** A row of steps joined by moving arrows; stacks on a phone. */
-import type { LucideIcon } from "lucide-react";
-import { ChevronRight } from "lucide-react";
+import type { Icon } from "@/components/icons";
+import { ChevronRight } from "@/components/icons";
 
 interface Props {
-  steps: [LucideIcon, string, string?][];
+  steps: [Icon, string, string?][];
 }
 const { steps } = Astro.props;
 ---
