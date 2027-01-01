@@ -3,9 +3,20 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHero from "@/components/layout/PageHero.astro";
 import CardGrid from "@/components/ui/CardGrid.astro";
+import Flow from "@/components/ui/Flow.astro";
 import Section from "@/components/ui/Section.astro";
 import { prompts, skills } from "@/data/behind";
 import { href } from "@/lib/href";
+import {
+  ArrowLeft,
+  Bot,
+  CheckCheck,
+  Download,
+  ExternalLink,
+  Lightbulb,
+  MessageSquare,
+  Play,
+} from "lucide-react";
 ---
 
 <BaseLayout
@@ -13,78 +24,93 @@ import { href } from "@/lib/href";
   description="The skills and prompts used to build the new site, and how to carry on."
   listed={false}
 >
+  <div class="scroll-progress" aria-hidden="true"></div>
   <PageHero
     title="Build it yourself"
-    intro="The site was built by talking to a coding agent, Claude Code, inside an app called T3 Code. Here is how, so you can continue."
+    intro="Built by talking to Claude Code inside T3 Code. You can do the same."
     thread="sikhism"
   >
     <p class="mt-4">
       <a
-        class="inline-block py-2 font-semibold text-link underline"
+        class="inline-flex items-center gap-2 py-2 font-semibold text-link"
         href={href("behind-the-site.html")}
       >
-        Back to how we built this
+        <ArrowLeft className="size-4" />
+        How we built this
       </a>
     </p>
   </PageHero>
 
   <Section title="Carry on from here">
-    <ol class="max-w-[70ch] list-decimal space-y-2 pl-5">
-      <li>
-        Get the code:{" "}
-        <a
-          class="font-semibold text-link underline"
-          href="https://github.com/Today20092/tcf-website/tree/remake/web"
-        >
-          the web folder
-        </a>
-        , on the <code>remake</code> branch.
-      </li>
-      <li>
-        In <code>web/</code>, run <code>pnpm install</code>, then <code>pnpm dev</code>.
-      </li>
-      <li>
-        Open your coding agent in that folder and tell it to read <code>AGENTS.md</code> first. It
-        explains where everything lives.
-      </li>
-      <li>
-        Change words in <code>src/content/</code>. Change colours in{" "}
-        <code>src/styles/tokens.css</code>.
-      </li>
-      <li>Before you publish, ask the agent to run the checks and show you the page.</li>
-    </ol>
+    <Flow
+      steps={[
+        [Download, "Get the code", "branch: remake"],
+        [Play, "Start it", "pnpm install, pnpm dev"],
+        [Bot, "Open your agent", "Read AGENTS.md first"],
+        [CheckCheck, "Check, publish", "Ask to see the page"],
+      ]}
+    />
+    <p class="mt-4">
+      <a
+        class="inline-flex items-center gap-2 py-2 font-semibold text-link underline"
+        href="https://github.com/Today20092/tcf-website/tree/remake/web"
+      >
+        <span class="logo-mask" style={`--logo: url(${href("brands/github.svg")})`}></span>
+        The code on GitHub
+      </a>
+    </p>
+    <p class="text-sm text-muted-foreground">
+      Words: <code>web/src/content/</code>. Colours: <code>web/src/styles/tokens.css</code>.
+    </p>
   </Section>
 
   <Section title="The prompts, in order" tone="sand">
-    <ol class="flex flex-col gap-4">
+    <ol class="flex max-w-3xl flex-col gap-4">
       {prompts.map((p, i) => (
-        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
-          <h3 class="text-xl font-extrabold">
-            {i + 1}. {p.step}
-          </h3>
-          <blockquote class="mt-2 max-w-[70ch] border-l-4 border-primary pl-4">{p.said}</blockquote>
-          <p class="mt-2 text-muted-foreground">{p.learn}</p>
+        <li class="reveal flex gap-3">
+          <span class="grid size-11 flex-none place-items-center rounded-full bg-primary text-primary-foreground">
+            <p.icon className="size-5" />
+          </span>
+          <div class="flex-1 rounded-2xl rounded-tl-none bg-card p-4 ring-1 ring-border">
+            <h3 class="text-lg font-extrabold">
+              {i + 1}. {p.step}
+            </h3>
+            <p class="flex gap-2 text-muted-foreground">
+              <Lightbulb className="mt-1 size-4 flex-none text-link" />
+              {p.learn}
+            </p>
+            <details>
+              <summary class="flex min-h-11 cursor-pointer items-center gap-2 font-semibold text-link">
+                <MessageSquare className="size-4" />
+                Read the prompt
+              </summary>
+              <blockquote class="border-l-4 border-primary pl-4">{p.said}</blockquote>
+            </details>
+          </div>
         </li>
       ))}
     </ol>
   </Section>
 
   <Section title="The skills">
-    <p class="mb-5 max-w-[70ch]">
-      A skill is a set of written instructions the agent loads for one kind of job. You call one by
-      typing / and its name. Those with a link are public. For the others, ask whoever sent you
-      here.
-    </p>
+    <p class="mb-5">Type / and a name to use one. No link? Ask whoever sent you here.</p>
     <CardGrid>
       {skills.map((s) => (
-        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
-          <h3 class="text-lg font-extrabold break-words">/{s.name}</h3>
-          <p class="mt-2">{s.does}</p>
-          {s.url && (
-            <a class="mt-2 inline-block py-1 font-semibold text-link underline" href={s.url}>
-              Get it<span class="sr-only">: {s.name}</span>
-            </a>
-          )}
+        <li class="lift reveal flex gap-3 rounded-2xl bg-card p-4 ring-1 ring-border">
+          <s.icon className="size-8 flex-none text-link" />
+          <div class="min-w-0">
+            <h3 class="font-extrabold break-words">/{s.name}</h3>
+            <p class="text-sm">{s.does}</p>
+            {s.url && (
+              <a
+                class="inline-flex items-center gap-1 py-1 font-semibold text-link underline"
+                href={s.url}
+              >
+                Get it<span class="sr-only">: {s.name}</span>
+                <ExternalLink className="size-3" />
+              </a>
+            )}
+          </div>
         </li>
       ))}
     </CardGrid>

@@ -1,0 +1,29 @@
+---
+/** A row of steps joined by moving arrows; stacks on a phone. */
+import type { LucideIcon } from "lucide-react";
+import { ChevronRight } from "lucide-react";
+
+interface Props {
+  steps: [LucideIcon, string, string?][];
+}
+const { steps } = Astro.props;
+---
+
+<ol class="flex flex-col items-center gap-2 sm:flex-row sm:items-stretch">
+  {steps.map(([Icon, title, note], i) => (
+    <li class="contents">
+      {i > 0 && (
+        <span class="self-center max-sm:rotate-90" aria-hidden="true">
+          <ChevronRight className="flow-arrow size-6 text-link" />
+        </span>
+      )}
+      <div class="lift reveal flex w-full flex-1 items-center gap-3 rounded-2xl bg-card p-4 sm:flex-col sm:gap-2 sm:text-center ring-1 ring-border">
+        <Icon className="size-9 flex-none text-link" />
+        <div>
+          <p class="font-bold">{title}</p>
+          {note && <p class="text-sm text-muted-foreground">{note}</p>}
+        </div>
+      </div>
+    </li>
+  ))}
+</ol>

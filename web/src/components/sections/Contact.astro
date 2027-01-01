@@ -1,6 +1,7 @@
 ---
 import Section from "@/components/ui/Section.astro";
 import { site, social } from "@/data/site";
+import { href } from "@/lib/href";
 import { DemoForm, type FormField } from "@/features/forms/DemoForm";
 import { pages } from "@/lib/content";
 import SectionHeading from "./SectionHeading.astro";
@@ -39,16 +40,18 @@ const fields: FormField[] = [
         </a>
       </p>
       <p>{p.follow}</p>
-      <ul class="flex flex-wrap gap-x-4">
+      <ul class="mt-2 flex flex-wrap gap-2">
         {social.map((s) => (
           <li>
             <a
-              class="inline-block py-2 font-semibold text-link underline"
+              class="lift flex size-11 items-center justify-center rounded-full bg-card text-link ring-1 ring-border"
               href={s.url}
               target="_blank"
               rel="noopener noreferrer"
+              title={s.name}
             >
-              {s.name}
+              <span class="logo-mask" style={`--logo: url(${href(`brands/${s.logo}.svg`)})`} />
+              <span class="sr-only">{s.name}</span>
             </a>
           </li>
         ))}

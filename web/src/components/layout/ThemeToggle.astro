@@ -1,10 +1,20 @@
+---
+import { Monitor, Moon, Sun } from "lucide-react";
+---
+
 <button
   type="button"
   id="theme-toggle"
-  class="min-h-11 cursor-pointer rounded-full border border-border px-4 text-sm font-semibold"
+  data-current="system"
+  class="group flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold"
 >
-  <span class="max-sm:sr-only">Theme: </span>
-  <span data-mode>System</span>
+  <Monitor className="size-4 group-data-[current=dark]:hidden group-data-[current=light]:hidden" />
+  <Sun className="hidden size-4 group-data-[current=light]:block" />
+  <Moon className="hidden size-4 group-data-[current=dark]:block" />
+  <span class="sr-only">Theme: </span>
+  <span data-mode class="max-sm:sr-only">
+    System
+  </span>
 </button>
 <script>
   const button = document.getElementById("theme-toggle")!;
@@ -23,6 +33,7 @@
       "dark",
       current === "dark" || (current === "system" && dark.matches),
     );
+    button.dataset.current = current;
     button.querySelector("[data-mode]")!.textContent = current[0]!.toUpperCase() + current.slice(1);
   };
   button.addEventListener("click", () => {

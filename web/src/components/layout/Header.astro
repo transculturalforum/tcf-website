@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import { Menu, X } from "lucide-react";
 import logo from "@/assets/copper-logo.png";
 import { mainLinks, menuGroups } from "@/data/navigation";
 import { site } from "@/data/site";
@@ -22,8 +23,9 @@ const current = (page: string) => (here === href(page) ? "page" : undefined);
         <a
           href={href(l.page)}
           aria-current={current(l.page)}
-          class="rounded-lg px-3 py-2 font-semibold hover:bg-accent aria-[current=page]:bg-secondary"
+          class="flex items-center gap-2 rounded-lg px-3 py-2 font-semibold hover:bg-accent aria-[current=page]:bg-secondary"
         >
+          <l.icon className="size-4 text-link" />
           {l.label}
         </a>
       ))}
@@ -35,9 +37,10 @@ const current = (page: string) => (here === href(page) ? "page" : undefined);
     <button
       type="button"
       popovertarget="site-menu"
-      class="min-h-11 cursor-pointer rounded-full border border-border px-4 text-sm font-semibold"
+      class="flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold"
     >
-      Menu
+      <Menu className="size-4" />
+      <span class="max-sm:sr-only">Menu</span>
     </button>
   </div>
   <nav
@@ -51,8 +54,9 @@ const current = (page: string) => (here === href(page) ? "page" : undefined);
         type="button"
         popovertarget="site-menu"
         popovertargetaction="hide"
-        class="min-h-11 cursor-pointer px-3 font-semibold text-link"
+        class="flex min-h-11 cursor-pointer items-center gap-2 px-3 font-semibold text-link"
       >
+        <X className="size-4" />
         Close menu
       </button>
     </div>
@@ -66,8 +70,13 @@ const current = (page: string) => (here === href(page) ? "page" : undefined);
                 <a
                   href={href(l.page)}
                   aria-current={current(l.page)}
-                  class="block rounded py-2 hover:underline aria-[current=page]:font-bold"
+                  class="flex items-center gap-2 rounded py-2 hover:underline aria-[current=page]:font-bold"
                 >
+                  {"svg" in l ? (
+                    <span class="size-4 flex-none text-link *:size-full" set:html={l.svg} />
+                  ) : (
+                    <l.icon className="size-4 flex-none text-link" />
+                  )}
                   {l.label}
                 </a>
               </li>

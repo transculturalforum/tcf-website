@@ -1,0 +1,70 @@
+/* Decorative motion only: the motion preference is respected, nothing hidden without support. */
+@media (prefers-reduced-motion: no-preference) {
+  .lift {
+    transition:
+      translate 0.2s,
+      box-shadow 0.2s;
+  }
+  .lift:hover {
+    translate: 0 -4px;
+    box-shadow: 0 10px 24px -14px var(--foreground);
+  }
+  .flow-arrow {
+    animation: nudge 1.4s ease-in-out infinite;
+  }
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    .reveal {
+      animation: rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    .draw {
+      transform-origin: top;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 20% exit 60%;
+    }
+    .scroll-progress {
+      animation: grow linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+  height: 4px;
+  background: var(--primary);
+  transform-origin: left;
+  transform: scaleX(0);
+}
+.logo-mask {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  background: currentColor;
+  mask: var(--logo) center / contain no-repeat;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 2.5rem;
+  }
+}
+@keyframes draw {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes grow {
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes nudge {
+  50% {
+    translate: 4px 0;
+  }
+}

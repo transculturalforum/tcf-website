@@ -13,3 +13,4 @@ Self-contained: nothing here reads files outside `web/`.
 - Words live in `src/content/*.json` (HTML fields hold trusted markup; links start with `%BASE%/`). The modules in `lib/` are how pages read them. Photos are in `public/images`.
 - Shared pieces before new ones: `components/ui` (Section, Prose, CardGrid, LinkCard, shadcn), `components/layout/PageHero`, `features/filter`, `features/forms/DemoForm`, `features/search`.
 - Site search (Pagefind) exists only after `pnpm build`, not in `pnpm dev`.
+- Show, then tell: icons from `lucide-react`, steps with `components/ui/Flow.astro`, motion only through `styles/motion.css` (respects reduced motion). Tool and social logos are local files in `public/brands` (from favicons.page); they stay their owners' trademarks.

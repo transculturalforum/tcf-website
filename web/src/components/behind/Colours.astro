@@ -1,0 +1,194 @@
+---
+/** The colour system, drawn from the token file itself so it cannot drift from it. */
+import Flow from "@/components/ui/Flow.astro";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import { getDirectory } from "@/lib/religions";
+import { CircleDot, Moon, Palette, Sun, Tags } from "lucide-react";
+import tokens from "../../styles/tokens.css?raw";
+
+const block = (start: string) => tokens.slice(tokens.indexOf(start)).split("}")[0]!;
+const roleMap = (css: string) =>
+  Object.fromEntries(
+    [...css.matchAll(/--([\w-]+): var\(--([\w-]+)\);/g)].map((m) => [m[1]!, m[2]!]),
+  );
+const light = roleMap(block(":root {\n  color-scheme: light"));
+const dark = roleMap(block(".dark {"));
+const vars = (map: Record<string, string>) =>
+  Object.entries(map)
+    .map(([role, colour]) => `--m-${role}: var(--${colour})`)
+    .join(";");
+const primitives = [...tokens.matchAll(/--([\w-]+): oklch\([^)]*\); \/\* (#\w+) \*\//g)].map(
+  (m) => ({
+    name: m[1]!,
+    hex: m[2]!,
+  }),
+);
+
+const groups = [
+  { role: "primary", text: "primary-foreground", use: "Buttons" },
+  { role: "secondary", text: "secondary-foreground", use: "Quiet bands" },
+  { role: "accent", text: "accent-foreground", use: "Hover" },
+  { role: "background", text: "foreground", use: "Page" },
+  { role: "card", text: "card-foreground", use: "Cards" },
+  { role: "muted", text: "muted-foreground", use: "Small text" },
+  { role: "header", text: "header-foreground", use: "Footer" },
+  { role: "highlight", text: "highlight-foreground", use: "Emphasis" },
+  { role: "background", text: "link", use: "Links" },
+  { role: "destructive", text: "destructive-foreground", use: "Errors" },
+  { role: "success", text: "success-foreground", use: "Success" },
+  { role: "info", text: "info-foreground", use: "Notes" },
+];
+const threads = getDirectory().cards;
+---
+
+<Flow
+  steps={[
+    [Palette, "Palette", `${primitives.length} named colours`],
+    [Tags, "Roles", "Each has a job"],
+    [CircleDot, "Themes", "Light and dark, contrast checked"],
+  ]}
+/>
+
+<h3 class="mt-8 mb-3 text-2xl font-extrabold">Try it</h3>
+<div class="try rounded-2xl bg-card p-4 ring-1 ring-border">
+  <fieldset class="mb-4 flex gap-2">
+    <legend class="sr-only">Preview theme</legend>
+    {[
+      ["light", "Light", Sun],
+      ["dark", "Dark", Moon],
+    ].map(([value, label, Icon]) => {
+      const I = Icon as typeof Sun;
+      return (
+        <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border px-4 font-semibold has-checked:bg-primary has-checked:text-primary-foreground has-focus-visible:outline-3 has-focus-visible:outline-ring">
+          <input
+            type="radio"
+            name="theme-preview"
+            value={value as string}
+            checked={value === "light"}
+            class="sr-only"
+          />
+          <I className="size-4" />
+          {label as string}
+        </label>
+      );
+    })}
+  </fieldset>
+  {[
+    ["light", light],
+    ["dark", dark],
+  ].map(([mode, map]) => (
+    <div
+      class={`mock mock-${mode} overflow-hidden rounded-xl`}
+      style={vars(map as Record<string, string>)}
+    >
+      <div class="m-header px-4 py-2 font-bold">Header</div>
+      <div class="m-page flex flex-col gap-3 p-4">
+        <p class="text-xl font-extrabold">Who lives next door?</p>
+        <p class="m-muted">
+          Supporting text, and a <span class="m-link underline">link</span>.
+        </p>
+        <div class="m-card flex flex-wrap items-center gap-2 rounded-xl p-3">
+          <span class="m-primary rounded-full px-4 py-2 font-semibold">Primary</span>
+          <span class="m-secondary rounded-full px-4 py-2 font-semibold">Secondary</span>
+          <span class="m-highlight rounded-full px-4 py-2 font-semibold">Highlight</span>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
+
+<h3 class="mt-8 mb-3 text-2xl font-extrabold">Roles</h3>
+<CardGrid>
+  {groups.map((g) => (
+    <li class="lift reveal overflow-hidden rounded-2xl ring-1 ring-border">
+      <p class="flex justify-between bg-card px-4 py-2 font-semibold">
+        {g.text === "link" ? "link" : g.role}
+        <span class="font-normal text-muted-foreground">{g.use}</span>
+      </p>
+      <div class="grid grid-cols-2">
+        {[
+          ["Light", light, Sun],
+          ["Dark", dark, Moon],
+        ].map(([mode, map, Icon]) => {
+          const m = map as Record<string, string>;
+          const I = Icon as typeof Sun;
+          return (
+            <div
+              class="p-3 text-sm"
+              style={`background: var(--${m[g.role]}); color: var(--${m[g.text]})`}
+            >
+              <p class="flex items-center gap-1 font-bold">
+                <I className="size-4" />
+                <span class="sr-only">{mode as string}:</span> Aa
+              </p>
+              <p>{m[g.role]}</p>
+            </div>
+          );
+        })}
+      </div>
+    </li>
+  ))}
+</CardGrid>
+
+<h3 class="mt-8 mb-3 text-2xl font-extrabold">Palette</h3>
+<ul class="grid grid-cols-3 gap-2 sm:grid-cols-6">
+  {primitives.map((p) => (
+    <li class="lift overflow-hidden rounded-xl bg-card text-xs ring-1 ring-border">
+      <div class="h-14" style={`background: var(--${p.name})`} />
+      <p class="px-2 pt-1 font-semibold">{p.name}</p>
+      <p class="px-2 pb-2 text-muted-foreground">{p.hex}</p>
+    </li>
+  ))}
+</ul>
+
+<h3 class="mt-8 mb-3 text-2xl font-extrabold">A pattern for each faith</h3>
+<ul class="grid grid-cols-3 gap-3 sm:grid-cols-6">
+  {threads.map((t) => (
+    <li class="lift reveal overflow-hidden rounded-xl bg-card text-center text-sm ring-1 ring-border">
+      <div class={`grid h-20 place-items-center thread-${t.slug}`}>
+        <span class="badge" set:html={t.icon} />
+      </div>
+      <p class="px-1 py-1 font-semibold">{t.name}</p>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .mock {
+    display: none;
+  }
+  .try:has([value="light"]:checked) .mock-light,
+  .try:has([value="dark"]:checked) .mock-dark {
+    display: block;
+  }
+  .m-header {
+    background: var(--m-header);
+    color: var(--m-header-foreground);
+  }
+  .m-page {
+    background: var(--m-background);
+    color: var(--m-foreground);
+  }
+  .m-muted {
+    color: var(--m-muted-foreground);
+  }
+  .m-link {
+    color: var(--m-link);
+  }
+  .m-card {
+    background: var(--m-card);
+    color: var(--m-card-foreground);
+  }
+  .m-primary {
+    background: var(--m-primary);
+    color: var(--m-primary-foreground);
+  }
+  .m-secondary {
+    background: var(--m-secondary);
+    color: var(--m-secondary-foreground);
+  }
+  .m-highlight {
+    background: var(--m-highlight);
+    color: var(--m-highlight-foreground);
+  }
+</style>
