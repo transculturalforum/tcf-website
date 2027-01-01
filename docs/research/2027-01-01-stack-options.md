@@ -55,3 +55,44 @@ Versions are the npm `latest` on this date. All are free and open source; Cloudf
 ## Not checked
 
 Plate on UI SDK; EmDash's public submission workflow and resource needs on Workers (free or paid plan); Sveltia login setup on Cloudflare; real bundle sizes.
+
+## Follow-up: EmDash and new tools
+
+Checked 2027-01-01. Nothing was installed or run.
+
+### EmDash
+
+- **What:** open-source CMS that runs as an Astro integration: admin, logins, roles, media, comments, plugins, MCP server. Cloudflare (D1 + R2 + Workers) or Node + SQLite. Editor is TipTap; bodies are stored as Portable Text JSON, not Markdown.
+- **Who/when:** Cloudflare; [announced 2026-04-01](https://blog.cloudflare.com/emdash-wordpress/) as a v0.1.0 beta preview.
+- **Now:** [repo](https://github.com/emdash-cms/emdash) MIT, 1.8.0 (2026-12-14), ~15,000 stars, ~360 open issues and PRs. The README calls core "stable and ready for production" (semver); first-party plugins are still 0.x.
+- **Submit then approve: partly.** [Roles](https://docs.emdashcms.com/guides/authentication/): Contributor creates and edits own drafts and cannot publish; Editor (40) and Admin publish. I found **no "submit for review" status or review queue** in the docs or admin strings. Contributors can leave [editorial comments](https://docs.emdashcms.com/guides/working-with-content/) with mentions; Admin finds drafts in the content list. Editors can also publish, so "admin only" means giving nobody else the Editor role (custom roles are an [open RFC](https://github.com/emdash-cms/emdash/discussions/3717)). A Contributor cannot edit an entry once it is published or scheduled.
+- **Bylines:** yes, several per entry, each with a role. Only Editor and above manage byline records.
+- **Footnotes:** **not built in.** Two small third-party plugins, both MIT, 0 stars: [stijn/emdash-plugin-footnotes](https://github.com/stijn/emdash-plugin-footnotes) (toolbar button, notes beside the text on click; not on npm yet) and [gatilab/emdash-footnotes](https://github.com/gatilab/emdash-footnotes) (`[fn]...[/fn]` shortcode, sidenote mode, last push 2026-11-07).
+- **Limits:** content is read live from the database, so build-time Pagefind will not index it (EmDash has its own full-text search; inference, not tested). Sandboxed plugins need the Workers **paid** plan, and the [deploy docs](https://docs.emdashcms.com/deployment/cloudflare/) say the free plan's 10 ms CPU is too small for imports/exports.
+
+### Footnotes in Astro 7
+
+- Work out of the box in `.md` and `.mdx`: [Sätteri](https://docs.astro.build/en/guides/markdown-content/#markdown-processors) is the default processor and GFM (with footnotes) is on. `text[^1]` then `[^1]: source`. Numbered links, list at the end with back links.
+- Labels and ID prefix: install `@astrojs/markdown-satteri` and set [`satteri({ features: { gfm: { footnotes: { label, backLabel } } } })`](https://satteri.bruits.org/docs/features/).
+- No built-in sidenotes. For a third column: CSS or a small script that places the same footnotes in the margin. No maintained Sätteri sidenote plugin turned up.
+- Old remark/rehype plugins need `@astrojs/markdown-remark` and `unified()`. Avoid unless needed.
+- TOC needs no package: `render()` returns `headings`.
+
+### New things worth a look
+
+| What | Licence, last push | Verdict |
+|---|---|---|
+| Built-in GFM footnotes and `headings` | Astro | **use now** |
+| [`@astrojs/rss`](https://docs.astro.build/en/recipes/rss/) 4.0.20 | MIT | **use now** if a feed is wanted |
+| [astro-og-canvas](https://github.com/delucis/astro-og-canvas) 0.13.3 (share images at build) | MIT (npm), 2027-01-01 | **later** |
+| [astro-cards](https://github.com/abemedia/astro-cards) 1.0.2 (share images from Astro components) | MIT, 2026-12-30 | later, alternative; pick one |
+| [Gloss theme](https://github.com/ondelva/astro-theme-gloss) (margin footnotes) | MIT, 2026-10-29 | read its CSS for the three-column layout; do not adopt |
+| [astro-fourfold](https://github.com/Liyuk/astro-fourfold) (editorial theme) | MIT, 2027-01-01 | skip: design reference only |
+| [satteri-plugins](https://github.com/Ashish-CodeJourney/satteri-plugins) (slug, heading links, citations) | MIT, 2026-12-15 | later, only if headings need links or BibTeX citations |
+| [astro-custom-toc](https://github.com/Robot-Inventor/astro-custom-toc) | MIT, 2027-01-01 | skip: `headings` is enough |
+| Reading progress packages | - | skip: a few lines of CSS scroll-driven animation |
+| [Astro 7.5](https://astro.build/blog/astro-750/) collection storage, metadata | experimental | skip |
+
+**Changed recommendation:** the EmDash spike still makes sense, but it must answer two questions first: is "draft + editorial comment" a good enough approval flow, and does a footnote plugin work. Until then, write articles as Markdown collections with GFM footnotes and approve them by pull request.
+
+Not checked: Astro 7.2/7.3 release posts, the truncated tails of the monthly posts, EmDash hands-on.
