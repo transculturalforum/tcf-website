@@ -5,6 +5,7 @@ import { mainLinks, menuGroups } from "@/data/navigation";
 import { site } from "@/data/site";
 import { href } from "@/lib/href";
 import ThemeToggle from "./ThemeToggle.astro";
+import { SearchDialog } from "@/features/search/SearchDialog";
 
 const here = Astro.url.pathname;
 const current = (page: string) => (here === href(page) ? "page" : undefined);
@@ -28,7 +29,7 @@ const current = (page: string) => (here === href(page) ? "page" : undefined);
       ))}
     </nav>
     <div id="header-tools" class="flex items-center gap-2">
-      <slot />
+      <SearchDialog client:idle base={href()} />
       <ThemeToggle />
     </div>
     <button

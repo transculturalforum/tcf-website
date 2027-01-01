@@ -1,0 +1,43 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import LinkCard from "@/components/ui/LinkCard.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { cleanHtml, readPage, toNewUrl } from "@/lib/legacy";
+
+const { $, title, description } = readPage("articles-archive.html");
+const threads = ["islam", "buddhism", "hinduism", "sikhism"];
+const pillars = $(".pillar-card")
+  .toArray()
+  .map((el, i) => {
+    const card = $(el);
+    return {
+      title: card.find("h3").text(),
+      href: toNewUrl(card.attr("href")!),
+      tag: card.find(".pillar-tag").text(),
+      text: card.find(".pillar-description").text(),
+      action: card.find(".pillar-cta").text().trim(),
+      thread: threads[i],
+    };
+  });
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="judaism" />
+  <Section>
+    <Prose html={cleanHtml($(".research-overview-box").html()!)} />
+  </Section>
+  <Section title={$(".section-heading").text()} tone="sand">
+    <p class="mb-5">{$(".section-subheading").text()}</p>
+    <CardGrid>
+      {pillars.map((p) => (
+        <LinkCard title={p.title} href={p.href} thread={p.thread} text={p.text}>
+          <p class="text-sm font-semibold">{p.tag}</p>
+          <p class="font-semibold text-link">{p.action}</p>
+        </LinkCard>
+      ))}
+    </CardGrid>
+  </Section>
+</BaseLayout>

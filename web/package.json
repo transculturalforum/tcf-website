@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "node scripts/copy-images.mjs && astro dev",
-    "build": "node scripts/copy-images.mjs && astro build",
+    "build": "node scripts/copy-images.mjs && astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro sync && tsrs --noEmit --runExternalCode",
     "lint": "oxlint src",

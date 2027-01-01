@@ -1,0 +1,43 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import { buttonVariants } from "@/components/ui/button";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import LinkCard from "@/components/ui/LinkCard.astro";
+import Section from "@/components/ui/Section.astro";
+import { social } from "@/data/site";
+import { readPage, toNewUrl } from "@/lib/legacy";
+
+const { $, title, description } = readPage("social-media.html");
+const cta = $(".cta-banner");
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="hinduism">
+    <p class="mt-3 font-semibold">{$("header .subtitle").text()}</p>
+  </PageHero>
+  <Section>
+    <h2 class="sr-only">Platforms</h2>
+    <CardGrid>
+      {social.map((s) => (
+        <LinkCard title={s.name} text={s.handle}>
+          <a
+            href={s.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class={buttonVariants({ size: "lg", className: "h-11 self-start px-5" })}
+          >
+            {s.action}
+          </a>
+        </LinkCard>
+      ))}
+    </CardGrid>
+  </Section>
+  <Section title={cta.find("h2").text()} tone="sand">
+    <p class="max-w-[70ch]">{cta.find("p").text()}</p>
+    <p class="my-3 text-xl font-extrabold">{cta.find(".hashtag").text()}</p>
+    <a class="font-bold text-link underline" href={toNewUrl(cta.find("a").attr("href")!)}>
+      {cta.find("a").text()}
+    </a>
+  </Section>
+</BaseLayout>

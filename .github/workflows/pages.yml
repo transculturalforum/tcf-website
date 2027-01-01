@@ -3,7 +3,7 @@ name: Publish prototype to GitHub Pages
 on:
   push:
     branches: [remake]
-    paths: ["web/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "*.html", "images/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -35,7 +35,7 @@ jobs:
           cache: pnpm
           cache-dependency-path: web/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run check && pnpm run lint && pnpm run colors
+      - run: pnpm run check && pnpm run lint && pnpm run colors && pnpm run test
       - run: pnpm run build
       - uses: actions/upload-pages-artifact@v5
         with:

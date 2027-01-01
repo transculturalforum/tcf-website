@@ -1,0 +1,100 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { DialogueForm } from "@/features/dialogue/DialogueForm";
+import { cleanHtml, readPage } from "@/lib/legacy";
+
+const { $, title, description } = readPage("dialogue.html");
+const text = (el: ReturnType<typeof $>) => el.text().replace(/\s+/g, " ").trim();
+const [discussionsTitle, qaTitle] = $(".section-title")
+  .toArray()
+  .map((h) => text($(h)));
+const [rulesTitle, formTitle] = $(".sidebar-box h3")
+  .toArray()
+  .map((h) => text($(h)));
+
+const threads = $(".thread-card")
+  .toArray()
+  .map((el) => {
+    const t = $(el);
+    return {
+      meta: t
+        .find(".thread-meta span")
+        .toArray()
+        .map((s) => text($(s))),
+      title: text(t.children("h3")),
+      text: text(t.children("p")),
+      toggle: text(t.find(".action-btn")),
+      empty: text(t.find(".comments-section > p")),
+      comments: t
+        .find(".comment")
+        .toArray()
+        .map((c) => ({
+          author: text($(c).find(".comment-author")),
+          time: text($(c).find(".comment-time")),
+          text: text($(c).find(".comment-text")),
+        })),
+    };
+  });
+
+const answers = $(".qa-card")
+  .toArray()
+  .map((el) => ({
+    question: text($(el).find(".question-text")),
+    author: text($(el).find(".question-author")),
+    answer: cleanHtml($(el).find(".answer-text").html()!),
+  }));
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={text($("header h1"))} intro={text($("header p"))} thread="sikhism" />
+
+  <Section title={discussionsTitle}>
+    <div class="flex flex-col gap-4">
+      {threads.map((t) => (
+        <article class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <p class="text-sm text-muted-foreground">{t.meta.join(" · ")}</p>
+          <h3 class="text-xl font-extrabold">{t.title}</h3>
+          <p class="mt-2">{t.text}</p>
+          <details class="mt-3">
+            <summary class="cursor-pointer py-2 font-semibold text-link">{t.toggle}</summary>
+            {t.empty && <p class="text-muted-foreground italic">{t.empty}</p>}
+            {t.comments.map((c) => (
+              <div class="border-t border-border py-3">
+                <p class="font-semibold">{c.author}</p>
+                <p class="text-sm text-muted-foreground">{c.time}</p>
+                <p>{c.text}</p>
+              </div>
+            ))}
+            <p class="border-t border-border pt-3 text-muted-foreground">
+              Replies are coming. Each comment will need a supporting reference.
+            </p>
+          </details>
+        </article>
+      ))}
+    </div>
+  </Section>
+
+  <Section title={qaTitle} tone="sand">
+    <div class="flex flex-col gap-4">
+      {answers.map((a) => (
+        <div class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <p class="font-semibold">{a.question}</p>
+          <p class="text-sm text-muted-foreground">{a.author}</p>
+          <p class="mt-3 max-w-[70ch]" set:html={a.answer} />
+        </div>
+      ))}
+    </div>
+  </Section>
+
+  <Section title={rulesTitle}>
+    <Prose html={cleanHtml($.html($(".guidelines-list")))} />
+  </Section>
+
+  <Section title={formTitle} tone="sand">
+    <p class="mb-5 max-w-[70ch]">{text($("#qa-form").prev("p"))}</p>
+    <DialogueForm client:load />
+  </Section>
+</BaseLayout>

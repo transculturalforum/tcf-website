@@ -1,0 +1,20 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { EventsCalendar } from "@/features/events/EventsCalendar";
+import { readEvents } from "@/lib/events";
+
+const data = readEvents();
+---
+
+<BaseLayout title={data.title} description={data.description}>
+  <PageHero title={data.heading} intro={data.intro} />
+  <Section>
+    <EventsCalendar client:load data={data} />
+  </Section>
+  <Section tone="sand">
+    <Prose html={data.questionsHtml} />
+  </Section>
+</BaseLayout>

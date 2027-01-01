@@ -1,0 +1,49 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { DemoForm, type FormField } from "@/features/forms/DemoForm";
+import { cleanHtml, readPage } from "@/lib/legacy";
+
+const { $, title, description } = readPage("volunteer.html");
+
+const fields: FormField[] = [
+  { name: "first_name", label: "First Name", required: true, placeholder: "John" },
+  { name: "last_name", label: "Last Name", required: true, placeholder: "Doe" },
+  {
+    name: "email",
+    label: "Email Address",
+    type: "email",
+    required: true,
+    placeholder: "johndoe@example.com",
+  },
+  { name: "phone", label: "Phone Number", type: "tel", placeholder: "(123) 456-7890" },
+  {
+    name: "area_of_interest",
+    label: "Area of Interest",
+    type: "select",
+    required: true,
+    options: $("#volunteer-interest option")
+      .toArray()
+      .map((o) => $(o).text()),
+  },
+  {
+    name: "message",
+    label: "Tell us a bit about yourself or how you'd like to help",
+    type: "textarea",
+    required: true,
+    placeholder: "Your background, skills, or ideas...",
+  },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="jainism" />
+  <Section>
+    <div class="grid gap-8 md:grid-cols-2">
+      <Prose html={cleanHtml($(".volunteer-info").html()!)} />
+      <DemoForm client:load fields={fields} submitLabel="Submit Application" />
+    </div>
+  </Section>
+</BaseLayout>

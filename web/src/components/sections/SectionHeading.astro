@@ -1,0 +1,11 @@
+---
+/** A home-page heading with its small line above. */
+interface Props {
+  eyebrow: string;
+  title: string;
+}
+const { eyebrow, title } = Astro.props;
+---
+
+<p class="text-sm font-semibold text-muted-foreground">{eyebrow}</p>
+<h2 class="mb-4 text-3xl font-extrabold">{title}</h2>

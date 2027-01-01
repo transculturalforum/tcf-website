@@ -1,0 +1,38 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import { buttonVariants } from "@/components/ui/button";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { CopyButton } from "@/features/donate/CopyButton";
+import { cleanHtml, readPage } from "@/lib/legacy";
+
+const { $, title, description } = readPage("donate.html");
+const give = $(".donate-button");
+const zelle = $(".zelle-container");
+const email = $("#zelle-email").text();
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="bahai" />
+  <Section title={$(".donate-container > h2").text()}>
+    <Prose html={cleanHtml($.html($(".donate-container > .lead-text")))} />
+    <a
+      href={give.attr("href")}
+      target="_blank"
+      rel="noopener"
+      class={buttonVariants({ size: "lg", className: "mt-5 h-12 px-8 text-base" })}
+    >
+      {give.text()}
+    </a>
+    <Prose html={cleanHtml($(".zeffy-container p").toString())} />
+  </Section>
+  <Section title={zelle.find("h3").text()} tone="sand">
+    <p>{zelle.find("h3 + p").text()}</p>
+    <p class="my-3 flex flex-wrap items-center gap-3">
+      <strong class="text-lg break-all">{email}</strong>
+      <CopyButton client:load text={email} />
+    </p>
+    <p class="text-sm text-muted-foreground">{zelle.find(".payment-note").text()}</p>
+  </Section>
+</BaseLayout>

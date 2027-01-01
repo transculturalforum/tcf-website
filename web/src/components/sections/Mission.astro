@@ -1,0 +1,25 @@
+---
+import Section from "@/components/ui/Section.astro";
+import { readPage } from "@/lib/legacy";
+import SectionHeading from "./SectionHeading.astro";
+
+const { $ } = readPage("index.html");
+const about = $("#about");
+const principles = about
+  .find(".p-card")
+  .toArray()
+  .map((el) => ({ title: $(el).find("h4").text(), text: $(el).find("p").text() }));
+---
+
+<Section id="about">
+  <SectionHeading eyebrow={about.find(".subtitle").text()} title={about.find("h2").text()} />
+  <p class="max-w-[70ch] text-lg">{about.find(".lead-text").text().trim()}</p>
+  <ul class="mt-6 grid gap-4 md:grid-cols-3">
+    {principles.map((p) => (
+      <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
+        <h3 class="text-xl font-extrabold">{p.title}</h3>
+        <p class="mt-2 text-muted-foreground">{p.text}</p>
+      </li>
+    ))}
+  </ul>
+</Section>

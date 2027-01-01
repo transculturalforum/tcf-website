@@ -1,0 +1,16 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { cleanHtml, readPage } from "@/lib/legacy";
+
+const { $, title, description } = readPage("privacy.html");
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="secular" />
+  <Section>
+    <Prose html={cleanHtml($("main.legal-page").html()!)} />
+  </Section>
+</BaseLayout>

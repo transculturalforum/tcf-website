@@ -1,0 +1,17 @@
+---
+import Section from "@/components/ui/Section.astro";
+import { DemoForm } from "@/features/forms/DemoForm";
+import { readPage } from "@/lib/legacy";
+
+const { $ } = readPage("index.html");
+const block = $("#newsletter");
+---
+
+<Section id="newsletter" tone="sand" title={block.find("h2").text()}>
+  <p class="mb-5">{block.find("h2 + p").text()}</p>
+  <DemoForm
+    client:visible
+    fields={[{ name: "email", label: "Email address", type: "email", required: true }]}
+    submitLabel="Subscribe"
+  />
+</Section>

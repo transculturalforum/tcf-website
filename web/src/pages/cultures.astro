@@ -1,0 +1,50 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Section from "@/components/ui/Section.astro";
+import { CulturesExplorer } from "@/features/cultures/CulturesExplorer";
+import { Spotlight } from "@/features/cultures/Spotlight";
+import { DemoForm, type FormField } from "@/features/forms/DemoForm";
+import { getCultures, getCulturesPage } from "@/lib/cultures";
+
+const cultures = getCultures();
+const page = getCulturesPage();
+const fields: FormField[] = [
+  { name: "name", label: "Name", required: true, placeholder: "John Doe" },
+  {
+    name: "email",
+    label: "Email",
+    type: "email",
+    required: true,
+    placeholder: "johndoe@example.com",
+  },
+  {
+    name: "culture",
+    label: "Select Culture",
+    type: "select",
+    required: true,
+    options: page.story.cultures,
+  },
+  {
+    name: "story",
+    label: "Your Story",
+    type: "textarea",
+    required: true,
+    placeholder: "Tell us about your traditions, festivals, or family history...",
+  },
+];
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <PageHero title={page.heading} intro={page.intro} thread="compare" />
+  <Section>
+    <CulturesExplorer client:load cultures={cultures} page={page} />
+  </Section>
+  <Section>
+    <Spotlight client:visible {...page.spotlight} />
+  </Section>
+  <Section title={page.story.title}>
+    <p class="mb-4 max-w-[60ch]">{page.story.intro}</p>
+    <DemoForm client:visible fields={fields} submitLabel="Submit Story" />
+  </Section>
+</BaseLayout>

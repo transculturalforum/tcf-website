@@ -1,0 +1,13 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import StayTuned from "@/components/sections/StayTuned.astro";
+import { readPage } from "@/lib/legacy";
+
+const { $, title, description } = readPage("topics.html");
+---
+
+<BaseLayout title={title} description={description}>
+  <PageHero title={$("header h1").text()} intro={$("header p").text()} thread="buddhism" />
+  <StayTuned title={$(".stay-tuned-title").text()} text={$(".stay-tuned-text").text()} />
+</BaseLayout>

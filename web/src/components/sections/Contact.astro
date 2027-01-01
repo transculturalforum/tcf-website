@@ -1,0 +1,60 @@
+---
+import Section from "@/components/ui/Section.astro";
+import { site, social } from "@/data/site";
+import { DemoForm, type FormField } from "@/features/forms/DemoForm";
+import { readPage } from "@/lib/legacy";
+import SectionHeading from "./SectionHeading.astro";
+
+const { $ } = readPage("index.html");
+const info = $(".contact-info");
+
+const fields: FormField[] = [
+  { name: "first_name", label: "First Name", required: true, placeholder: "John" },
+  { name: "last_name", label: "Last Name", required: true, placeholder: "Doe" },
+  {
+    name: "email",
+    label: "Email Address",
+    type: "email",
+    required: true,
+    placeholder: "johndoe@example.com",
+  },
+  { name: "phone", label: "Phone Number", type: "tel", placeholder: "(123) 456-7890" },
+  {
+    name: "message",
+    label: "Message",
+    type: "textarea",
+    required: true,
+    placeholder: "How can we help you?",
+  },
+];
+---
+
+<Section id="contact">
+  <div class="grid gap-8 md:grid-cols-2">
+    <div>
+      <SectionHeading eyebrow={info.find(".subtitle").text()} title={info.find("h2").text()} />
+      <p>{info.children("p").first().text()}</p>
+      <p class="my-4">
+        <a class="font-bold break-all text-link underline" href={`mailto:${site.email}`}>
+          {site.email}
+        </a>
+      </p>
+      <p>{info.find(".social-links p").text()}</p>
+      <ul class="flex flex-wrap gap-x-4">
+        {social.map((s) => (
+          <li>
+            <a
+              class="inline-block py-2 font-semibold text-link underline"
+              href={s.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {s.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <DemoForm client:visible fields={fields} submitLabel="Send Message" />
+  </div>
+</Section>
