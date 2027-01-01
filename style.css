@@ -5108,3 +5108,22 @@ header.photo-banner.dawn-banner {
 @media (max-width: 599px) {
     :where(.page-cultures) .cultures-header.photo-banner { min-height: 389px; }
 }
+
+/* Home page on phones: a shorter banner with smaller text, so the wide
+   photo fills it with very little cropping, like on a laptop. */
+@media (max-width: 768px) {
+    body.page-index header.hero.photo-banner {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+        background-size: cover;
+        background-position: center 30%;
+        padding: 1rem 1rem 2.2rem;
+    }
+    body.page-index .hero::before { bottom: 5vh; }
+    body.page-index .hero::after { bottom: 3vh; }
+    body.page-index .hero-content h1 { font-size: 1.7rem; margin-bottom: 0.4rem; }
+    body.page-index .hero-content p { font-size: 0.9rem; line-height: 1.4; margin-bottom: 0.9rem; }
+    body.page-index .hero-buttons { gap: 8px; }
+    body.page-index .hero-buttons .btn { padding: 0.5rem 0.9rem; font-size: 0.85rem; }
+}
