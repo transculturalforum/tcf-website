@@ -1,0 +1,38 @@
+<button
+  type="button"
+  id="theme-toggle"
+  class="ml-auto min-h-11 cursor-pointer rounded-full border border-border px-4 text-sm font-semibold"
+>
+  Theme: <span>System</span>
+</button>
+<script>
+  const button = document.getElementById("theme-toggle")!;
+  const order = ["system", "light", "dark"] as const;
+  const read = () => {
+    try {
+      return localStorage.getItem("theme") ?? "system";
+    } catch {
+      return "system";
+    }
+  };
+  let current = read();
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  const apply = () => {
+    document.documentElement.classList.toggle(
+      "dark",
+      current === "dark" || (current === "system" && dark.matches),
+    );
+    button.querySelector("span")!.textContent = current[0]!.toUpperCase() + current.slice(1);
+  };
+  button.addEventListener("click", () => {
+    current = order[(order.indexOf(current as (typeof order)[number]) + 1) % order.length]!;
+    try {
+      localStorage.setItem("theme", current);
+    } catch {
+      /* private mode: lasts for this page */
+    }
+    apply();
+  });
+  dark.addEventListener("change", apply);
+  apply();
+</script>

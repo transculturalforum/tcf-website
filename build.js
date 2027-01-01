@@ -19,7 +19,7 @@ const SITE = "https://transculturalforum.org";
 const ROOT = __dirname;
 const OUT = path.join(ROOT, "_site");
 // Files and folders that are part of the project but not part of the website itself.
-const SKIP = new Set([".git", ".github", "partials", "icons", "_site", "build.js", "netlify.toml", "README.md", "node_modules", ".gitignore"]);
+const SKIP = new Set([".git", ".github", "partials", "icons", "_site", "build.js", "netlify.toml", "README.md", "node_modules", ".gitignore", "web", "docs", "PRODUCT.md"]);
 // Pages that should not be listed for search engines.
 const NOT_IN_SITEMAP = new Set(["404.html"]);
 

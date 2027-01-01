@@ -1,0 +1,10 @@
+minimumReleaseAgeExclude:
+  - '@astrojs/runtime@0.1.9'
+  - astro@7.5.8
+  - '@astrojs/react-renderer@0.1.8'
+  - '@astrojs/react@7.1.13'
+# these only copy agent skill files; not needed to build
+allowBuilds:
+  '@tanstack/react-hotkeys': false
+  '@tanstack/react-table': false
+  '@ui-sdk/core': false

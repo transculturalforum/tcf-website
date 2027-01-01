@@ -1,0 +1,108 @@
+/* One plain geometric pattern per faith. Deliberately not sacred motifs. */
+.thread-christianity {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--thread-green) 0 10px,
+    var(--thread-pine) 10px 20px
+  );
+}
+.thread-islam {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--thread-copper) 0 14px,
+    var(--thread-tan) 14px 18px,
+    var(--thread-copper) 18px 24px,
+    var(--thread-forest) 24px 28px
+  );
+}
+.thread-judaism {
+  background: conic-gradient(
+      var(--thread-forest) 25%,
+      var(--thread-green) 0 50%,
+      var(--thread-forest) 0 75%,
+      var(--thread-green) 0
+    )
+    0 0 / 22px 22px;
+}
+.thread-hinduism {
+  background:
+    linear-gradient(135deg, var(--thread-gold) 25%, transparent 25%) 0 0 / 22px 22px,
+    linear-gradient(315deg, var(--thread-gold) 25%, var(--thread-copper) 25%) 0 0 / 22px 22px;
+}
+.thread-buddhism {
+  background: repeating-linear-gradient(
+    0deg,
+    var(--thread-forest) 0 9px,
+    var(--thread-tan) 9px 12px,
+    var(--thread-green) 12px 21px,
+    var(--thread-gold) 21px 23px
+  );
+}
+.thread-sikhism {
+  background: conic-gradient(
+      from 45deg,
+      var(--thread-tan) 25%,
+      var(--thread-copper) 0 50%,
+      var(--thread-tan) 0 75%,
+      var(--thread-copper) 0
+    )
+    0 0 / 28px 28px;
+}
+.thread-bahai {
+  background:
+    radial-gradient(circle, var(--thread-gold) 3px, transparent 4px) 0 0 / 18px 18px,
+    var(--thread-pine);
+}
+.thread-jainism {
+  background: radial-gradient(
+      circle at 50% 100%,
+      var(--thread-forest) 0 6px,
+      var(--thread-tan) 7px 9px,
+      var(--thread-forest) 10px 13px,
+      var(--thread-green) 14px
+    )
+    0 0 / 28px 16px;
+}
+.thread-indigenous {
+  background:
+    linear-gradient(45deg, var(--thread-green) 25%, transparent 25% 75%, var(--thread-green) 75%) 0
+      0 / 24px 24px,
+    linear-gradient(
+        -45deg,
+        var(--thread-forest) 25%,
+        var(--thread-copper) 25% 75%,
+        var(--thread-forest) 75%
+      )
+      0 0 / 24px 24px;
+}
+.thread-zoroastrianism {
+  background:
+    linear-gradient(135deg, var(--thread-forest) 25%, transparent 25%) -12px 0 / 24px 24px,
+    linear-gradient(225deg, var(--thread-forest) 25%, transparent 25%) -12px 0 / 24px 24px,
+    linear-gradient(315deg, var(--thread-forest) 25%, transparent 25%) 0 0 / 24px 24px,
+    linear-gradient(45deg, var(--thread-forest) 25%, var(--thread-gold) 25%) 0 0 / 24px 24px;
+}
+.thread-secular {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 14px, var(--thread-tan) 14px 16px),
+    repeating-linear-gradient(90deg, var(--thread-pine) 0 14px, var(--thread-tan) 14px 16px);
+}
+.thread-compare {
+  background: var(--thread-gold);
+}
+
+.badge {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  background: var(--thread-ink);
+  color: var(--thread-gold);
+  box-shadow: 0 0 0 3px var(--thread-gold);
+}
+.badge svg {
+  width: 1.625rem;
+  height: 1.625rem;
+  fill: currentColor;
+}

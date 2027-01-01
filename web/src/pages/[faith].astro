@@ -1,0 +1,31 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { site } from "@/data/site";
+import { faiths, type Faith } from "@/lib/faiths";
+import { href } from "@/lib/href";
+
+export function getStaticPaths() {
+  return faiths.map((faith) => ({ params: { faith: faith.slug }, props: { faith } }));
+}
+const { faith } = Astro.props as { faith: Faith };
+---
+
+<BaseLayout title={faith.name}>
+  <div class={`grid h-48 place-items-center thread-${faith.slug}`}>
+    <span class="badge" set:html={faith.icon} />
+  </div>
+  <article class="mx-auto flex max-w-2xl flex-col items-start gap-4 px-4 py-10">
+    <h1 class="text-4xl font-extrabold md:text-6xl">{faith.name}</h1>
+    <p class="text-muted-foreground">People say: “{faith.myth}”</p>
+    <p class="text-xl font-semibold leading-snug">{faith.fact}</p>
+    <p>
+      The full page is coming to this prototype next.{" "}
+      <a class="font-bold text-link underline" href={`${site.live}/${faith.slug}.html`}>
+        Read it on the current site
+      </a>
+    </p>
+    <a class="font-semibold underline" href={href()}>
+      Back to all doors
+    </a>
+  </article>
+</BaseLayout>

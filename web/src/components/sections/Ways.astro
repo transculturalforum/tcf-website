@@ -1,0 +1,23 @@
+---
+import { site } from "@/data/site";
+const ways = [
+  ["Cultures", "Food, history and people of 20 cultures", "cultures.html", "buddhism"],
+  ["Compare", "Two traditions, one question, side by side", "comparisons.html", "sikhism"],
+  ["Join in", "Events, dialogue and the podcast", "events.html", "christianity"],
+];
+---
+
+<ul class="grid gap-1 bg-thread-ink py-1 md:grid-cols-3">
+  {ways.map(([title, text, page, thread]) => (
+    <li class="bg-card">
+      <a href={`${site.live}/${page}`} class="grid h-full grid-cols-[4.5rem_1fr]">
+        <span class={`thread-${thread}`} aria-hidden="true"></span>
+        <span class="px-4 py-4">
+          <strong class="font-heading block text-xl">{title}</strong>
+          <span class="block text-sm text-muted-foreground">{text}</span>
+          <span class="block text-sm font-semibold text-link">On the current site</span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>

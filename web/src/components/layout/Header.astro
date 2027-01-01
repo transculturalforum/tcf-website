@@ -1,0 +1,17 @@
+---
+import { Image } from "astro:assets";
+import logo from "@/assets/copper-logo.png";
+import { site } from "@/data/site";
+import { href } from "@/lib/href";
+import ThemeToggle from "./ThemeToggle.astro";
+---
+
+<header class="border-b border-border">
+  <div class="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
+    <a href={href()} class="flex items-center gap-3 font-bold">
+      <Image src={logo} alt="" width={40} height={40} densities={[1, 2]} />
+      {site.name}
+    </a>
+    <ThemeToggle />
+  </div>
+</header>

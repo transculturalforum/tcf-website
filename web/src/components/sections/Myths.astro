@@ -1,0 +1,30 @@
+---
+import { faiths } from "@/lib/faiths";
+import { href } from "@/lib/href";
+const shown = ["islam", "hinduism", "sikhism", "buddhism", "judaism"].map((s) =>
+  faiths.find((f) => f.slug === s)!,
+);
+---
+
+<section class="mx-auto max-w-3xl px-4 py-10" aria-labelledby="myths-title">
+  <h2 id="myths-title" class="mb-2 text-3xl font-extrabold">
+    What have you heard?
+  </h2>
+  {shown.map((f) => (
+    <details name="myth" class="border-b border-border">
+      <summary class="flex cursor-pointer list-none items-center gap-4 py-4 text-lg font-semibold leading-snug [&::-webkit-details-marker]:hidden">
+        <span
+          class={`h-12 w-10 flex-none rounded-t-full rounded-b thread-${f.slug}`}
+          aria-hidden="true"
+        ></span>
+        <span>“{f.myth}”</span>
+      </summary>
+      <p class="pb-4 pl-14">
+        {f.fact}{" "}
+        <a class="font-bold text-link underline" href={href(`${f.slug}.html`)}>
+          Read about {f.name}
+        </a>
+      </p>
+    </details>
+  ))}
+</section>
