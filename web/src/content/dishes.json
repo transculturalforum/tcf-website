@@ -38,7 +38,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:Pounded_yam_(Iy%C3%A0n).jpg"
     },
     {
-      "name": "Egusi soup"
+      "name": "Egusi soup",
+      "file": "egusi-soup.jpg",
+      "author": "Onyenachi64",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Egusi_soup_with_pounded_yam_and_assorted_meats.jpg"
     },
     {
       "name": "Amala",
@@ -370,7 +374,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:The_Best_Sinigang_Cuisine.jpg"
     },
     {
-      "name": "Lechon"
+      "name": "Lechon",
+      "file": "lechon.jpg",
+      "author": "Bim24",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
     }
   ],
   "french": [
