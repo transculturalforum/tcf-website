@@ -115,6 +115,57 @@ export const roadmap: {
   },
 ];
 
+/** The three typefaces, each shown in itself. `face` is its Tailwind class. */
+export const fonts = [
+  { name: "Young Serif", face: "font-heading", use: "Headings", why: "Warm, with a bookish voice." },
+  { name: "Figtree", face: "font-sans", use: "Menus and buttons", why: "Clear and friendly at small sizes." },
+  { name: "Literata", face: "font-article", use: "Long reading", why: "Made for reading on screens." },
+];
+
+/** What was chosen, over what, and why. */
+export const decisions: {
+  group: string;
+  items: { icon: Icon; chose: string; over?: string; why: string }[];
+}[] = [
+  {
+    group: "Look",
+    items: [
+      { icon: Images, chose: "Woven patterns and doors", over: "Explorer and Magazine designs", why: "Each faith gets its own pattern and a way in." },
+      { icon: Users, chose: "For curious learners", why: "One message: understand your neighbor." },
+      { icon: Puzzle, chose: "Maia style", over: "Nova", why: "Rounder, softer buttons and fields." },
+      { icon: Shapes, chose: "Phosphor icons", over: "Lucide", why: "Two-tone pictures that carry colour." },
+      { icon: Image, chose: "Real photos", over: "An AI-made banner", why: "The AI picture is set aside, maybe for later." },
+    ],
+  },
+  {
+    group: "Reading",
+    items: [
+      { icon: FileText, chose: "Literata", over: "Libron", why: "Libron did not look good on screens." },
+      { icon: Files, chose: "Contents left, notes right", over: "One long column", why: "On articles and faith pages." },
+      { icon: MousePointerClick, chose: "Links with previews", why: "Peek at another faith without leaving." },
+      { icon: Eye, chose: "Every article approved", why: "On our own admin page, later." },
+    ],
+  },
+  {
+    group: "Cultures",
+    items: [
+      { icon: Scissors, chose: "Less on each card", over: "Rows of buttons", why: "Photo and flags first, the rest behind Read more." },
+      { icon: Palette, chose: "One colour per culture", over: "Blocks of text", why: "Faiths, dots for people and food photos." },
+      { icon: Globe, chose: "A small globe (cobe)", over: "A full map library", why: "Light, and it follows the location buttons." },
+      { icon: Handshake, chose: "Wikimedia food photos", over: "Unsplash", why: "Labelled by dish, free with credit." },
+    ],
+  },
+  {
+    group: "Running it",
+    items: [
+      { icon: Rocket, chose: "Cloudflare", over: "Netlify", why: "Hosting, and privacy-friendly analytics at launch." },
+      { icon: PenLine, chose: "Articles as text files", over: "A content system such as EmDash", why: "Nothing to run until writers need it." },
+      { icon: Search, chose: "Search built into the site", why: "No search server or trackers." },
+      { icon: Sparkles, chose: "Design first", why: "Logins and comments wait on the roadmap." },
+    ],
+  },
+];
+
 export const articleFlow: [Icon, string][] = [
   [PenLine, "Write"],
   [Send, "Submit"],
