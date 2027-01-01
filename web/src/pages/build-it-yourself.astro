@@ -1,0 +1,92 @@
+---
+/** For whoever codes next: the skills and prompts behind the site, and how to carry on. */
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import Section from "@/components/ui/Section.astro";
+import { prompts, skills } from "@/data/behind";
+import { href } from "@/lib/href";
+---
+
+<BaseLayout
+  title="Build it yourself"
+  description="The skills and prompts used to build the new site, and how to carry on."
+  listed={false}
+>
+  <PageHero
+    title="Build it yourself"
+    intro="The site was built by talking to a coding agent, Claude Code, inside an app called T3 Code. Here is how, so you can continue."
+    thread="sikhism"
+  >
+    <p class="mt-4">
+      <a
+        class="inline-block py-2 font-semibold text-link underline"
+        href={href("behind-the-site.html")}
+      >
+        Back to how we built this
+      </a>
+    </p>
+  </PageHero>
+
+  <Section title="Carry on from here">
+    <ol class="max-w-[70ch] list-decimal space-y-2 pl-5">
+      <li>
+        Get the code:{" "}
+        <a
+          class="font-semibold text-link underline"
+          href="https://github.com/Today20092/tcf-website/tree/remake/web"
+        >
+          the web folder
+        </a>
+        , on the <code>remake</code> branch.
+      </li>
+      <li>
+        In <code>web/</code>, run <code>pnpm install</code>, then <code>pnpm dev</code>.
+      </li>
+      <li>
+        Open your coding agent in that folder and tell it to read <code>AGENTS.md</code> first. It
+        explains where everything lives.
+      </li>
+      <li>
+        Change words in <code>src/content/</code>. Change colours in{" "}
+        <code>src/styles/tokens.css</code>.
+      </li>
+      <li>Before you publish, ask the agent to run the checks and show you the page.</li>
+    </ol>
+  </Section>
+
+  <Section title="The prompts, in order" tone="sand">
+    <ol class="flex flex-col gap-4">
+      {prompts.map((p, i) => (
+        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <h3 class="text-xl font-extrabold">
+            {i + 1}. {p.step}
+          </h3>
+          <blockquote class="mt-2 max-w-[70ch] border-l-4 border-primary pl-4">{p.said}</blockquote>
+          <p class="mt-2 text-muted-foreground">{p.learn}</p>
+        </li>
+      ))}
+    </ol>
+  </Section>
+
+  <Section title="The skills">
+    <p class="mb-5 max-w-[70ch]">
+      A skill is a set of written instructions the agent loads for one kind of job. You call one by
+      typing / and its name. Those with a link are public. For the others, ask whoever sent you
+      here.
+    </p>
+    <CardGrid>
+      {skills.map((s) => (
+        <li class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <h3 class="text-lg font-extrabold break-words">/{s.name}</h3>
+          <p class="mt-2">{s.does}</p>
+          {s.url && (
+            <a class="mt-2 inline-block py-1 font-semibold text-link underline" href={s.url}>
+              Get it<span class="sr-only">: {s.name}</span>
+            </a>
+          )}
+        </li>
+      ))}
+    </CardGrid>
+  </Section>
+</BaseLayout>

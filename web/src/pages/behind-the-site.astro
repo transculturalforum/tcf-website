@@ -5,9 +5,10 @@ import PageHero from "@/components/layout/PageHero.astro";
 import CardGrid from "@/components/ui/CardGrid.astro";
 import Section from "@/components/ui/Section.astro";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { roadmap, stack } from "@/data/behind";
+import { href } from "@/lib/href";
 import { getDirectory } from "@/lib/religions";
 import pkg from "../../package.json";
 import tokens from "../styles/tokens.css?raw";
@@ -72,6 +73,12 @@ const jumps = [
         </a>
       ))}
     </nav>
+    <a
+      class={buttonVariants({ size: "lg", className: "mt-3 h-11 px-5" })}
+      href={href("build-it-yourself.html")}
+    >
+      Build it yourself: skills and prompts
+    </a>
   </PageHero>
 
   <Section id="stack" title="What it is built with">
