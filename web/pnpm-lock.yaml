@@ -236,6 +236,9 @@ importers:
       cn:
         specifier: ^0.5.2
         version: 0.5.2
+      flag-icons:
+        specifier: 7.10.0
+        version: 7.10.0
       lucide-react:
         specifier: ^1.98.0
         version: 1.98.0(@types/react@19.3.4)(react@19.3.1)
@@ -2099,6 +2102,9 @@ packages:
   find-up@3.0.0:
     resolution: {integrity: sha512-1yD6RmLI1XBfxugvORwlck6f75tYL+iR0jqwsOrOxMZyGYqUuDhJ0l4AXdO1iX/FTs9cBAMEk1gWSEx1kSbylg==}
     engines: {node: '>=6'}
+
+  flag-icons@7.10.0:
+    resolution: {integrity: sha512-U/L79AtPhg4xHqHJT/wdqk/IZ946opcWxmEjH1c6qLuDxKy5ki8MUp13aR0Ue9rRe/t4sqR+wcnzdTrPftJmJg==}
 
   flattie@1.1.1:
     resolution: {integrity: sha512-9UbaD6XdAL97+k/n+N7JwX46K/M6Zc6KcFYskrYL8wbBV/Uyk0CTAMY0VT+qiK5PM7AIc9aTWYtq65U7T+aCNQ==}
@@ -4830,6 +4836,8 @@ snapshots:
   find-up@3.0.0:
     dependencies:
       locate-path: 3.0.0
+
+  flag-icons@7.10.0: {}
 
   flattie@1.1.1: {}
 

@@ -6,9 +6,11 @@ import { CulturesExplorer } from "@/features/cultures/CulturesExplorer";
 import { Spotlight } from "@/features/cultures/Spotlight";
 import { DemoForm, type FormField } from "@/features/forms/DemoForm";
 import { getCultures, getCulturesPage } from "@/lib/cultures";
+import { faiths } from "@/lib/faiths";
 
 const cultures = getCultures();
 const page = getCulturesPage();
+const faithIcons = Object.fromEntries(faiths.map(({ slug, name, icon }) => [slug, { name, icon }]));
 const fields: FormField[] = [
   { name: "name", label: "Name", required: true, placeholder: "John Doe" },
   {
@@ -38,7 +40,7 @@ const fields: FormField[] = [
 <BaseLayout title={page.title} description={page.description}>
   <PageHero title={page.heading} intro={page.intro} thread="compare" />
   <Section>
-    <CulturesExplorer client:load cultures={cultures} page={page} />
+    <CulturesExplorer client:load cultures={cultures} page={page} faithIcons={faithIcons} />
   </Section>
   <Section>
     <Spotlight client:visible {...page.spotlight} />

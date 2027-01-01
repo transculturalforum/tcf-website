@@ -19,9 +19,6 @@ const page = getDirectory();
       <img src={page.symbols.wide} alt={page.symbols.alt} class="w-full" />
     </picture>
   </PageHero>
-  <Section>
-    <Prose html={page.overview} />
-  </Section>
   <Section tone="sand">
     <ReligionDirectory
       client:load
@@ -30,5 +27,11 @@ const page = getDirectory();
       searchHint={page.searchHint}
       empty={page.empty}
     />
+  </Section>
+  <Section>
+    {/* side by side on wide screens, so the text fills the page like everything above it */}
+    <div class="lg:[&_.prose-tcf]:grid lg:[&_.prose-tcf]:max-w-none lg:[&_.prose-tcf]:grid-cols-2 lg:[&_.prose-tcf]:items-start lg:[&_.prose-tcf]:gap-x-10 lg:[&_p]:mt-4 [&_h2]:col-span-2 [&_h2]:mt-0">
+      <Prose html={page.overview} />
+    </div>
   </Section>
 </BaseLayout>
