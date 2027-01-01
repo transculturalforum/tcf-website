@@ -73,3 +73,61 @@
     outline-offset: 3px;
   }
 }
+@layer components {
+  .prose-tcf {
+    max-width: 70ch;
+  }
+  .prose-tcf > * + *,
+  .prose-tcf :is(div, section, article) > * + * {
+    margin-top: 1rem;
+  }
+  .prose-tcf :is(h2, h3, h4) {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 2rem;
+    scroll-margin-top: 1rem;
+  }
+  .prose-tcf h2 {
+    font-size: 1.875rem;
+  }
+  .prose-tcf h3 {
+    font-size: 1.375rem;
+  }
+  .prose-tcf h4 {
+    font-size: 1.125rem;
+  }
+  .prose-tcf ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .prose-tcf ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+  }
+  .prose-tcf a {
+    color: var(--link);
+    text-decoration: underline;
+  }
+  .prose-tcf img {
+    border-radius: var(--radius);
+    max-width: 100%;
+    height: auto;
+  }
+  .prose-tcf blockquote {
+    font-size: 1.125rem;
+    font-style: italic;
+    color: var(--muted-foreground);
+  }
+  .prose-tcf table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+  }
+  .prose-tcf :is(th, td) {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+}

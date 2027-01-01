@@ -1,0 +1,37 @@
+---
+/** One <li> for CardGrid: a thread or photo, a title, some text, optionally a link. */
+interface Props {
+  title: string;
+  text?: string;
+  href?: string;
+  thread?: string;
+  image?: string;
+  imageAlt?: string;
+  id?: string;
+}
+const { title, text, href, thread, image, imageAlt = "", id } = Astro.props;
+---
+
+<li
+  id={id}
+  class="relative flex scroll-mt-4 flex-col overflow-hidden rounded-2xl bg-card text-card-foreground ring-1 ring-border"
+>
+  {image ? (
+    <img src={image} alt={imageAlt} loading="lazy" class="aspect-[16/10] w-full object-cover" />
+  ) : (
+    <div class={`h-10 thread-${thread ?? "christianity"}`}></div>
+  )}
+  <div class="flex flex-col gap-2 p-5">
+    <h3 class="text-xl font-extrabold">
+      {href ? (
+        <a href={href} class="after:absolute after:inset-0 hover:underline">
+          {title}
+        </a>
+      ) : (
+        title
+      )}
+    </h3>
+    {text && <p class="text-muted-foreground">{text}</p>}
+    <slot />
+  </div>
+</li>

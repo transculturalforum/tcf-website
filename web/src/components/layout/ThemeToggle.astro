@@ -1,9 +1,10 @@
 <button
   type="button"
   id="theme-toggle"
-  class="ml-auto min-h-11 cursor-pointer rounded-full border border-border px-4 text-sm font-semibold"
+  class="min-h-11 cursor-pointer rounded-full border border-border px-4 text-sm font-semibold"
 >
-  Theme: <span>System</span>
+  <span class="max-sm:sr-only">Theme: </span>
+  <span data-mode>System</span>
 </button>
 <script>
   const button = document.getElementById("theme-toggle")!;
@@ -22,7 +23,7 @@
       "dark",
       current === "dark" || (current === "system" && dark.matches),
     );
-    button.querySelector("span")!.textContent = current[0]!.toUpperCase() + current.slice(1);
+    button.querySelector("[data-mode]")!.textContent = current[0]!.toUpperCase() + current.slice(1);
   };
   button.addEventListener("click", () => {
     current = order[(order.indexOf(current as (typeof order)[number]) + 1) % order.length]!;

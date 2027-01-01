@@ -1,0 +1,15 @@
+---
+/** Long text. Pass cleaned legacy HTML as `html`, or markup as children. */
+interface Props {
+  html?: string;
+}
+const { html } = Astro.props;
+---
+
+{html ? (
+  <div class="prose-tcf" set:html={html} />
+) : (
+  <div class="prose-tcf">
+    <slot />
+  </div>
+)}
