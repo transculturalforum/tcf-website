@@ -5109,16 +5109,18 @@ header.photo-banner.dawn-banner {
     :where(.page-cultures) .cultures-header.photo-banner { min-height: 389px; }
 }
 
-/* Home page on phones: show the whole banner photo above the title
+/* Home page on phones: fit the whole banner photo behind the title
    instead of cropping it to fill a tall screen. */
 @media (max-width: 768px) {
     body.page-index header.hero.photo-banner {
         height: auto;
         min-height: 0;
-        background-image: var(--banner);
-        background-size: 100% auto;
-        background-position: top center;
+        background-image:
+            linear-gradient(rgba(47, 62, 43, 0.55), rgba(47, 62, 43, 0.55)),
+            var(--banner);
+        background-size: 100% 100%, contain;
+        background-position: center, center;
         background-color: #2F3E2B;
-        padding: calc(56.25vw + 2rem) 1.5rem 3.5rem;
+        padding: 4.5rem 1.25rem 4.5rem;
     }
 }
