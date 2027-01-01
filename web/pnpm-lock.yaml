@@ -191,6 +191,9 @@ importers:
       '@fontsource-variable/figtree':
         specifier: 6.0.1
         version: 6.0.1
+      '@fontsource-variable/literata':
+        specifier: 6.0.3
+        version: 6.0.3
       '@fontsource/young-serif':
         specifier: 6.0.2
         version: 6.0.2
@@ -634,6 +637,9 @@ packages:
 
   '@fontsource-variable/figtree@6.0.1':
     resolution: {integrity: sha512-F85BdAajd8zdEcFGm+98Po8N64bls9ME7SfFD+YJzi983zN0Kzps5r8oiQTqpq5hmOHMVIet4wKMUwpPVtzUiw==}
+
+  '@fontsource-variable/literata@6.0.3':
+    resolution: {integrity: sha512-WEN+d/U9qlnGgQKlkqvzsGt8/g597AjN5rz2zWXiFykJFkqBV3yndy9kJjsE/o7BgU6mqcikxcv9/wrtIuZJ9A==}
 
   '@fontsource/young-serif@6.0.2':
     resolution: {integrity: sha512-kVbFeEJoAJHBYH+ZTWgJnkKjb1XoSvbSOfW6viPWcDr1CHT6WV+xJMYUf80pbPsO5gyoKrVQAes4f4T2gVhl0Q==}
@@ -3656,6 +3662,8 @@ snapshots:
       tslib: 2.9.1
 
   '@fontsource-variable/figtree@6.0.1': {}
+
+  '@fontsource-variable/literata@6.0.3': {}
 
   '@fontsource/young-serif@6.0.2': {}
 

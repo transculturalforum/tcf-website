@@ -4,6 +4,8 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource/young-serif";
+@import "@fontsource-variable/literata";
+@import "@fontsource-variable/literata/wght-italic.css";
 @import "@fontsource-variable/figtree";
 @import "./tokens.css";
 @import "./patterns.css";
@@ -13,6 +15,7 @@
 
 @theme inline {
   --font-heading: "Young Serif", serif;
+  --font-article: "Literata Variable", serif;
   --font-sans: "Figtree Variable", sans-serif;
   --color-highlight: var(--highlight);
   --color-thread-ink: var(--thread-ink);
@@ -79,6 +82,7 @@
 @layer components {
   .prose-tcf {
     max-width: 70ch;
+    font-family: var(--font-article);
   }
   .prose-tcf > * + *,
   .prose-tcf :is(div, section, article) > * + * {
