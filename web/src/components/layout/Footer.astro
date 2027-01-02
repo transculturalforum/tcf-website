@@ -1,4 +1,13 @@
 ---
+/** The foot of every page: who we are, every page, and where to follow us. */
+import { Image } from "astro:assets";
+import logo from "@/assets/copper-logo.png";
+import { HeartHandshake, Mail } from "@/components/icons";
+import { buttonVariants } from "@/components/ui/button";
+import { site, social } from "@/data/site";
+import { href } from "@/lib/href";
+import MenuGroups from "./MenuGroups.astro";
+
 interface Props {
   prototype?: boolean;
 }
@@ -6,8 +15,62 @@ const { prototype } = Astro.props;
 ---
 
 <footer
-  class={`bg-header px-4 py-8 text-center text-sm text-header-foreground ${prototype ? "pb-20" : ""}`}
+  class={`bg-header text-sm text-header-foreground [&_:focus-visible]:outline-highlight ${prototype ? "pb-16" : ""}`}
 >
-  {prototype && <p class="font-semibold">This is a design preview of the new website.</p>}
-  <p>Icons: Font Awesome Free (CC BY 4.0).</p>
+  <div class="thread-jainism h-3" aria-hidden="true"></div>
+  <div class="mx-auto max-w-5xl px-4 py-10">
+    <div class="flex flex-col gap-6 border-b border-header-foreground/20 pb-8 md:flex-row md:items-center">
+      <a href={href()} class="mr-auto flex items-center gap-4">
+        <Image src={logo} alt="" width={64} height={64} densities={[1, 2]} />
+        <span>
+          <span class="block font-heading text-2xl">{site.name}</span>
+          <span class="block text-base">Understand your neighbor.</span>
+        </span>
+      </a>
+      <div class="flex flex-col items-start gap-3 md:items-end">
+        <a
+          href={href("donate.html")}
+          class={buttonVariants({
+            size: "lg",
+            className: "h-11 gap-2 rounded-full bg-highlight! px-5 text-highlight-foreground! hover:bg-highlight/90!",
+          })}
+        >
+          <HeartHandshake className="size-4" />
+          Donate
+        </a>
+        <a href={`mailto:${site.email}`} class="flex min-h-11 items-center gap-2 break-all underline">
+          <Mail className="size-4 flex-none text-highlight" />
+          {site.email}
+        </a>
+      </div>
+    </div>
+
+    <nav aria-label="Footer" class="py-8">
+      <MenuGroups iconClass="text-highlight" />
+    </nav>
+
+    <ul class="flex flex-wrap gap-2 sm:gap-3 border-y border-header-foreground/20 py-6">
+      {social.map((s) => (
+        <li>
+          <a
+            href={s.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="lift grid size-11 place-items-center rounded-full bg-header-foreground"
+          >
+            <img src={href(`brands/${s.logo}.svg`)} alt={s.name} width="24" height="24" loading="lazy" />
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="flex flex-col gap-1 pt-6">
+      <p>
+        © {new Date().getFullYear()} Transcultural Forum Inc. A 501(c)(3) nonprofit, founded in the
+        Tampa Bay area.
+      </p>
+      <p>Icons: Phosphor (MIT), Font Awesome Free (CC BY 4.0). Flags: flag-icons (MIT).</p>
+      {prototype && <p class="font-semibold">This is a design preview of the new website.</p>}
+    </div>
+  </div>
 </footer>
