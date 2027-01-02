@@ -1,0 +1,61 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { DialogueForm } from "@/features/dialogue/DialogueForm";
+import { pages } from "@/lib/content";
+
+const p = pages.dialogue;
+---
+
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="sikhism" />
+
+  <Section title={p.discussionsTitle}>
+    <div class="flex flex-col gap-4">
+      {p.threads.map((t) => (
+        <article class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <p class="text-sm text-muted-foreground">{t.meta.join(" · ")}</p>
+          <h3 class="text-xl font-extrabold">{t.title}</h3>
+          <p class="mt-2">{t.text}</p>
+          <details class="mt-3">
+            <summary class="cursor-pointer py-2 font-semibold text-link">{t.toggle}</summary>
+            {t.empty && <p class="text-muted-foreground italic">{t.empty}</p>}
+            {t.comments.map((c) => (
+              <div class="border-t border-border py-3">
+                <p class="font-semibold">{c.author}</p>
+                <p class="text-sm text-muted-foreground">{c.time}</p>
+                <p>{c.text}</p>
+              </div>
+            ))}
+            <p class="border-t border-border pt-3 text-muted-foreground">
+              Replies are coming. Each comment will need a supporting reference.
+            </p>
+          </details>
+        </article>
+      ))}
+    </div>
+  </Section>
+
+  <Section title={p.qaTitle} tone="sand">
+    <div class="flex flex-col gap-4">
+      {p.answers.map((a) => (
+        <div class="rounded-2xl bg-card p-5 ring-1 ring-border">
+          <p class="font-semibold">{a.question}</p>
+          <p class="text-sm text-muted-foreground">{a.author}</p>
+          <p class="mt-3 max-w-[70ch]" set:html={a.answer} />
+        </div>
+      ))}
+    </div>
+  </Section>
+
+  <Section title={p.rulesTitle}>
+    <Prose html={p.rules} />
+  </Section>
+
+  <Section title={p.formTitle} tone="sand">
+    <p class="mb-5 max-w-[70ch]">{p.formIntro}</p>
+    <DialogueForm client:load />
+  </Section>
+</BaseLayout>

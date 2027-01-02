@@ -1,0 +1,24 @@
+---
+/** The photo cards of one home page section ("explore" or "programs"). */
+import CardGrid from "@/components/ui/CardGrid.astro";
+import LinkCard from "@/components/ui/LinkCard.astro";
+import Section from "@/components/ui/Section.astro";
+import { pages } from "@/lib/content";
+import SectionHeading from "./SectionHeading.astro";
+
+interface Props {
+  id: "explore" | "programs";
+  tone?: "plain" | "sand";
+}
+const { id, tone } = Astro.props;
+const p = pages[id];
+---
+
+<Section id={id} tone={tone}>
+  <SectionHeading eyebrow={p.eyebrow} title={p.title} />
+  <CardGrid>
+    {p.cards.map((c) => (
+      <LinkCard {...c} />
+    ))}
+  </CardGrid>
+</Section>

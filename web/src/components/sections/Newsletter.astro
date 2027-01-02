@@ -1,0 +1,16 @@
+---
+import Section from "@/components/ui/Section.astro";
+import { DemoForm } from "@/features/forms/DemoForm";
+import { pages } from "@/lib/content";
+
+const p = pages.newsletter;
+---
+
+<Section id="newsletter" tone="sand" title={p.title}>
+  <p class="mb-5">{p.text}</p>
+  <DemoForm
+    client:visible
+    fields={[{ name: "email", label: "Email address", type: "email", required: true }]}
+    submitLabel="Subscribe"
+  />
+</Section>

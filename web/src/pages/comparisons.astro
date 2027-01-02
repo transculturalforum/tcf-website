@@ -1,0 +1,37 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Section from "@/components/ui/Section.astro";
+import { CultureCompare } from "@/features/compare/CultureCompare";
+import { ReligionCompare } from "@/features/compare/ReligionCompare";
+import {
+  getComparisonReligions,
+  getComparisonSubjects,
+  getComparisonsPage,
+  getCultureTopics,
+} from "@/lib/comparisons";
+import { getCultures } from "@/lib/cultures";
+
+const page = getComparisonsPage();
+const cultures = getCultures().map(({ id, name, tag, sections }) => ({ id, name, tag, sections }));
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <PageHero title={page.heading} intro={page.intro} thread="compare" />
+  <Section title={page.religionHeading}>
+    <p class="mb-4 max-w-[60ch]">{page.religionIntro}</p>
+    <ReligionCompare
+      client:load
+      religions={getComparisonReligions()}
+      subjects={getComparisonSubjects()}
+    />
+  </Section>
+  <Section title={page.cultureHeading}>
+    <p class="mb-4 max-w-[60ch]">{page.cultureIntro}</p>
+    <CultureCompare client:visible cultures={cultures} topics={getCultureTopics()} />
+  </Section>
+  <Section title={page.articlesHeading} tone="sand">
+    <h3 class="text-xl font-extrabold">{page.stayTuned.title}</h3>
+    <p class="max-w-[60ch]">{page.stayTuned.text}</p>
+  </Section>
+</BaseLayout>

@@ -1,0 +1,140 @@
+@layer ui-sdk;
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource/young-serif";
+@import "@fontsource-variable/literata";
+@import "@fontsource-variable/literata/wght-italic.css";
+@import "@fontsource-variable/figtree";
+@import "./tokens.css";
+@import "./patterns.css";
+@import "./motion.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: "Young Serif", serif;
+  --font-article: "Literata Variable", serif;
+  --font-sans: "Figtree Variable", sans-serif;
+  --color-highlight: var(--highlight);
+  --color-thread-ink: var(--thread-ink);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-header: var(--header);
+  --color-header-foreground: var(--header-foreground);
+  --color-link: var(--link);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground text-base leading-relaxed;
+  }
+  html {
+    @apply font-sans;
+    /* Young Serif has one weight: never fake a bold. */
+    font-synthesis-weight: none;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-heading leading-tight text-balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+@layer components {
+  .prose-tcf {
+    max-width: 70ch;
+    font-family: var(--font-article);
+  }
+  .prose-tcf > * + *,
+  .prose-tcf :is(div, section, article) > * + * {
+    margin-top: 1rem;
+  }
+  .prose-tcf :is(h2, h3, h4) {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 2rem;
+    scroll-margin-top: 1rem;
+  }
+  .prose-tcf h2 {
+    font-size: 1.875rem;
+  }
+  .prose-tcf h3 {
+    font-size: 1.375rem;
+  }
+  .prose-tcf h4 {
+    font-size: 1.125rem;
+  }
+  .prose-tcf ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .prose-tcf ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+  }
+  .prose-tcf a {
+    color: var(--link);
+    text-decoration: underline;
+  }
+  .prose-tcf img {
+    border-radius: var(--radius);
+    max-width: 100%;
+    height: auto;
+  }
+  .prose-tcf blockquote {
+    font-size: 1.125rem;
+    font-style: italic;
+    color: var(--muted-foreground);
+  }
+  .prose-tcf table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+  }
+  .prose-tcf :is(th, td) {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+}

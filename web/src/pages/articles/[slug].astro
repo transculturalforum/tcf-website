@@ -1,0 +1,56 @@
+---
+/** One article. */
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ReadingLayout from "@/components/layout/ReadingLayout.astro";
+import { href } from "@/lib/href";
+import { linkWiki } from "@/lib/wiki";
+
+export async function getStaticPaths() {
+  const articles = await getCollection("articles");
+  return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
+}
+const { article } = Astro.props as { article: CollectionEntry<"articles"> };
+const { title, summary, author, role, date, sample } = article.data;
+const { headings } = await render(article);
+const contents = headings
+  .filter((h) => h.depth === 2 && h.slug !== "footnote-label")
+  .map((h) => ({ id: h.slug, label: h.text }));
+const html = linkWiki(article.rendered!.html);
+const minutes = Math.max(1, Math.round(article.body!.split(/\s+/).length / 220));
+const initials = author
+  .split(" ")
+  .map((w) => w[0])
+  .join("");
+const when = date.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
+---
+
+<BaseLayout title={title} description={summary} listed={false}>
+  <ReadingLayout contents={contents}>
+    <Fragment slot="header">
+      <p class="flex flex-wrap items-center gap-2 text-sm">
+        <a href={href("articles-archive.html")} class="font-semibold text-link underline">
+          Articles
+        </a>
+        {sample && <span class="rounded-full bg-secondary px-3 py-1 font-semibold">Sample</span>}
+      </p>
+      <h1 class="mt-3 text-4xl md:text-5xl">{title}</h1>
+      <p class="mt-3 text-lg text-muted-foreground">{summary}</p>
+      <div class="mt-6 flex items-center gap-3 border-y border-border py-3">
+        <span
+          aria-hidden="true"
+          class="grid size-11 flex-none place-items-center rounded-full bg-primary font-bold text-primary-foreground"
+        >
+          {initials}
+        </span>
+        <p class="leading-snug">
+          <strong class="block">{author}</strong>
+          <span class="text-sm text-muted-foreground">
+            {role} · {when} · {minutes} min read
+          </span>
+        </p>
+      </div>
+    </Fragment>
+    <Fragment set:html={html} />
+  </ReadingLayout>
+</BaseLayout>

@@ -1,0 +1,39 @@
+---
+/** Every page of the site in four columns: the menu and the footer. */
+import { menuGroups } from "@/data/navigation";
+import { href } from "@/lib/href";
+
+interface Props {
+  /** colour of the icons, for the background the list sits on */
+  iconClass?: string;
+}
+const { iconClass = "text-link" } = Astro.props;
+const here = Astro.url.pathname;
+const current = (page: string) => (here === href(page) ? "page" : undefined);
+---
+
+<div class="grid grid-cols-2 gap-6 md:grid-cols-4">
+  {menuGroups.map((g) => (
+    <div>
+      <h2 class="mb-2 text-lg font-extrabold">{g.title}</h2>
+      <ul>
+        {g.links.map((l) => (
+          <li>
+            <a
+              href={href(l.page)}
+              aria-current={current(l.page)}
+              class="flex items-center gap-2 rounded py-2 hover:underline aria-[current=page]:font-bold"
+            >
+              {"svg" in l ? (
+                <span class:list={["size-4 flex-none *:size-full", iconClass]} set:html={l.svg} />
+              ) : (
+                <l.icon className={`size-4 flex-none ${iconClass}`} />
+              )}
+              {l.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</div>

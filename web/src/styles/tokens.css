@@ -1,0 +1,115 @@
+/* TCF brand: "Copper & Verdigris". Tier 1 = primitives (token files only), tier 2 = roles. */
+:root {
+  --white: oklch(1 0 89.88); /* #FFFFFF */
+  --cream: oklch(0.9945 0.0057 84.57); /* #FFFDF9 */
+  --sand: oklch(0.9585 0.0098 87.47); /* #F4F1EA */
+  --mist: oklch(0.9281 0.007 124.45); /* #E6E8E3 */
+  --sage: oklch(0.885 0.0133 130.79); /* #D6DBD2 */
+  --sage-400: oklch(0.7905 0.0218 134.12); /* #B5BEB0 */
+  --sage-500: oklch(0.6119 0.0288 136.4); /* #7C8877 */
+  --sage-600: oklch(0.56 0.0243 136.66); /* #6E786A */
+  --sage-700: oklch(0.4655 0.0241 138.47); /* #535D50 */
+  --forest-950: oklch(0.1944 0.019 141.55); /* #10170F */
+  --forest-900: oklch(0.213 0.0178 137.92); /* #151B13 */
+  --forest-850: oklch(0.2643 0.0237 139.96); /* #1F281D */
+  --forest-800: oklch(0.3445 0.0378 139.14); /* #2F3E2B */
+  --forest-700: oklch(0.3547 0.032 139.8); /* #334030 */
+  --forest-600: oklch(0.3922 0.0327 138.37); /* #3D4A39 */
+  --verdigris-300: oklch(0.7739 0.0577 174.64); /* #8FC2B3 */
+  --verdigris-600: oklch(0.4903 0.0555 175.61); /* #3C6B5F */
+  --verdigris-700: oklch(0.4047 0.0447 176.1); /* #2D5148 */
+  --copper-300: oklch(0.7655 0.0866 65.93); /* #D9A877 */
+  --copper-400: oklch(0.695 0.0864 65.59); /* #C29262 */
+  --copper-600: oklch(0.5356 0.102 49.79); /* #9C5A33 */
+  --copper-700: oklch(0.4812 0.101 51.02); /* #8A4B22 */
+  --gold: oklch(0.7665 0.1387 91.06); /* #D4AF37 */
+  --parchment: oklch(0.9814 0.0342 99.83); /* #FEFAE0 */
+  --red-300: oklch(0.7699 0.1097 29.5); /* #F2998B */
+  --red-700: oklch(0.4788 0.1564 30.06); /* #A32D20 */
+  --green-300: oklch(0.8166 0.0835 151.38); /* #9BD3A8 */
+  --green-700: oklch(0.4733 0.0876 154.49); /* #2D6A45 */
+  --blue-300: oklch(0.8118 0.0696 244.77); /* #9CC7EC */
+  --blue-700: oklch(0.4552 0.0896 244.83); /* #245B85 */
+}
+
+:root {
+  color-scheme: light;
+  --background: var(--cream);
+  --foreground: var(--forest-800);
+  --card: var(--white);
+  --card-foreground: var(--forest-800);
+  --popover: var(--white);
+  --popover-foreground: var(--forest-800);
+  --primary: var(--verdigris-600);
+  --primary-foreground: var(--cream);
+  --secondary: var(--sand);
+  --secondary-foreground: var(--forest-800);
+  --muted: var(--sand);
+  --muted-foreground: var(--sage-700);
+  --accent: var(--mist);
+  --accent-foreground: var(--forest-800);
+  --destructive: var(--red-700);
+  --destructive-foreground: var(--cream);
+  --success: var(--green-700);
+  --success-foreground: var(--cream);
+  --warning: var(--gold);
+  --warning-foreground: var(--forest-950);
+  --info: var(--blue-700);
+  --info-foreground: var(--cream);
+  --highlight: var(--gold);
+  --highlight-foreground: var(--forest-950);
+  --header: var(--forest-800);
+  --header-foreground: var(--parchment);
+  --link: var(--copper-700);
+  --border: var(--sage);
+  --input: var(--sage-600);
+  --ring: var(--copper-600);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: var(--forest-900);
+  --foreground: var(--sand);
+  --card: var(--forest-850);
+  --card-foreground: var(--sand);
+  --popover: var(--forest-850);
+  --popover-foreground: var(--sand);
+  --primary: var(--verdigris-300);
+  --primary-foreground: var(--forest-950);
+  --secondary: var(--forest-700);
+  --secondary-foreground: var(--sand);
+  --muted: var(--forest-850);
+  --muted-foreground: var(--sage-400);
+  --accent: var(--forest-600);
+  --accent-foreground: var(--sand);
+  --destructive: var(--red-300);
+  --destructive-foreground: var(--forest-950);
+  --success: var(--green-300);
+  --success-foreground: var(--forest-950);
+  --warning: var(--gold);
+  --warning-foreground: var(--forest-950);
+  --info: var(--blue-300);
+  --info-foreground: var(--forest-950);
+  --highlight: var(--gold);
+  --highlight-foreground: var(--forest-950);
+  --header: var(--forest-950);
+  --header-foreground: var(--parchment);
+  --link: var(--copper-300);
+  --border: var(--forest-600);
+  --input: var(--sage-500);
+  --ring: var(--copper-300);
+}
+
+/* Component tier: thread colours used by the faith patterns. */
+:root {
+  --radius: 0.625rem;
+  --thread-green: var(--verdigris-600);
+  --thread-pine: var(--verdigris-700);
+  --thread-forest: var(--forest-800);
+  --thread-copper: var(--copper-700);
+  --thread-tan: var(--copper-400);
+  --thread-gold: var(--gold);
+  --thread-ink: var(--forest-950);
+  --thread-cream: var(--cream);
+  --scrim: color-mix(in oklab, var(--forest-950) 70%, transparent);
+}

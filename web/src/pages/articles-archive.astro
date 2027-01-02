@@ -1,0 +1,42 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import CardGrid from "@/components/ui/CardGrid.astro";
+import LinkCard from "@/components/ui/LinkCard.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { pages } from "@/lib/content";
+import { href } from "@/lib/href";
+
+const p = pages.archive;
+---
+
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="judaism" />
+  <Section>
+    <Prose html={p.overview} />
+  </Section>
+  <Section title="See how an article will look">
+    <CardGrid>
+      <LinkCard
+        title="One week, several holy days"
+        href={href("articles/sample-shared-calendar.html")}
+        thread="bahai"
+        text="A sample article with contents, reading progress, notes and references."
+      >
+        <p class="font-semibold text-link">Read the sample</p>
+      </LinkCard>
+    </CardGrid>
+  </Section>
+  <Section title={p.sectionTitle} tone="sand">
+    <p class="mb-5">{p.sectionText}</p>
+    <CardGrid>
+      {p.pillars.map((c) => (
+        <LinkCard title={c.title} href={c.href} thread={c.thread} text={c.text}>
+          <p class="text-sm font-semibold">{c.tag}</p>
+          <p class="font-semibold text-link">{c.action}</p>
+        </LinkCard>
+      ))}
+    </CardGrid>
+  </Section>
+</BaseLayout>

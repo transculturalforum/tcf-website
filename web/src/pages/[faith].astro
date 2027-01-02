@@ -1,0 +1,53 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import ReadingLayout from "@/components/layout/ReadingLayout.astro";
+import { getReligions, type Religion } from "@/lib/religions";
+
+export function getStaticPaths() {
+  return getReligions().map((religion) => ({
+    params: { faith: religion.slug },
+    props: { religion },
+  }));
+}
+const { religion } = Astro.props as { religion: Religion };
+const contents = religion.sections.map((s) => ({
+  id: s.id,
+  label: s.label,
+  children: s.subsections,
+}));
+---
+
+<BaseLayout title={religion.name} description={religion.description}>
+  <PageHero
+    title={religion.name}
+    intro={religion.intro}
+    thread={religion.slug}
+    icon={religion.icon}
+  >
+    <img
+      src={religion.banner.src}
+      alt=""
+      class="mt-6 h-48 w-full rounded-2xl object-cover md:h-72"
+      style={`object-position: ${religion.banner.position}`}
+    />
+  </PageHero>
+  {/* the Arabic line on the Islam page and its translation are centred */}
+  <ReadingLayout
+    contents={contents}
+    class="[&_[lang=ar]]:text-center [&_[lang=ar]]:text-2xl [&_[lang=ar]+p]:text-center"
+  >
+    {religion.sections.map((section) => (
+      <section
+        id={section.id}
+        class="scroll-mt-4 border-b border-border py-6 first:pt-0 last:border-0"
+      >
+        <h2 id={`${section.id}-title`}>{section.heading}</h2>
+        {section.html && <div class="mt-4" set:html={section.html} />}
+        {section.subsections.map((part) => (
+          <div id={part.id} class="mt-8 scroll-mt-4" set:html={part.html} />
+        ))}
+      </section>
+    ))}
+  </ReadingLayout>
+</BaseLayout>

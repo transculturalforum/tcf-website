@@ -1,0 +1,13 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import StayTuned from "@/components/sections/StayTuned.astro";
+import { pages } from "@/lib/content";
+
+const p = pages.topics;
+---
+
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="buddhism" />
+  <StayTuned title={p.stayTitle} text={p.stayText} />
+</BaseLayout>

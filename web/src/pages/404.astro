@@ -1,0 +1,30 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import { buttonVariants } from "@/components/ui/button";
+import Section from "@/components/ui/Section.astro";
+import { pages } from "@/lib/content";
+
+const p = pages.notFound;
+---
+
+<BaseLayout title={p.title}>
+  <PageHero title={p.heading} intro={p.intro} />
+  <Section>
+    <p class="mb-4">{p.text}</p>
+    <div class="flex flex-wrap gap-3">
+      {p.links.map((l, i) => (
+        <a
+          href={l.url}
+          class={buttonVariants({
+            variant: i ? "outline" : "default",
+            size: "lg",
+            className: "h-11 px-5",
+          })}
+        >
+          {l.label}
+        </a>
+      ))}
+    </div>
+  </Section>
+</BaseLayout>

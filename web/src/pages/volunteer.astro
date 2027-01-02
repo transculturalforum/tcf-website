@@ -1,0 +1,47 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { DemoForm, type FormField } from "@/features/forms/DemoForm";
+import { pages } from "@/lib/content";
+
+const p = pages.volunteer;
+
+const fields: FormField[] = [
+  { name: "first_name", label: "First Name", required: true, placeholder: "John" },
+  { name: "last_name", label: "Last Name", required: true, placeholder: "Doe" },
+  {
+    name: "email",
+    label: "Email Address",
+    type: "email",
+    required: true,
+    placeholder: "johndoe@example.com",
+  },
+  { name: "phone", label: "Phone Number", type: "tel", placeholder: "(123) 456-7890" },
+  {
+    name: "area_of_interest",
+    label: "Area of Interest",
+    type: "select",
+    required: true,
+    options: p.interests,
+  },
+  {
+    name: "message",
+    label: "Tell us a bit about yourself or how you'd like to help",
+    type: "textarea",
+    required: true,
+    placeholder: "Your background, skills, or ideas...",
+  },
+];
+---
+
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="jainism" />
+  <Section>
+    <div class="grid gap-8 md:grid-cols-2">
+      <Prose html={p.info} />
+      <DemoForm client:load fields={fields} submitLabel="Submit Application" />
+    </div>
+  </Section>
+</BaseLayout>

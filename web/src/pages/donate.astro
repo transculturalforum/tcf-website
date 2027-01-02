@@ -1,0 +1,37 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import { buttonVariants } from "@/components/ui/button";
+import Prose from "@/components/ui/Prose.astro";
+import Section from "@/components/ui/Section.astro";
+import { CopyButton } from "@/features/donate/CopyButton";
+import { pages } from "@/lib/content";
+import { href } from "@/lib/href";
+
+const p = pages.donate;
+---
+
+<BaseLayout title={p.title} description={p.description}>
+  <PageHero title={p.heading} intro={p.intro} thread="bahai" />
+  <Section title={p.sectionTitle}>
+    <Prose html={p.lead} />
+    <a
+      href={p.giveUrl}
+      target="_blank"
+      rel="noopener"
+      class={buttonVariants({ size: "lg", className: "mt-5 h-12 gap-2 px-8 text-base" })}
+    >
+      <img src={href("brands/zeffy.svg")} alt="" width="28" height="28" />
+      {p.giveLabel}
+    </a>
+    <Prose html={p.zeffyNote} />
+  </Section>
+  <Section title={p.zelleTitle} tone="sand">
+    <p>{p.zelleText}</p>
+    <p class="my-3 flex flex-wrap items-center gap-3">
+      <strong class="text-lg break-all">{p.email}</strong>
+      <CopyButton client:load text={p.email} />
+    </p>
+    <p class="text-sm text-muted-foreground">{p.note}</p>
+  </Section>
+</BaseLayout>

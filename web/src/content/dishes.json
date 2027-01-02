@@ -1,0 +1,472 @@
+{
+  "african": [
+    {
+      "name": "Jollof rice",
+      "file": "jollof-rice.jpg",
+      "author": "Noahalorwu",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg"
+    },
+    {
+      "name": "Tagine",
+      "file": "tagine.jpg",
+      "author": "BBouchra00",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_(cropped).jpg"
+    },
+    {
+      "name": "Ugali",
+      "file": "ugali.jpg",
+      "author": "Paresh Jai from Nairobi, Kenya",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ugali_%26_Sukuma_Wiki.jpg"
+    },
+    {
+      "name": "Injera",
+      "file": "injera.jpg",
+      "author": "Artem.G",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Injera_with_eight_kinds_of_stew.jpg"
+    }
+  ],
+  "yoruba": [
+    {
+      "name": "Pounded yam",
+      "file": "pounded-yam.jpg",
+      "author": "Taoheedah",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pounded_yam_(Iy%C3%A0n).jpg"
+    },
+    {
+      "name": "Egusi soup",
+      "file": "egusi-soup.jpg",
+      "author": "Onyenachi64",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Egusi_soup_with_pounded_yam_and_assorted_meats.jpg"
+    },
+    {
+      "name": "Amala",
+      "file": "amala-food.jpg",
+      "author": "Ajia4ty",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amala_with_Ewedu.jpg"
+    }
+  ],
+  "ethiopian": [
+    {
+      "name": "Injera",
+      "file": "injera.jpg",
+      "author": "Artem.G",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Injera_with_eight_kinds_of_stew.jpg"
+    },
+    {
+      "name": "Wat",
+      "file": "wat-food.jpg",
+      "author": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg"
+    },
+    {
+      "name": "Coffee ceremony",
+      "file": "coffee-ceremony-of-ethiopia-and-eritrea.jpg",
+      "author": "sameffron",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ethcofcerm.jpg"
+    }
+  ],
+  "latin_american": [
+    {
+      "name": "Ceviche",
+      "file": "ceviche.jpg",
+      "author": "Picanteria karol",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG"
+    },
+    {
+      "name": "Arepas",
+      "file": "arepa.jpg",
+      "author": "Steven Depolo from Grand Rapids, MI, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg"
+    },
+    {
+      "name": "Feijoada",
+      "file": "feijoada.jpg",
+      "author": "Adrião",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg"
+    },
+    {
+      "name": "Asado",
+      "file": "asado.jpg",
+      "author": "Unknown",
+      "license": "Attribution",
+      "source": "https://commons.wikimedia.org/wiki/File:Asado_2005.jpg"
+    }
+  ],
+  "brazilian": [
+    {
+      "name": "Feijoada",
+      "file": "feijoada.jpg",
+      "author": "Adrião",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg"
+    },
+    {
+      "name": "Pão de queijo",
+      "file": "pao-de-queijo.jpg",
+      "author": "Murilo manzini",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg"
+    },
+    {
+      "name": "Moqueca",
+      "file": "moqueca.jpg",
+      "author": "BR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moqueca.jpg"
+    }
+  ],
+  "mexican": [
+    {
+      "name": "Mole",
+      "file": "mole-sauce.jpg",
+      "author": "AlejandroLinaresGarcia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ChickRedMole.JPG"
+    },
+    {
+      "name": "Tamales",
+      "file": "tamale.jpg",
+      "author": "Georgina Meneses",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg"
+    },
+    {
+      "name": "Tacos",
+      "file": "taco.jpg",
+      "author": "Larry Miller",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg"
+    }
+  ],
+  "american": [
+    {
+      "name": "Barbecue",
+      "file": "barbecue-in-the-united-states.jpg",
+      "author": "Gatorfan252525",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pulled_pork,_brisket,_baked_beans_and_mac_%26_cheese_from_Martin%27s_BBQ_in_Nashville,_TN.jpg"
+    },
+    {
+      "name": "Hamburgers",
+      "file": "hamburger.jpg",
+      "author": "Hongreddotbrewhouse",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+    },
+    {
+      "name": "Apple pie",
+      "file": "apple-pie.jpg",
+      "author": "Shisma",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg"
+    }
+  ],
+  "arab": [
+    {
+      "name": "Hummus",
+      "file": "hummus.jpg",
+      "author": "Beyrouthhh at English Wikipedia",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+    },
+    {
+      "name": "Kabsa",
+      "file": "kabsa.jpg",
+      "author": "Miansari66",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Machboos_(cropped).JPG"
+    },
+    {
+      "name": "Mansaf",
+      "file": "mansaf.jpg",
+      "author": "Jktab",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mansaf,_the_traditional_dish_of_Jordan.jpg"
+    }
+  ],
+  "persian": [
+    {
+      "name": "Ghormeh sabzi",
+      "file": "ghormeh-sabzi.jpg",
+      "author": "Amin Majidi",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ghormeh_Sabzi.JPG"
+    },
+    {
+      "name": "Tahdig",
+      "file": "tahdig.png",
+      "author": "AninnymouseEditor",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Persianmom%27s_mother%27s_(persiangrandma)_perfect_tahdig_rice.png"
+    },
+    {
+      "name": "Kebab",
+      "file": "chelow-kabab.jpg",
+      "author": "Taylor and Kevin",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kebab_Bakhtyari.jpg"
+    }
+  ],
+  "turkish": [
+    {
+      "name": "Kebab",
+      "file": "kebab.jpg",
+      "author": "Lesya Dolyk",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lula_kebab_2.jpg"
+    },
+    {
+      "name": "Meze",
+      "file": "meze.jpg",
+      "author": "Unai Guerra",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Petra_metzes.jpg"
+    },
+    {
+      "name": "Baklava",
+      "file": "baklava.png",
+      "author": "Sakaman",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baklava(1).png"
+    }
+  ],
+  "jewish": [
+    {
+      "name": "Challah",
+      "file": "challah.jpg",
+      "author": "Aviv Hod",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"
+    },
+    {
+      "name": "Matzah ball soup",
+      "file": "matzah-ball.jpg",
+      "author": "SoulSkorpion",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Matzah_balls.JPG"
+    },
+    {
+      "name": "Shakshuka",
+      "file": "shakshuka.jpg",
+      "author": "Calliopejen1",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg"
+    }
+  ],
+  "indian": [
+    {
+      "name": "Biryani",
+      "file": "biryani.jpg",
+      "author": "Mahi Tatavarty",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg"
+    },
+    {
+      "name": "Masala dosa",
+      "file": "masala-dosa.jpg",
+      "author": "Yakshitha",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg"
+    },
+    {
+      "name": "Thali",
+      "file": "thali.jpg",
+      "author": "GracinhaMarco Abundo",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg"
+    }
+  ],
+  "han_chinese": [
+    {
+      "name": "Dumplings",
+      "file": "jiaozi.jpg",
+      "author": "Yeepunchmen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg"
+    },
+    {
+      "name": "Dim sum",
+      "file": "dim-sum.jpg",
+      "author": "LeonardKong",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_(9023590541).jpg"
+    },
+    {
+      "name": "Peking duck",
+      "file": "peking-duck.jpg",
+      "author": "City Foodsters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg"
+    }
+  ],
+  "japanese": [
+    {
+      "name": "Sushi",
+      "file": "sushi.jpg",
+      "author": "chidorian from Japan",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg"
+    },
+    {
+      "name": "Ramen",
+      "file": "ramen.jpg",
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"
+    },
+    {
+      "name": "Kaiseki",
+      "file": "kaiseki.jpg",
+      "author": "Unknown",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jisaku_Kaiseki_Ryori_01.jpg"
+    }
+  ],
+  "korean": [
+    {
+      "name": "Kimchi",
+      "file": "kimchi.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 kr",
+      "source": "https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg"
+    },
+    {
+      "name": "Bibimbap",
+      "file": "bibimbap.jpg",
+      "author": "Sous Chef",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg"
+    },
+    {
+      "name": "Bulgogi",
+      "file": "bulgogi.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 kr",
+      "source": "https://commons.wikimedia.org/wiki/File:Bulgogi_2.jpg"
+    }
+  ],
+  "filipino": [
+    {
+      "name": "Adobo",
+      "file": "philippine-adobo.jpg",
+      "author": "Joy D. Ganaden",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Adobo_DSCF4391.jpg"
+    },
+    {
+      "name": "Sinigang",
+      "file": "sinigang.jpg",
+      "author": "Jessartcam",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Best_Sinigang_Cuisine.jpg"
+    },
+    {
+      "name": "Lechon",
+      "file": "lechon.jpg",
+      "author": "Bim24",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
+    }
+  ],
+  "french": [
+    {
+      "name": "Coq au vin",
+      "file": "coq-au-vin.jpg",
+      "author": "Beck from East Midlands, United Kingdon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gourmet_coq_au_vin.jpg"
+    },
+    {
+      "name": "Baguette",
+      "file": "baguette.jpg",
+      "author": "Nick Thweatt",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baguettes,_Paris,_France_-_panoramio.jpg"
+    },
+    {
+      "name": "Cheese",
+      "file": "french-cheese.jpg",
+      "author": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eight_French_Cheese_platter_in_Hong_Kong.jpg"
+    }
+  ],
+  "italian": [
+    {
+      "name": "Pasta",
+      "file": "pasta.jpg",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg"
+    },
+    {
+      "name": "Pizza",
+      "file": "pizza.jpg",
+      "author": "igorovsyannykov",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
+    },
+    {
+      "name": "Risotto",
+      "file": "risotto.jpg",
+      "author": "Luca Nebuloni from Milan, Italy",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_(6101067436).jpg"
+    }
+  ],
+  "greek": [
+    {
+      "name": "Moussaka",
+      "file": "moussaka.jpg",
+      "author": "Robert Kindermann aka RobertK",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG"
+    },
+    {
+      "name": "Souvlaki",
+      "file": "souvlaki.jpg",
+      "author": "EntaXoyas",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg"
+    },
+    {
+      "name": "Spanakopita",
+      "file": "spanakopita.jpg",
+      "author": "Alpha",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spanakopita.jpg"
+    }
+  ],
+  "polynesian": [
+    {
+      "name": "Earth oven",
+      "file": "hangi.jpg",
+      "author": "Einalem",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg"
+    },
+    {
+      "name": "Poi"
+    },
+    {
+      "name": "Raw fish in coconut milk",
+      "file": "poisson-cru.jpg",
+      "author": "Eric Chan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Poisson_cru_au_lait_de_coco.jpg"
+    }
+  ]
+}

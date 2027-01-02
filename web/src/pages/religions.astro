@@ -1,0 +1,37 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Section from "@/components/ui/Section.astro";
+import Prose from "@/components/ui/Prose.astro";
+import { ReligionDirectory } from "@/features/religions/ReligionDirectory";
+import { getDirectory } from "@/lib/religions";
+
+const page = getDirectory();
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <PageHero title={page.heading} intro={page.intro}>
+    <picture
+      class="mt-6 block overflow-hidden rounded-2xl bg-cover"
+      style={`background-image: url('${page.banner.src}'); background-position: ${page.banner.position}`}
+    >
+      <source media="(max-width: 768px)" srcset={page.symbols.square} />
+      <img src={page.symbols.wide} alt={page.symbols.alt} class="w-full" />
+    </picture>
+  </PageHero>
+  <Section tone="sand">
+    <ReligionDirectory
+      client:load
+      cards={page.cards}
+      searchLabel={page.searchLabel}
+      searchHint={page.searchHint}
+      empty={page.empty}
+    />
+  </Section>
+  <Section>
+    {/* side by side on wide screens, so the text fills the page like everything above it */}
+    <div class="lg:[&_.prose-tcf]:grid lg:[&_.prose-tcf]:max-w-none lg:[&_.prose-tcf]:grid-cols-2 lg:[&_.prose-tcf]:items-start lg:[&_.prose-tcf]:gap-x-10 lg:[&_p]:mt-4 [&_h2]:col-span-2 [&_h2]:mt-0">
+      <Prose html={page.overview} />
+    </div>
+  </Section>
+</BaseLayout>

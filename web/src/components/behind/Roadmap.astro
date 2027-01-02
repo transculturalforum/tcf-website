@@ -1,0 +1,57 @@
+---
+/** The roadmap as a line that draws itself while you scroll. */
+import Flow from "@/components/ui/Flow.astro";
+import { Badge } from "@/components/ui/badge";
+import { articleFlow, roadmap } from "@/data/behind";
+import { Check } from "@/components/icons";
+import Sketch from "./Sketch.astro";
+
+const done = roadmap.filter((s) => s.done).length;
+---
+
+<div class="mb-6 flex items-center gap-3">
+  <div class="flex flex-1 gap-1" aria-hidden="true">
+    {roadmap.map((s) => (
+      <span
+        class={`h-3 flex-1 rounded-full ${s.done ? "bg-primary" : "bg-card ring-1 ring-border"}`}
+      />
+    ))}
+  </div>
+  <p class="font-bold">
+    {done} of {roadmap.length} built
+  </p>
+</div>
+
+<ol class="relative flex flex-col gap-5">
+  <span class="draw absolute top-2 bottom-2 left-6 w-1 rounded bg-primary" aria-hidden="true" />
+  {roadmap.map((step) => (
+    <li class="relative flex gap-4">
+      <span
+        class={`z-10 grid size-13 flex-none place-items-center rounded-full ${step.done ? "bg-primary text-primary-foreground" : "bg-card text-link ring-2 ring-primary"}`}
+      >
+        <step.icon className="size-6" />
+      </span>
+      <div class="lift reveal flex flex-1 flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-border sm:flex-row sm:items-center">
+        <div class="flex-1">
+          <Badge variant={step.done ? "default" : "outline"}>
+            {step.done && <Check className="size-3" />}
+            {step.done ? "Built (preview)" : "Planned"}
+          </Badge>
+          <h3 class="mt-2 text-xl font-extrabold">{step.title}</h3>
+          <ul class="mt-3 flex flex-wrap gap-2">
+            {step.items.map(([Icon, label]) => (
+              <li class="flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-sm">
+                <Icon className="size-4 flex-none text-link" />
+                {label}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <Sketch kind={step.sketch} />
+      </div>
+    </li>
+  ))}
+</ol>
+
+<h3 class="mt-10 mb-4 text-2xl font-extrabold">How an article will travel</h3>
+<Flow steps={articleFlow} />

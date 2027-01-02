@@ -1,0 +1,27 @@
+---
+/** Preview only: a button that stays in the corner and explains how the site was built. */
+import { buttonVariants } from "@/components/ui/button";
+import { href } from "@/lib/href";
+---
+
+<aside aria-label="About this preview">
+  <a
+    id="how-built"
+    href={href("behind-the-site.html")}
+    class={buttonVariants({
+      size: "lg",
+      className: "fixed right-3 bottom-3 z-20 h-11 px-4 shadow-lg",
+    })}
+  >
+    How we built this
+  </a>
+</aside>
+<style is:global>
+  /* keep focused controls clear of the button, and step aside for the compare bar */
+  html {
+    scroll-padding-bottom: 4.5rem;
+  }
+  body:has([data-compare-bar]) #how-built {
+    display: none;
+  }
+</style>

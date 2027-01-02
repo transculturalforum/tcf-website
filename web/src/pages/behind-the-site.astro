@@ -1,0 +1,167 @@
+---
+/** For the organization: what the new site is made of, its colours, and what comes next. */
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageHero from "@/components/layout/PageHero.astro";
+import Colours from "@/components/behind/Colours.astro";
+import Roadmap from "@/components/behind/Roadmap.astro";
+import Flow from "@/components/ui/Flow.astro";
+import Section from "@/components/ui/Section.astro";
+import { Badge } from "@/components/ui/badge";
+import { Button, buttonVariants } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { decisions, fonts, stack } from "@/data/behind";
+import { href } from "@/lib/href";
+import { getCultures } from "@/lib/cultures";
+import { getReligions } from "@/lib/religions";
+import {
+  Blocks,
+  CheckCheck,
+  FileText,
+  GraduationCap,
+  Layers,
+  Map,
+  MousePointerClick,
+  PenLine,
+  Palette,
+  Rocket,
+  Zap,
+} from "@/components/icons";
+import pkg from "../../package.json";
+
+const versions: Record<string, string> = { ...pkg.dependencies, ...pkg.devDependencies };
+const version = (name?: string) => (name ? versions[name]?.replace("^", "") : undefined);
+
+const numbers = [
+  [getReligions().length, "faiths"],
+  [getCultures().length, "cultures"],
+  [0, "trackers"],
+] as const;
+const jumps = [
+  ["stack", "Tools", Layers],
+  ["components", "Pieces", Blocks],
+  ["colors", "Colours", Palette],
+  ["fonts", "Fonts", PenLine],
+  ["decisions", "Choices", CheckCheck],
+  ["roadmap", "Roadmap", Map],
+] as const;
+---
+
+<BaseLayout
+  title="How we built this"
+  description="The tools, components, colour system and roadmap behind the new site."
+  listed={false}
+>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <PageHero
+    title="How we built this"
+    intro="The tools, the look, our choices and what comes next."
+    thread="jainism"
+  >
+    <ul class="mt-5 grid max-w-md grid-cols-3 gap-3">
+      {numbers.map(([n, label]) => (
+        <li class="rounded-2xl bg-card p-3 text-center ring-1 ring-border">
+          <span class="block font-heading text-4xl font-extrabold text-link">{n}</span>
+          {label}
+        </li>
+      ))}
+    </ul>
+    <nav aria-label="On this page" class="mt-5 grid grid-cols-3 gap-2 sm:max-w-2xl sm:grid-cols-6">
+      {jumps.map(([id, label, Icon]) => (
+        <a
+          class="lift flex flex-col items-center gap-1 rounded-2xl bg-secondary py-3 text-sm font-semibold"
+          href={`#${id}`}
+        >
+          <Icon className="size-6 text-link" />
+          {label}
+        </a>
+      ))}
+    </nav>
+    <a
+      class={buttonVariants({ size: "lg", className: "mt-4 h-11 gap-2 px-5" })}
+      href={href("build-it-yourself.html")}
+    >
+      <GraduationCap className="size-5" />
+      Build it yourself
+    </a>
+  </PageHero>
+
+  <Section id="stack" title="Tools">
+    <Flow
+      steps={[
+        [FileText, "Words", "One folder"],
+        [Zap, "Astro", "Makes plain pages"],
+        [MousePointerClick, "React", "Only where you tap"],
+        [Rocket, "Online", "Cloudflare, planned"],
+      ]}
+    />
+    <ul class="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+      {stack.map((s) => (
+        <li class="lift reveal flex flex-col items-center rounded-2xl bg-card p-4 text-center ring-1 ring-border">
+          <img src={href(`brands/${s.logo}.svg`)} alt="" width="48" height="48" loading="lazy" />
+          <h3 class="mt-2 font-extrabold">{s.name}</h3>
+          <p class="text-sm">{s.does}</p>
+          {version(s.package) && <p class="text-xs text-muted-foreground">v{version(s.package)}</p>}
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <Section id="components" title="Pieces, made once" tone="sand">
+    <p class="mb-4">These are the real ones. Tap them.</p>
+    <div class="flex flex-wrap items-center gap-3 rounded-2xl bg-card p-5 ring-1 ring-border">
+      <Button>Primary button</Button>
+      <Button variant="secondary">Secondary</Button>
+      <Button variant="outline">Outline</Button>
+      <Button variant="destructive">Delete</Button>
+      <Badge>Badge</Badge>
+      <Input aria-label="Example text field" placeholder="Text field" className="max-w-56" />
+    </div>
+  </Section>
+
+  <Section id="colors" title="Colours: Copper and Verdigris">
+    <Colours />
+  </Section>
+
+  <Section id="fonts" title="Fonts" tone="sand">
+    <ul class="grid gap-3 md:grid-cols-3">
+      {fonts.map((f) => (
+        <li class={`reveal rounded-2xl bg-card p-5 ring-1 ring-border ${f.face}`}>
+          <p class="text-7xl leading-none text-link" aria-hidden="true">Aa</p>
+          <h3 class={`mt-3 text-2xl ${f.face}`}>{f.name}</h3>
+          <p class="font-semibold">{f.use}</p>
+          <p class="text-sm text-muted-foreground">{f.why}</p>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <Section id="decisions" title="Choices so far">
+    {decisions.map(({ group, items }) => (
+      <div class="mb-8 last:mb-0">
+        <h3 class="mb-3 text-xl">{group}</h3>
+        <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map(({ icon: Icon, chose, over, why }) => (
+            <li class="lift reveal flex gap-3 rounded-2xl bg-card p-4 ring-1 ring-border">
+              <Icon className="size-9 flex-none text-link" />
+              <div>
+                <p class="font-bold">{chose}</p>
+                {over && (
+                  <p class="text-sm text-muted-foreground">
+                    <span class="sr-only">Chosen over </span>
+                    <span aria-hidden="true">not </span>
+                    <span class="line-through">{over}</span>
+                  </p>
+                )}
+                <p class="mt-1 text-sm">{why}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </Section>
+
+  <Section id="roadmap" title="Roadmap" tone="sand">
+    <Roadmap />
+  </Section>
+</BaseLayout>

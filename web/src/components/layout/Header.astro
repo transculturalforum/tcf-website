@@ -1,0 +1,81 @@
+---
+import { Image } from "astro:assets";
+import { HeartHandshake, Menu, X } from "@/components/icons";
+import logo from "@/assets/copper-logo.png";
+import { mainLinks } from "@/data/navigation";
+import { buttonVariants } from "@/components/ui/button";
+import { site } from "@/data/site";
+import { href } from "@/lib/href";
+import ThemeToggle from "./ThemeToggle.astro";
+import MenuGroups from "./MenuGroups.astro";
+import { SearchDialog } from "@/features/search/SearchDialog";
+
+const here = Astro.url.pathname;
+const current = (page: string) => (here === href(page) ? "page" : undefined);
+---
+
+<header class="border-b border-border">
+  <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-2 px-4 py-3 sm:gap-3">
+    <a href={href()} class="mr-auto flex items-center gap-3 font-bold">
+      <Image src={logo} alt="" width={40} height={40} densities={[1, 2]} />
+      <span class="max-sm:sr-only">{site.name}</span>
+    </a>
+    <nav aria-label="Main" class="flex gap-1 max-lg:hidden">
+      {mainLinks.map((l) => (
+        <a
+          href={href(l.page)}
+          aria-current={current(l.page)}
+          class="flex items-center gap-1.5 rounded-lg px-2 py-2 font-semibold hover:bg-accent aria-[current=page]:bg-secondary"
+        >
+          <l.icon className="size-4 text-link" />
+          {l.label}
+        </a>
+      ))}
+    </nav>
+    <a
+      href={href("donate.html")}
+      aria-current={current("donate.html")}
+      class={buttonVariants({ className: "h-11 gap-2 rounded-full px-4 max-sm:px-3" })}
+    >
+      <HeartHandshake className="size-4 max-[359px]:hidden" />
+      Donate
+    </a>
+    <div id="header-tools" class="flex items-center gap-2">
+      <SearchDialog client:idle base={href()} />
+      <ThemeToggle />
+    </div>
+    <button
+      type="button"
+      popovertarget="site-menu"
+      class="flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold"
+    >
+      <Menu className="size-4" />
+      <span class="max-sm:sr-only lg:sr-only">Menu</span>
+    </button>
+  </div>
+  <nav
+    id="site-menu"
+    popover
+    aria-label="All pages"
+    class="fixed inset-x-2 top-2 m-auto max-h-[85dvh] max-w-3xl overflow-y-auto rounded-2xl border border-border bg-popover p-5 text-popover-foreground shadow-xl backdrop:bg-(--scrim)"
+  >
+    <div class="mb-3 flex justify-end">
+      <button
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="hide"
+        class="flex min-h-11 cursor-pointer items-center gap-2 px-3 font-semibold text-link"
+      >
+        <X className="size-4" />
+        Close menu
+      </button>
+    </div>
+    <MenuGroups />
+  </nav>
+</header>
+<script>
+  // a link to a spot on the same page must also close the menu
+  document.getElementById("site-menu")!.addEventListener("click", (e) => {
+    if ((e.target as Element).closest("a")) (e.currentTarget as HTMLElement).hidePopover();
+  });
+</script>

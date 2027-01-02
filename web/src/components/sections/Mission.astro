@@ -1,0 +1,26 @@
+---
+import Section from "@/components/ui/Section.astro";
+import { MessageCircle, Scale, Users } from "@/components/icons";
+import { pages } from "@/lib/content";
+import SectionHeading from "./SectionHeading.astro";
+
+const p = pages.mission;
+const icons = [Scale, MessageCircle, Users];
+---
+
+<Section id="about">
+  <SectionHeading eyebrow={p.eyebrow} title={p.title} />
+  <p class="max-w-[70ch] text-lg">{p.lead}</p>
+  <ul class="mt-6 grid gap-4 md:grid-cols-3">
+    {p.principles.map((q, i) => {
+      const Icon = icons[i % icons.length]!;
+      return (
+        <li class="lift reveal rounded-2xl bg-card p-5 ring-1 ring-border">
+          <Icon className="mb-3 size-9 text-link" />
+          <h3 class="text-xl font-extrabold">{q.title}</h3>
+          <p class="mt-2 text-muted-foreground">{q.text}</p>
+        </li>
+      );
+    })}
+  </ul>
+</Section>

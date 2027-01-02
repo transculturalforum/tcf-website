@@ -1,0 +1,23 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Doors from "@/components/sections/Doors.astro";
+import Ways from "@/components/sections/Ways.astro";
+import Myths from "@/components/sections/Myths.astro";
+import Mission from "@/components/sections/Mission.astro";
+import PhotoCards from "@/components/sections/PhotoCards.astro";
+import Support from "@/components/sections/Support.astro";
+import Contact from "@/components/sections/Contact.astro";
+import Newsletter from "@/components/sections/Newsletter.astro";
+---
+
+<BaseLayout>
+  <Doors />
+  <Ways />
+  <Myths />
+  <Mission />
+  <PhotoCards id="explore" tone="sand" />
+  <PhotoCards id="programs" />
+  <Support />
+  <Contact />
+  <Newsletter />
+</BaseLayout>

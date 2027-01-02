@@ -1,0 +1,16 @@
+---
+/** A page band with the standard width and rhythm. */
+interface Props {
+  id?: string;
+  title?: string;
+  tone?: "plain" | "sand";
+}
+const { id, title, tone = "plain" } = Astro.props;
+---
+
+<section id={id} class={`scroll-mt-4 py-8 ${tone === "sand" ? "bg-secondary" : ""}`}>
+  <div class="mx-auto max-w-5xl px-4">
+    {title && <h2 class="mb-4 text-3xl font-extrabold">{title}</h2>}
+    <slot />
+  </div>
+</section>
